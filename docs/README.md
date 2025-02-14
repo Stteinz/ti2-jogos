@@ -1,27 +1,25 @@
-# TITULO DO PROJETO
+# GAME HUB
 
 
-**Nome completo do Aluno 1, email do aluno 1**
+**Arthur Henrique de Lima Santos, arthur.hls25@gmail.com**
 
-**Nome completo do Aluno 2, email do aluno 2**
+**Gabriel Lacerda Lemos da Silva, gabriellemoslacerda@gmail.com**
 
-**Nome completo do Aluno 3, email do aluno 3**
+**Karen Joilly Araujo Gregorio de Almeida, karen_joilly@hotmail.com**
 
-**Nome completo do Aluno 4, email do aluno 4**
+**Luiz Arthur Costa e Costa, email do aluno 4**
 
-**Nome completo do Aluno 5, email do aluno 5**
+**Paloma Dias de Carvalho, pdcarvalho@sga.pucminas.br**
 
-**Nome completo do Aluno 6, email do aluno 6**
 
 ---
 
 Professores:
 
-** Prof. Nome do Prof 1 **
+**Prof. Eveline Alonso Veloso**
 
-** Prof. Nome do Prof 2 **
+**Prof. Juliana Amaral Baroni de Carvalho**
 
-** Prof. Nome do Prof 3 **
 
 ---
 
