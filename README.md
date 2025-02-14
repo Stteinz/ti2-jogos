@@ -7,7 +7,7 @@ Além disso, a interface será projetada para oferecer uma experiência intuitiv
 ## Integrantes
 
 * Arthur Henrique de Lima Santos
-* Gabriel Lacerda
+* Gabriel Lacerda Lemos da Silva
 * Karen Joilly Araujo Gregorio de Almeida
 * Luiz Arthur Costa e Costa
 * Paloma Dias de Carvalho
