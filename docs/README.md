@@ -76,7 +76,7 @@ desenvolvimento do seu trabalho e, caso deseje, destaque alguma contribuição d
 - **Nível de educação:** Ensino básico ou superior.
 - **Papel no Sistema:** Busca informações detalhadas, como análises técnicas, notas da comunidade e vídeos de gameplays.
 
-#### 2. ** Desenvolvedor de Jogos**
+#### 2. **Desenvolvedor de Jogos**
 - **Idade:** Acima de 25 anos.
 - **Gênero:** Todos os gêneros.
 - **Aspectos Culturais:** Profissionais da indústria de games, interessados em feedback da comunidade e visibilidade para seus jogos.
