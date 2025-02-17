@@ -69,7 +69,19 @@ desenvolvimento do seu trabalho e, caso deseje, destaque alguma contribuição d
 
 ## 2. Participantes do processo
 
-_Apresente aqui os perfis dos usuários-chave do sistema. Diversas são as informações que podem ser relevantes para a definição dos perfis dos usuários, tais como idade, gênero, aspectos culturais, nível de educação, entre outros. A pesquisa de mercado pode ser uma ferramenta poderosa para se identificar e caracterizar os perfis de usuários. Apresente claramente o papel a ser desempenhado por cada usuário._
+#### 1. **Jogador Casual**
+- **Idade:** acima de 14 anos.
+- **Gênero:** Todos os gêneros.
+- **Aspectos Culturais:** Interesse em jogos variados.
+- **Nível de educação:** Ensino básico ou superior.
+- **Papel no Sistema:** Busca informações detalhadas, como análises técnicas, notas da comunidade e vídeos de gameplays.
+
+#### 2. ** Desenvolvedor de Jogos**
+- **Idade:** Acima de 25 anos.
+- **Gênero:** Todos os gêneros.
+- **Aspectos Culturais:** Profissionais da indústria de games, interessados em feedback da comunidade e visibilidade para seus jogos.
+- **Nível de Educação:** Superior em áreas como Design de Jogos, Computação ou Artes.
+- **Papel no Sistema:** Monitora avaliações e feedbacks dos usuários.
 
 ## 3. Modelagem do processo de negócio
 
