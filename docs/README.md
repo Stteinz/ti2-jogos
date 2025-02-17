@@ -7,7 +7,7 @@
 
 **Karen Joilly Araujo Gregorio de Almeida, karen_joilly@hotmail.com**
 
-**Luiz Arthur Costa e Costa, email do aluno 4**
+**Luiz Arthur Costa e Costa, contatocostaecosta2023@gmail.com**
 
 **Paloma Dias de Carvalho, pdcarvalho@sga.pucminas.br**
 
@@ -37,7 +37,7 @@ mostrar algum resultado relevante do trabalho (até 10 linhas)._
 
 ## 1. Introdução
 
-_Apresente uma frase introdutória definindo o que será apresentado._
+_Uma plataforma inovadora que conecta jogadores, facilita a descoberta de novos jogos e aprimora a experiência de interação com games._
 
 ### 1.1 Contextualização
 
