@@ -54,13 +54,14 @@ para tal._
 
 ### 1.3 Objetivo geral
 
-_O aluno deve escrever um pequeno parágrafo ou frase com o **objetivo geral** do trabalho. 
-O objetivo deve ser bem direto, específico e definido com verbos de ação (elaborar, propor, avaliar, comparar, desenvolver, etc.). No caso específico deste projeto, o objetivo deste trabalho é desenvolver um sistema para automação de processos para um problema específico._
+Desenvolver uma plataforma informativa voltada para games, que reúna uma vasta gama de jogos, e possibilite os usúarios de opinar, avaliar e discutir sobre seus titulos preferidos.
 
 #### 1.3.1 Objetivos específicos
 
-_Apresente também alguns (pelo menos 2) **objetivos específicos** dependendo de onde você vai querer 
-concentrar sua prática investigativa, ou como você irá aprofundar seu trabalho._
+- Permitir que os usúarios avaliem e descrevam suas experiências com um jogo;
+- Exibir informações de um jogo em sua determinada página, como título, gênero, sinopse, notas de usúarios;
+- Permitir que os usúarios conversem sobre os jogos em forma de comentários;
+- Permitir que os usúarios pesquisem por jogos.
 
 ### 1.4 Justificativas
 
