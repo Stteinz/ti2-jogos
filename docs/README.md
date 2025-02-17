@@ -41,9 +41,9 @@ _Uma plataforma inovadora que conecta jogadores, facilita a descoberta de novos 
 
 ### 1.1 Contextualização
 
-_Na **contextualização**, o aluno deve dizer do que se trata o trabalho, em que área ou contexto se insere.
-A **contextualização** deve ser desenvolvida de algo mais genérico para algo mais específico. 
-A citação de pesquisas quantitativas é bem aceita aqui (corretamente referenciadas)._
+Os jogos eletrônicos desempenham um papel significativo no entretenimento, atraindo milhões de jogadores ao redor do mundo. De acordo com o Ministério da Cultura, em 2023, foi relatado que os jogos eletrônicos alcançaram mais de 150 milhões de brasileiros, movimentando anualmente cerca de US$ 2,3 bilhões. Esses números evidenciam o crescente interesse do público por novas experiências interativas e demonstram a relevância do setor na economia criativa. Com a popularização dos jogos digitais, plataformas que possibilitam a avaliação, pesquisa e troca de informações entre jogadores tornaram-se essenciais para facilitar a descoberta de novos jogos e aprimorar a experiência dos usuários.
+
+Nesse contexto, este projeto propõe o desenvolvimento de uma plataforma de jogos voltada para oferecer um ambiente intuitivo e interativo, onde os jogadores possam pesquisar títulos, cadastrar-se e compartilhar avaliações. A proposta busca atender às necessidades do público gamer, proporcionando uma experiência personalizada e acessível, ao mesmo tempo que fomenta a construção de uma comunidade, na troca de informações sobre games._
 
 ### 1.2 Problema
 
