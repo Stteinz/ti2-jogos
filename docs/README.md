@@ -70,7 +70,7 @@ desenvolvimento do seu trabalho e, caso deseje, destaque alguma contribuição d
 ## 2. Participantes do processo
 
 #### 1. **Jogador Casual**
-- **Idade:** acima de 14 anos.
+- **Idade:** Acima de 14 anos.
 - **Gênero:** Todos os gêneros.
 - **Aspectos Culturais:** Interesse em jogos variados.
 - **Nível de educação:** Ensino básico ou superior.
