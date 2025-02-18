@@ -47,10 +47,7 @@ Nesse contexto, este projeto propõe o desenvolvimento de uma plataforma de jogo
 
 ### 1.2 Problema
 
-_Em seguida o aluno deve caminhar a contextualização para descrever o **problema** que o trabalho trata. 
-O **problema** pode ser algo vivido em uma empresa específica. Neste caso, o aluno deve rapidamente apresentar 
-o cenário de problema da empresa. A empresa só deve ser citada explicitamente se o aluno tiver autorização 
-para tal._
+O mercado de jogos eletrônicos tem crescido de forma constante nos últimos anos, mas a experiência de descobrir e interagir com novas opções de jogos ainda representa um grande desafio para os jogadores. Muitas vezes, esse processo ocorre por meio de conversas com outros gamers, mas não há uma plataforma centralizada que permita avaliar e interagir com outros jogadores de forma eficiente. Isso dificulta a troca de informações e a construção de uma comunidade colaborativa. Mesmo com tantas opções disponíveis, a avaliação de um jogo pode ser uma tarefa complexa para quem busca novas experiências. Este projeto tem como objetivo criar uma plataforma que reúna uma vasta gama de jogos, permitindo que os usuários avaliem, comentem e interajam entre si, facilitando a descoberta de novos títulos e promovendo o desenvolvimento de uma comunidade colaborativa no universo dos games.
 
 ### 1.3 Objetivo geral
 
