@@ -62,8 +62,9 @@ Desenvolver uma plataforma informativa voltada para games, que reúna uma vasta 
 
 ### 1.4 Justificativas
 
-_Mostre também as **justificativas** para o 
-desenvolvimento do seu trabalho e, caso deseje, destaque alguma contribuição do trabalho._
+Apesar da constante crescente popularidade do nicho de jogos virtuais e videogames, ainda não há um espaço dedicado e pensado para os membros desta comunidade, o que gera uma enorme defasagem na capacidade de se compartilhar e conhecer experiências alheias com o meio dos jogos, além da incapacidade de se divulgar novos títulos do meio de forma orgânica e bem-feita, principalmente para desenvolvedores independentes sem capital para investir em marketing do seu produto.
+
+Visando essas problemáticas idealizamos um site capaz de suprir essa ausência de um meio de comunicação, criando um ambiente no qual qualquer um é capaz de definir seus gostos, ou os descobrir, e conhecer novos jogos e pessoas alinhados a este mesmo gosto. Pois acreditamos que cada comunidade merece seu próprio espaço na internet.
 
 ## 2. Participantes do processo
 
