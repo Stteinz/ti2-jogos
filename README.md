@@ -1,4 +1,4 @@
-# Nome do projeto
+# GAME HUB
 
 O projeto consiste no desenvolvimento de uma plataforma de jogos que permite aos usuários pesquisar títulos, avaliar os jogos e interagir com o site. A plataforma contará com um sistema de cadastro, possibilitando que cada usuário tenha um perfil personalizado para registrar suas preferências e acompanhar suas avaliações.
 
