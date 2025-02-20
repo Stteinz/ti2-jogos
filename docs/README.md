@@ -56,9 +56,9 @@ Desenvolver uma plataforma informativa voltada para games, que reúna uma vasta 
 #### 1.3.1 Objetivos específicos
 
 - Permitir que os usúarios avaliem e descrevam suas experiências com um jogo;
-- Exibir informações de um jogo em sua determinada página, como título, gênero, sinopse, notas de usúarios;
-- Permitir que os usúarios conversem sobre os jogos em forma de comentários;
-- Permitir que os usúarios pesquisem por jogos.
+- Permitir que os usúarios pesquisem por jogos e comentem na página de determinado jogo;
+- Permitir o cadastro de usúarios;
+- Recomendar jogos com base nos interesses do usúario.
 
 ### 1.4 Justificativas
 
