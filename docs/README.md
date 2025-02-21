@@ -37,11 +37,11 @@ mostrar algum resultado relevante do trabalho (até 10 linhas)._
 
 ## 1. Introdução
 
-_Uma plataforma inovadora que conecta jogadores, facilita a descoberta de novos jogos e aprimora a experiência de interação com games._
+Um projeto de jogos desenvolvido por alunos da PUC Minas que conectam jogadores, facilitando a descoberta de novos jogos e aprimorando a experiência de interação com games.
 
 ### 1.1 Contextualização
 
-Os jogos eletrônicos desempenham um papel significativo no entretenimento, atraindo milhões de jogadores ao redor do mundo. De acordo com o Ministério da Cultura, em 2023, foi relatado que os jogos eletrônicos alcançaram mais de 150 milhões de brasileiros, movimentando anualmente cerca de US$ 2,3 bilhões. Esses números evidenciam o crescente interesse do público por novas experiências interativas e demonstram a relevância do setor na economia criativa. Com a popularização dos jogos digitais, plataformas que possibilitam a avaliação, pesquisa e troca de informações entre jogadores tornaram-se essenciais para facilitar a descoberta de novos jogos e aprimorar a experiência dos usuários.
+Os jogos eletrônicos desempenham um papel significativo no entretenimento, atraindo milhões de jogadores ao redor do mundo. De acordo com o Ministério da Cultura [1.1], em 2023, foi relatado que os jogos eletrônicos alcançaram mais de 150 milhões de brasileiros, movimentando anualmente cerca de US$ 2,3 bilhões. Esses números evidenciam o crescente interesse do público por novas experiências interativas e demonstram a relevância do setor na economia criativa. Com a popularização dos jogos digitais, plataformas que possibilitam a avaliação, pesquisa e troca de informações entre jogadores tornaram-se essenciais para facilitar a descoberta de novos jogos e aprimorar a experiência dos usuários.
 
 Nesse contexto, este projeto propõe o desenvolvimento de uma plataforma de jogos voltada para oferecer um ambiente intuitivo e interativo, onde os jogadores possam pesquisar títulos, cadastrar-se e compartilhar avaliações. A proposta busca atender às necessidades do público gamer, proporcionando uma experiência personalizada e acessível, ao mesmo tempo que fomenta a construção de uma comunidade, na troca de informações sobre games._
 
@@ -135,8 +135,6 @@ _Verifique no link abaixo como devem ser as referências no padrão ABNT:_
 http://portal.pucminas.br/imagedb/documento/DOC_DSC_NOME_ARQUI20160217102425.pdf
 
 **[1.1]** **MINISTÉRIO DA CULTURA.** Setores do MICBR: Jogos eletrônicos atraem mais de 150 milhões de brasileiros. Disponível em: https://www.gov.br/cultura/pt-br/assuntos/noticias/setores-do-micbr-jogos-eletronicos-atraem-mais-de-150-milhoes-de-brasileiros. Acesso em: 17 fev. 2025.
-
-**[1.1]** - _ELMASRI, Ramez; NAVATHE, Sham. **Sistemas de banco de dados**. 7. ed. São Paulo: Pearson, c2019. E-book. ISBN 9788543025001._
 
 **[1.2]** - _COPPIN, Ben. **Inteligência artificial**. Rio de Janeiro, RJ: LTC, c2010. E-book. ISBN 978-85-216-2936-8._
 
