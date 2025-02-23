@@ -47,7 +47,7 @@ Nesse contexto, este projeto propõe o desenvolvimento de uma plataforma de jogo
 
 ### 1.2 Problema
 
-O mercado de jogos eletrônicos tem crescido de forma constante nos últimos anos, mas a experiência de descobrir e interagir com novas opções de jogos ainda representa um grande desafio para os jogadores. Muitas vezes, esse processo ocorre por meio de conversas com outros gamers, mas não há uma plataforma centralizada que permita avaliar e interagir com outros jogadores de forma eficiente. Isso dificulta a troca de informações e a construção de uma comunidade colaborativa. Mesmo com tantas opções disponíveis, a avaliação de um jogo pode ser uma tarefa complexa para quem busca novas experiências. Este projeto tem como objetivo criar uma plataforma que reúna uma vasta gama de jogos, permitindo que os usuários avaliem, comentem e interajam entre si, facilitando a descoberta de novos títulos e promovendo o desenvolvimento de uma comunidade colaborativa no universo dos games.
+O mercado de jogos eletrônicos tem crescido de forma constante nos últimos anos, mas a experiência de descobrir e interagir com novas opções de jogos ainda representa um grande desafio para os jogadores. Muitas vezes, esse processo ocorre por meio de conversas com outros gamers, mas não há uma plataforma centralizada que permita avaliar e interagir com outros jogadores de forma eficiente. Isso dificulta a troca de informações e a construção de uma comunidade colaborativa. Mesmo com tantas opções disponíveis, a avaliação de um jogo pode ser uma tarefa complexa para quem busca novas experiências.
 
 ### 1.3 Objetivo geral
 
