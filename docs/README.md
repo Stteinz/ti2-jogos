@@ -73,14 +73,14 @@ Visando essas problemáticas idealizamos um site capaz de suprir essa ausência 
 - **Gênero:** Todos os gêneros.
 - **Aspectos Culturais:** Interesse em jogos variados.
 - **Nível de educação:** Ensino básico ou superior.
-- **Papel no Sistema:** Busca informações detalhadas, como análises técnicas, notas da comunidade e vídeos de gameplays.
+- **Papel no Sistema:** Busca informações detalhadas, como análises técnicas, notas da comunidade e vídeos de gameplays, além de compartilhar opiniões e avaliações.
 
-#### 2. **Desenvolvedor de Jogos**
-- **Idade:** Acima de 25 anos.
+#### 2. **Administrador**
+- **Idade:** Acima de 18 anos.
 - **Gênero:** Todos os gêneros.
-- **Aspectos Culturais:** Profissionais da indústria de games, interessados em feedback da comunidade e visibilidade para seus jogos.
-- **Nível de Educação:** Superior em áreas como Design de Jogos, Computação ou Artes.
-- **Papel no Sistema:** Monitora avaliações e feedbacks dos usuários.
+- **Aspectos Culturais:** Responsabilidade e julgamento moral.
+- **Educação:** Ensino médio completo ou superior.
+- **Papel:** Responsável pela atualização e administração dos comentários.
 
 ## 3. Modelagem do processo de negócio
 
