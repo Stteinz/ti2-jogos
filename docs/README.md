@@ -86,7 +86,9 @@ Visando essas problemáticas idealizamos um site capaz de suprir essa ausência 
 
 ### 3.1. Análise da situação atual
 
-_Apresente uma descrição textual de como os sistemas atuais resolvem o problema que se propõe a resolver.  Caso sua proposta seja inovadora e não existam processos claramente definidos, **apresente como as tarefas que o seu sistema pretende implementar são executadas atualmente**, mesmo que não se utilize tecnologia computacional._
+O nosso projeto pretende resolver dois problemas únicos que são solucionados por diferentes sistemas no contexto atual da internet, o primeiro deles sendo a criação de um espaço para avaliação e compartilhamento de experiências com jogos, no qual o principal software que soluciona o mesmo é a Steam, que apresenta um sistema de avaliações simples mas eficaz: Cada usuárioao comprar um jogo pode postar uma avaliação do mesmo, avaliando entre "positivo, neutro e negativo", junto da avaliação e a classificação dada pelo avaliador outros usuários também são informados da quantidade de horas jogadas do jogo pelo avaliador, tanto no momento da avaliação quanto a atual, além de poderem avaliar a avaliação com útil ou não útil. 
+
+Agora sobre o segundo problema fundamental que nosso sistema visa é o de recomendação e de espaço social de/para jogos, que não sao resolvidos por nenhum sistema em especifico, no âmbito de recomendação de jogos a maior parte dos jogadores conhecem jogos novos ou pordivulgação boca a boca por outros membros do nicho/influenciadores ou anúncios pagos em diversas plataformas e quanto a um espaço social são usadas redes sociais comuns, que apesar de completamente funcionais, não são especialmente feitas para jogos
 
 ### 3.2. Descrição geral da proposta de solução
 
