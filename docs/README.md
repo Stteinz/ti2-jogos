@@ -92,7 +92,18 @@ O segundo problema fundamental que nosso sistema visa resolver é o de recomenda
 
 ### 3.2. Descrição geral da proposta de solução
 
-_Apresente aqui uma descrição da sua proposta abordando seus limites e suas ligações com as estratégias e objetivos do negócio. Apresente aqui as oportunidades de melhorias._
+Para solucionar os problemas identificados, nosso projeto propõe o desenvolvimento de uma plataforma unificada que combine um sistema aprimorado de avaliações de jogos com um espaço social voltado exclusivamente para a comunidade gamer. O objetivo é oferecer um ambiente onde jogadores possam não apenas compartilhar suas experiências de forma detalhada, mas também interagir, discutir e descobrir novos jogos de maneira mais eficiente e personalizada.
+
+Diferente das soluções atuais, que fragmentam essas funcionalidades entre diferentes plataformas, nosso sistema permitirá:
+
+- Um sistema de avaliação aprimorado: além de avaliações categóricas como “positivo”, “neutro” ou “negativo”, os usuários poderão fornecer notas para diferentes aspectos do jogo, como jogabilidade, gráficos e enredo . 
+- Transparência nas avaliações: Os usuários poderão  classificar as avaliações como "úteis" ou "não úteis".
+- Sistema de recomendação inteligente: com base no histórico de avaliações, preferências e interações dentro da plataforma, nossa ferramenta sugerirá jogos de forma personalizada, reduzindo a dependência de recomendações por meio de anúncios pagos ou influenciadores.
+
+ #### Limites e desafios da proposta
+Embora nossa solução reúna funcionalidades inovadoras, alguns desafios precisam ser considerados:
+- Desenvolvimento de um algoritmo eficiente de recomendação, garantindo que as sugestões sejam realmente relevantes para cada usuário.
+- Moderação de conteúdo, evitando avaliações falsas, spam e discussões tóxicas dentro da comunidade.
 
 ### 3.3. Modelagem dos processos
 
