@@ -1,12 +1,12 @@
 ### 3.3.1 Processo 1 – Cadastro de Usuários 
 
-_Automatização de Verificação de Dados: Implementação de um sistema de validação automática para verificar se o e-mail informado já está cadastrado, evitando retrabalho para o usuário.
+Automatização de Verificação de Dados: Implementação de um sistema de validação automática para verificar se o e-mail informado já está cadastrado, evitando retrabalho para o usuário.
 
 Melhoria na Experiência do Usuário: Exibir mensagens de erro claras e sugestões para correção de campos inválidos.
 
 Melhoria na Acessibilidade: Garantir que o processo de cadastro seja totalmente acessível, incluindo suporte para leitores de tela, alto contraste e navegação por teclado.
 
-Suporte a Múltiplos Idiomas: Disponibilizar o cadastro em diferentes idiomas para atender a um público global_
+Suporte a Múltiplos Idiomas: Disponibilizar o cadastro em diferentes idiomas para atender a um público global
 
 ![Modelagem Cadastro de Usuario - Sistema de Jogos - TI2](https://github.com/user-attachments/assets/e2ebc41f-a5c2-4ee7-a6c5-d83a642b8f32)
 
