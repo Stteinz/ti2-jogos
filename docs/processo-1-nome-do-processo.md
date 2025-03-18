@@ -8,7 +8,9 @@ Melhoria na Acessibilidade: Garantir que o processo de cadastro seja totalmente 
 
 Suporte a Múltiplos Idiomas: Disponibilizar o cadastro em diferentes idiomas para atender a um público global
 
-![Modelagem Cadastro de Usuario - Sistema de Jogos - TI2](https://github.com/user-attachments/assets/e2ebc41f-a5c2-4ee7-a6c5-d83a642b8f32)
+
+![TI2 Diagrama](https://github.com/user-attachments/assets/53387561-0362-4f11-acef-eb35fe670f6a)
+
 
 
 #### Detalhamento das atividades
