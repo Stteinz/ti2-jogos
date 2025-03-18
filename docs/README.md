@@ -92,18 +92,27 @@ O segundo problema fundamental que nosso sistema visa resolver é o de recomenda
 
 ### 3.2. Descrição geral da proposta de solução
 
-Para solucionar os problemas identificados, nosso projeto propõe o desenvolvimento de uma plataforma unificada que combine um sistema aprimorado de avaliações de jogos com um espaço social voltado exclusivamente para a comunidade gamer. O objetivo é oferecer um ambiente onde jogadores possam não apenas compartilhar suas experiências de forma detalhada, mas também interagir, discutir e descobrir novos jogos de maneira mais eficiente e personalizada.
+A solução que estamos desenvolvendo propõe unificar avaliações detalhadas de jogos com um espaço social exclusivo para a comunidade gamer. O objetivo é criar um ambiente onde os jogadores possam compartilhar experiências, interagir e descobrir novos títulos de forma eficiente e personalizada.
 
-Diferente das soluções atuais, que fragmentam essas funcionalidades entre diferentes plataformas, nosso sistema permitirá:
+Diferente das soluções atuais, que fragmentam essas funcionalidades em várias plataformas, nosso sistema oferece:
 
-- Um sistema de avaliação aprimorado: além de avaliações categóricas como “positivo”, “neutro” ou “negativo”, os usuários poderão fornecer notas para diferentes aspectos do jogo, como jogabilidade, gráficos e enredo . 
-- Transparência nas avaliações: Os usuários poderão  classificar as avaliações como "úteis" ou "não úteis".
-- Sistema de recomendação inteligente: com base no histórico de avaliações, preferências e interações dentro da plataforma, nossa ferramenta sugerirá jogos de forma personalizada, reduzindo a dependência de recomendações por meio de anúncios pagos ou influenciadores.
+- Avaliações Aprimoradas: Além de classificações como "positivo", "neutro" ou "negativo", os usuários poderão avaliar aspectos específicos, como jogabilidade, gráficos, enredo e som, proporcionando análises mais detalhadas e úteis.
 
- #### Limites e desafios da proposta
-Embora nossa solução reúna funcionalidades inovadoras, alguns desafios precisam ser considerados:
-- Desenvolvimento de um algoritmo eficiente de recomendação, garantindo que as sugestões sejam realmente relevantes para cada usuário.
-- Moderação de conteúdo, evitando avaliações falsas, spam e discussões tóxicas dentro da comunidade.
+- Transparência nas Avaliações: Os usuários poderão classificar avaliações como "úteis" ou "não úteis", destacando as opiniões mais relevantes e confiáveis.
+
+- Pesquisa Avançada: Com filtros como gênero, os usuários poderão encontrar jogos de forma rápida e eficiente.
+
+- Comentários e Discussões: Páginas dedicadas a cada jogo permitirão que os usuários compartilhem opiniões, dicas e experiências, criando um espaço dinâmico para interação.
+
+- Sistema de recomendação inteligente: com base no histórico de avaliações, preferências e interações dentro da plataforma, nossa ferramenta sugerirá jogos alinhados aos interesses de cada usuário.
+
+- Perfis Personalizados: O cadastro de usuários permitirá a criação de perfis onde eles poderão gerenciar avaliações, comentários e listas de favoritos, facilitando a interação social.
+
+#### Limites e Desafios da proposta
+
+Nosso projeto surge para superar as limitações das plataformas atuais, que, embora atendam parcialmente às necessidades da comunidade gamer, falham em oferecer uma experiência completa e integrada. Hoje, os jogadores dependem de sistemas fragmentados para avaliações, recomendações e interação social, o que resulta em uma experiência desorganizada e pouco personalizada.
+
+Para enfrentar esses desafios, nossa proposta foi planejada para garantir que cada funcionalidade seja desenvolvida com foco na qualidade e na relevância para o usuário. No entanto, alguns pontos críticos exigem atenção especial: o desenvolvimento de um algoritmo eficiente de recomendação, que garanta sugestões verdadeiramente alinhadas aos interesses de cada usuário, e a implementação de um sistema robusto de moderação de conteúdo, capaz de combater avaliações falsas, spam e discussões tóxicas, mantendo um ambiente saudável e confiável para a comunidade.
 
 ### 3.3. Modelagem dos processos
 
