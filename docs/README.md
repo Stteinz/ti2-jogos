@@ -107,7 +107,7 @@ Embora nossa solução reúna funcionalidades inovadoras, alguns desafios precis
 
 ### 3.3. Modelagem dos processos
 
-[PROCESSO 1 - Cadastrar Usuários)
+PROCESSO 1 - Cadastro de Usuários
 
 [PROCESSO 2 - Nome do Processo](processo-2-nome-do-processo.md "Detalhamento do Processo 2.")
 
