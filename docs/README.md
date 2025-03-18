@@ -90,6 +90,8 @@ Nosso projeto pretende resolver dois problemas distintos que, no cenário atual 
 
 O segundo problema fundamental que nosso sistema visa resolver é o de recomendação e criação de um espaço social voltado para jogos, aspectos que não são completamente atendidos por nenhuma plataforma específica. No que diz respeito à recomendação de jogos, a maioria dos jogadores descobre novos títulos por meio do boca a boca, recomendações de outros membros da comunidade, influenciadores ou anúncios pagos em diversas plataformas. Já no que se refere ao espaço social, atualmente são utilizadas redes sociais genéricas, que, apesar de funcionais, não são desenvolvidas especificamente para a comunidade gamer.
 
+Em conclusão, a falta de um espaço digital dedicado especialmente para jogadores é o problema principal da situação atual, que planejamos enfrentar diretamente com nosso sistema, pois a separação do nicho em múltiplos ambientes ao longo da web, além da falta de recursos específicos pensados para esta comunidade, resulta em um cenário insatisfatório.
+
 ### 3.2. Descrição geral da proposta de solução
 
 A solução que estamos desenvolvendo propõe unificar avaliações detalhadas de jogos com um espaço social exclusivo para a comunidade gamer. O objetivo é criar um ambiente onde os jogadores possam compartilhar experiências, interagir e descobrir novos títulos de forma eficiente e personalizada.
