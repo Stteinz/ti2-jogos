@@ -68,7 +68,7 @@ Visando essas problemáticas idealizamos um site capaz de suprir essa ausência 
 
 ## 2. Participantes do processo
 
-#### 1. **Jogador Casual**
+#### 1. **Usuário**
 - **Idade:** Acima de 14 anos.
 - **Gênero:** Todos os gêneros.
 - **Aspectos Culturais:** Interesse em jogos variados.
