@@ -68,7 +68,7 @@ _2. A senha deve coincidir com a senha cadastrada._
 
 _**Cadastrar Usuário**_
 
-_* **Descrição:** O usuário informa seus dados para criar uma conta no o site de jogos_
+_* **Descrição:** O usuário informa seus dados para criar uma conta no site de jogos_
 
 _* **Resposável:** Usuário_
 
