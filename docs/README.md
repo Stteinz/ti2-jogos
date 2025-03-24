@@ -118,7 +118,7 @@ Para enfrentar esses desafios, nossa proposta foi planejada para garantir que ca
 
 ### 3.3. Modelagem dos processos
 
-[PROCESSO 1 - Cadastro de Usuários](processo-1-nome-do-processo.md "Detalhamento do Processo 1.")
+[Gerenciamento de Usuário](processo-1-nome-do-processo.md "Detalhamento do Processo 1.")
 
 [PROCESSO 2 - Nome do Processo](processo-2-nome-do-processo.md "Detalhamento do Processo 2.")
 
