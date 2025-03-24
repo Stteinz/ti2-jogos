@@ -17,49 +17,40 @@ Suporte a Múltiplos Idiomas: Disponibilizar o cadastro em diferentes idiomas pa
 
 #### Detalhamento das atividades
 
-_Descreva aqui cada uma das propriedades das atividades do processo 1. 
-Devem estar relacionadas com o modelo de processo apresentado anteriormente._
 
-_Os tipos de dados a serem utilizados são:_
+_**Logar Usuário**_
 
-_* **Área de texto** - campo texto de múltiplas linhas_
+_* **Descrição:** O usuário insere seu e-mail e senha na tela de login para acessar o site de jogos_
 
-_* **Caixa de texto** - campo texto de uma linha_
+_* **Resposável:** Usuário_
 
-_* **Número** - campo numérico_
+_* **Entrada:** E-mail e senha._
 
-_* **Data** - campo do tipo data (dd-mm-aaaa)_
+_* **Saída:** Login realizado, acesso do site concedido._
 
-_* **Hora** - campo do tipo hora (hh:mm:ss)_
-
-_* **Data e Hora** - campo do tipo data e hora (dd-mm-aaaa, hh:mm:ss)_
-
-_* **Imagem** - campo contendo uma imagem_
-
-_* **Seleção única** - campo com várias opções de valores que são mutuamente exclusivas (tradicional radio button ou combobox)_
-
-_* **Seleção múltipla** - campo com várias opções que podem ser selecionadas mutuamente (tradicional checkbox ou listbox)_
-
-_* **Arquivo** - campo de upload de documento_
-
-_* **Link** - campo que armazena uma URL_
-
-_* **Tabela** - campo formado por uma matriz de valores_
+_* **Regras de Negócio:**_ 
+_1. O e-mail deve estar cadastrado._
+_2. A senha deve coincidir com a senha cadastrada._
 
 
-**Nome da atividade 1**
+
+
+| **Campo**                               | **Tipo**         | **Restrições**                  | **Valor default**       |
+| ---                                     | ---              | ---                             | ---                     |
+| Email                                   | Caixa de Texto   | Obrigatório, formato de e-mail  | "Insira seu nickname..."|
+| Senha                                   | Caixa de Texto   | Mínimo de 8 caracteres          | "Insira a senha..."     |
+| Login com Google                        | Link             |               -                 |             -           |
+| Não possui cadastro? Cadastre-se agora! | Link             |                                 |             –           |
+
+| **Comandos**                            |  **Destino**                               | **Tipo**   |
+| ---                                     | ---                                        | ---        |
+| Entrar                                  | Acessar a tela de inicio                   | Default    |
+| Login com Google                        | Processo de autenticação via API do Google |  Link      |
+| Não possui cadastro? Cadastre-se agora! | Redireciona para a tela de Cadastro        |  Link      |
 
 ![login-wireframe](https://github.com/user-attachments/assets/8d13dacd-2c47-44cb-b29d-cd3c36c1d5c3)
 
 
-| **Campo**       | **Tipo**         | **Restrições** | **Valor default** |
-| ---             | ---              | ---            | ---               |
-| [Nome do campo] | [tipo de dados]  |                |                   |
-| ***Exemplo:***  |                  |                |                   |
-| login           | Caixa de Texto   | formato de e-mail |                |
-| senha           | Caixa de Texto   | mínimo de 8 caracteres |           |
-
-![wireframe-cadastro](https://github.com/user-attachments/assets/7f7de6d0-199e-4a9b-8e86-6408911ab25d)
 
 
 | **Comandos**         |  **Destino**                   | **Tipo** |
@@ -70,15 +61,36 @@ _* **Tabela** - campo formado por uma matriz de valores_
 | cadastrar            | Início do proceso de cadastro  |                   |
 
 
+
 **Nome da atividade 2**
+
+![wireframe-cadastro](https://github.com/user-attachments/assets/7f7de6d0-199e-4a9b-8e86-6408911ab25d)
+
+_**Cadastrar Usuário**_
+
+_* **Descrição:** O usuário informa seus dados para criar uma conta no o site de jogos_
+
+_* **Resposável:** Usuário_
+
+_* **Entrada:** E-mail e senha._
+
+_* **Saída:** Cadastro do usuário realizado, conta criada._
+
+_* **Regras de Negócio:**_ 
+_1. O e-mail não pode estar cadastrado anteriormente._
+_2. A senha deve ter pelo menos 8 caracteres._
 
 ![wireframe-editar-perfil](https://github.com/user-attachments/assets/c0ededa2-83e2-4d2c-9c0a-373e5e69e341)
 
 
-| **Campo**       | **Tipo**         | **Restrições** | **Valor default** |
-| ---             | ---              | ---            | ---               |
-| [Nome do campo] | [tipo de dados]  |                |                   |
-|                 |                  |                |                   |
+| **Campo**                           | **Tipo**         | **Restrições**                 | **Valor default**        |
+| ---                                 | ---              | ---                            | ---                      |
+| Nickname                            | Caixa de Texto   | Obrigatório, único             | "Insira seu nickname..." |
+| Email                               | Caixa de Texto   | Obrigatório, formato de e-mail | "Insira seu email..."    |
+| Senha                               | Caixa de Texto   | Obrigatório, formato de e-mail | "Insira seu senha..."    |
+| Cadastrar-se com Google             | Link             | Opcional                       |                          |
+| Já possui cadastro? Faça login aqui | Link             | Opcional                       |                          |
+
 
 | **Comandos**         |  **Destino**                   | **Tipo**          |
 | ---                  | ---                            | ---               |
