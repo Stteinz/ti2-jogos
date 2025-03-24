@@ -1,4 +1,4 @@
-### 3.3.1 Processo 1 – Cadastro de Usuários 
+### 3.3.1 Processo 1 – Gerenciamento de Usuários 
 
 Automatização de Verificação de Dados: Implementação de um sistema de validação automática para verificar se o e-mail informado já está cadastrado, evitando retrabalho para o usuário.
 
