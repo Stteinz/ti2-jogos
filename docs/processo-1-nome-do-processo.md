@@ -9,7 +9,8 @@ Melhoria na Acessibilidade: Garantir que o processo de cadastro seja totalmente 
 Suporte a Múltiplos Idiomas: Disponibilizar o cadastro em diferentes idiomas para atender a um público global
 
 
-![Modelagem - Processo 1 - TI2](https://github.com/user-attachments/assets/c83c71e2-ba44-408e-8c4e-c848d04eb8c3)
+![Cadastro Usuario Diagrama](https://github.com/user-attachments/assets/5d561369-77c2-4c27-ad28-839266e4fe6a)
+
 
 
 
