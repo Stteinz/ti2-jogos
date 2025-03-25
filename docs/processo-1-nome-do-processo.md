@@ -74,11 +74,10 @@ _2. A senha deve ter pelo menos 8 caracteres._
 | Já possui cadastro? Faça login aqui | Link             | Opcional                       |                          |
 
 
-| **Comandos**                     |  **Destino**                                            | **Tipo**              |
-| ---                              | ---                                                     | ---                   |
-| Cadastrar                        | Cadastra o usuário e Redireciona para a tela de início  | Default               |
-| Cancelar                         | Redireciona de volta para a tela de Login               | Cancel                |
-| Já possui uma conta? Faça login! | Redireciona para a tela de Login                        | Link                  |
+| **Comandos**                     |  **Destino**                                                      | **Tipo**              |
+| ---                              | ---                                                               | ---                   |
+| Salvar                           | Salva e Cadastra o usuário, redirecionando para a tela de início  | Default               |
+| Já possui uma conta? Faça login! | Redireciona para a tela de Login                                  | Link                  |
 
 
 
@@ -107,7 +106,8 @@ _2. A exclusão da conta deve solicitar uma confirmação antes de ser realizada
 | Email                 | Caixa de Texto   | Obrigatório, formato de e-mail                 | Email@email.com          |
 | Botão "Excluir conta" | Botão            | Requer confirmação do usuário antes de excluir |            -             |
 
-| **Comandos**  |  **Destino**                                               | **Tipo**              |
-| ---           | ---                                                        | ---                   |
-| Editar foto   | Permite o usuário selecionar e atualizar a foto de perfil  | Default               |
-| Excluir conta | Aciona o processo de exclusão da conta do usuário          | Cancel                |
+| **Comandos**      |  **Destino**                                               | **Tipo**              |
+| ---               | ---                                                        | ---                   |
+| Editar foto       | Permite o usuário selecionar e atualizar a foto de perfil  | Default               |
+| Salvar alterações | Permite o usuário selecionar e atualizar a foto de perfil  | Default               |
+| Excluir conta     | Aciona o processo de exclusão da conta do usuário          | Cancel                |
