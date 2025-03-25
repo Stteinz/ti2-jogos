@@ -1,0 +1,20 @@
+body {
+    background-color: #30106b;   
+}
+
+a {
+    color: inherit
+}
+
+#FundoClaro {
+    background-color: #553683
+}
+
+#navegacao {
+    background-color: #775b9b
+}
+
+.subtitulo {
+    font-size: 12px;
+    color: #baaacd
+}
