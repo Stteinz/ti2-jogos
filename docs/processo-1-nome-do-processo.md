@@ -16,7 +16,7 @@ Suporte a Múltiplos Idiomas: Disponibilizar o cadastro em diferentes idiomas pa
 #### Detalhamento das atividades
 
 
-_**Logar Usuário**_
+_**1. Logar Usuário**_
 
 
 _* **Descrição:** O usuário insere seu e-mail e senha na tela de login para acessar o site de jogos_
@@ -46,7 +46,7 @@ _2. A senha deve coincidir com a senha cadastrada._
 
 
 
-_**Cadastrar Usuário**_
+_**2. Cadastrar Usuário**_
 
 
 _* **Descrição:** O usuário informa seus dados para criar uma conta no site de jogos_
@@ -80,7 +80,7 @@ _2. A senha deve ter pelo menos 8 caracteres._
 
 
 
-_**Editar Perfil**_
+_**3. Editar Perfil**_
 
 
 _* **Descrição:** Permite ao usuário modificar suas informações cadastrais, como nickname e e-mail, além de alterar sua foto de perfil. O usuário também pode optar por excluir sua conta._
