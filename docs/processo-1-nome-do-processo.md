@@ -31,7 +31,8 @@ _* **Regras de Negócio:**_
 _1. O e-mail deve estar cadastrado._
 _2. A senha deve coincidir com a senha cadastrada._
 
-![login-wireframe](https://github.com/user-attachments/assets/8d13dacd-2c47-44cb-b29d-cd3c36c1d5c3)
+![login-usuario-ti2](https://github.com/user-attachments/assets/095a91c7-91ab-40a8-a0f6-5a138a9a11ba)
+
 
 | **Campo**                               | **Tipo**         | **Restrições**                     | **Valor default**       |
 | ---                                     | ---              | ---                                | ---                     |
@@ -61,7 +62,8 @@ _* **Regras de Negócio:**_
 _1. O e-mail não pode estar cadastrado anteriormente._
 _2. A senha deve ter pelo menos 8 caracteres._
 
-![wireframe-cadastro](https://github.com/user-attachments/assets/7f7de6d0-199e-4a9b-8e86-6408911ab25d)
+![cadastro-usuario-ti2](https://github.com/user-attachments/assets/1a5d80ea-7bef-4095-a975-3d299ef9720e)
+
 
 
 | **Campo**                           | **Tipo**         | **Restrições**                 | **Valor default**        |
@@ -95,7 +97,8 @@ _* **Regras de Negócio:**_
 _1. O e-mail deve ser válido e único no sistema_
 _2. A exclusão da conta deve solicitar uma confirmação antes de ser realizada._
 
-![wireframe-editar-perfil](https://github.com/user-attachments/assets/c0ededa2-83e2-4d2c-9c0a-373e5e69e341)
+![editar-perfil-ti2](https://github.com/user-attachments/assets/968247f9-4931-4e31-a8b9-beb2ed30be58)
+
 
 | **Campo**             | **Tipo**         | **Restrições**                                 | **Valor default**        |
 | ---                   | ---              | ---                                            | ---                      |
