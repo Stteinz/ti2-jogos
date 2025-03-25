@@ -1,7 +1,9 @@
-### 3.3.2 Processo 2 – NOME DO PROCESSO
+### 3.3.2 Processo 2 – Pesquisa e Gerenciamento de Comentário
 
-_Apresente aqui o nome e as oportunidades de melhoria para o processo 2. 
-Em seguida, apresente o modelo do processo 2, descrito no padrão BPMN._
+_Implementação de Filtros Avançados: Adicionar filtros por gênero, relevância e palavras-chave para facilitar a busca._
+
+_Moderação: Detectar linguagens ofensivas ou spam._
+
 
 ![Pesquisa e Comentário Diagrama](https://github.com/user-attachments/assets/64400476-0e3f-4725-b704-f3a8014b9f67)
 
@@ -37,6 +39,13 @@ _* **Arquivo** - campo de upload de documento_
 _* **Link** - campo que armazena uma URL_
 
 _* **Tabela** - campo formado por uma matriz de valores_
+
+
+![WhatsApp Image 2025-03-24 at 18 27 08](https://github.com/user-attachments/assets/de96005d-9c26-4e8c-9d42-e65de00ad3a2)
+![WhatsApp Image 2025-03-24 at 18 27 09](https://github.com/user-attachments/assets/eeede79c-1823-4ea2-8e52-f12f3734f5a0)
+![WhatsApp Image 2025-03-24 at 18 27 09-2](https://github.com/user-attachments/assets/cea6d550-5d37-41d5-96a3-0f5ee596e04f)
+![WhatsApp Image 2025-03-24 at 18 27 09-3](https://github.com/user-attachments/assets/47860ec1-f409-491e-a02a-d3d9e5bb609a)
+
 
 **Nome da atividade 1**
 
