@@ -13,7 +13,7 @@ _Moderação: Detectar linguagens ofensivas ou spam._
 #### Detalhamento das atividades
 
 
-**Tela Inicial (Home)**
+**Pesquisar Jogo**
 
 ![WhatsApp Image 2025-03-24 at 22 08 00-2](https://github.com/user-attachments/assets/6f71ab68-80fa-4a9c-817a-bbcf6a30b659)
 
@@ -27,20 +27,7 @@ _Moderação: Detectar linguagens ofensivas ou spam._
 | ---                  | ---                            | ---               |
 | Clique no Jogo       | Tela de Detalhes               | Link              |
 
-
-**Atividade 2**
-
-
-
-| **Campo**       | **Tipo**         | **Restrições**        | **Valor default** |
-| ---             | ---              | ---                   | ---               |
-| -  | -   | -  |                   |
-
-| **Comandos**    |  **Destino**        | **Tipo** |
-| ---             | ---                 | ---      |
-| -       | -  | Default  |
-
-**Tela de Resultados da Pesquisa**
+**Obter Resultados de Pesquisa**
 
 ![WhatsApp Image 2025-03-24 at 22 07 59-2](https://github.com/user-attachments/assets/420a2479-237a-49b8-9091-0dfcccabc7de)
 
@@ -54,7 +41,7 @@ _Moderação: Detectar linguagens ofensivas ou spam._
 | ---                  | ---                            | ---               |
 | Clique no Jogo       | Tela de Detalhes               | Link              |
 
-**Seção de Comentários**
+**Comentar sobre o jogo**
 
 ![WhatsApp Image 2025-03-24 at 22 07 59](https://github.com/user-attachments/assets/56faf688-548b-4a75-b3ba-45bc3f777fa5)
 
@@ -67,3 +54,12 @@ _Moderação: Detectar linguagens ofensivas ou spam._
 | ---                  | ---                            | ---               |
 | Publicar             | Exibir Comentário              | Botão             |
 
+**Verificar Comentários**
+
+| **Campo**       | **Tipo**         | **Restrições**        | **Valor default** |
+| ---             | ---              | ---                   | ---               |
+| -  | -   | -  |                   |
+
+| **Comandos**    |  **Destino**        | **Tipo** |
+| ---             | ---                 | ---      |
+| -       | -  | Default  |
