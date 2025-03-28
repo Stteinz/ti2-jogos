@@ -16,7 +16,7 @@ Suporte a Múltiplos Idiomas: Disponibilizar o cadastro em diferentes idiomas pa
 #### Detalhamento das atividades
 
 
-_**1. Logar Usuário**_
+_**Logar Usuário**_
 
 ![login-usuario-ti2](https://github.com/user-attachments/assets/095a91c7-91ab-40a8-a0f6-5a138a9a11ba)
 
@@ -44,7 +44,7 @@ _2. A senha deve coincidir com a senha cadastrada._
 
 
 
-_**2. Cadastrar Usuário**_
+_**Cadastrar Usuário**_
 
 ![cadastro-usuario-ti2](https://github.com/user-attachments/assets/1a5d80ea-7bef-4095-a975-3d299ef9720e)
 
@@ -75,7 +75,7 @@ _2. A senha deve ter pelo menos 8 caracteres._
 
 
 
-_**3. Editar Perfil**_
+_**Editar Perfil**_
 
 ![editar-perfil-ti2](https://github.com/user-attachments/assets/968247f9-4931-4e31-a8b9-beb2ed30be58)
 
