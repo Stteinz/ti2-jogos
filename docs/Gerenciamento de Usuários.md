@@ -36,7 +36,6 @@ _2. A senha deve coincidir com a senha cadastrada._
 | ---                                     | ---              | ---                                | ---                     |
 | Email                                   | Caixa de Texto   | Obrigatório, formato de e-mail     | "Insira seu nickname..."|
 | Senha                                   | Caixa de Texto   | Obrigatório Mínimo de 8 caracteres | "Insira a senha..."     |
-| Não possui cadastro? Cadastre-se agora! | Link             |                                    |             –           |
 
 | **Comandos**                            |  **Destino**                               | **Tipo**   |
 | ---                                     | ---                                        | ---        |
@@ -67,7 +66,6 @@ _2. A senha deve ter pelo menos 8 caracteres._
 | Nickname                            | Caixa de Texto   | Obrigatório, único             | "Insira seu nickname..." |
 | Email                               | Caixa de Texto   | Obrigatório, formato de e-mail | "Insira seu email..."    |
 | Senha                               | Caixa de Texto   | Obrigatório, formato de e-mail | "Insira seu senha..."    |
-| Já possui cadastro? Faça login aqui | Link             | Opcional                       |                          |
 
 
 | **Comandos**                     |  **Destino**                                                      | **Tipo**              |
@@ -99,7 +97,7 @@ _2. A exclusão da conta deve solicitar uma confirmação antes de ser realizada
 | Foto de perfil        | Imagem           | Opcional, formato de JPG/PNG                   | Editar foto              |
 | Nickname              | Caixa de Texto   | Obrigatório, único                             | "Nickname"               |
 | Email                 | Caixa de Texto   | Obrigatório, formato de e-mail                 | Email@email.com          |
-| Botão "Excluir conta" | Botão            | Requer confirmação do usuário antes de excluir |            -             |
+
 
 | **Comandos**      |  **Destino**                                               | **Tipo**              |
 | ---               | ---                                                        | ---                   |
