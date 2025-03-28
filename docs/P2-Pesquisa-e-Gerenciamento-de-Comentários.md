@@ -1,4 +1,4 @@
-### 3.3.2 Processo 2 – Pesquisa e Gerenciamento de Comentário
+### 3.3.2 Processo 2 – Pesquisa e Gerenciamento de Comentários
 
 _Implementação de Filtros Avançados: Adicionar filtros por gênero, relevância e palavras-chave para facilitar a busca._
 
