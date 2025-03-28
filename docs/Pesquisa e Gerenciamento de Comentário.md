@@ -41,37 +41,58 @@ _* **Link** - campo que armazena uma URL_
 _* **Tabela** - campo formado por uma matriz de valores_
 
 
-![WhatsApp Image 2025-03-24 at 22 08 00-2](https://github.com/user-attachments/assets/6f71ab68-80fa-4a9c-817a-bbcf6a30b659)
-![WhatsApp Image 2025-03-24 at 22 08 00](https://github.com/user-attachments/assets/a77bb316-02ed-40ca-b34b-83f0e810d48f)
-![WhatsApp Image 2025-03-24 at 22 07 59-2](https://github.com/user-attachments/assets/420a2479-237a-49b8-9091-0dfcccabc7de)
-![WhatsApp Image 2025-03-24 at 22 07 59](https://github.com/user-attachments/assets/56faf688-548b-4a75-b3ba-45bc3f777fa5)
+**Tela Inicial (Home)**
 
-
-**Nome da atividade 1**
-
-| **Campo**       | **Tipo**         | **Restrições** | **Valor default** |
-| ---             | ---              | ---            | ---               |
-| [Nome do campo] | [tipo de dados]  |                |                   |
-| ***Exemplo:***  |                  |                |                   |
-| login           | Caixa de Texto   | formato de e-mail |                |
-| senha           | Caixa de Texto   | mínimo de 8 caracteres |           |
-
-| **Comandos**         |  **Destino**                   | **Tipo** |
-| ---                  | ---                            | ---               |
-| [Nome do botão/link] | Atividade/processo de destino  | (default/cancel  ) |
-| ***Exemplo:***       |                                |                   |
-| entrar               | Fim do Processo 1              | default           |
-| cadastrar            | Início do proceso de cadastro  |                   |
-
-
-**Nome da atividade 2**
-
-| **Campo**       | **Tipo**         | **Restrições** | **Valor default** |
-| ---             | ---              | ---            | ---               |
-| [Nome do campo] | [tipo de dados]  |                |                   |
-|                 |                  |                |                   |
+| **Campo**         | **Tipo**         | **Restrições**        | **Valor default** |
+| ---               | ---              | ---                   | ---               |
+| Nome do Jogo      | Caixa de Texto   | Máximo 100 caracteres | Jogo              |
+| Descrição do Jogo | Área de Texto    | Máximo 300 caracteres | Lorem ipsum dolor sit amet, consectetur adipiscing elit     |
+| Imagem do Jogo    | Imagem           | Formato JPG, PNG      |         -         |
 
 | **Comandos**         |  **Destino**                   | **Tipo**          |
 | ---                  | ---                            | ---               |
-| [Nome do botão/link] | Atividade/processo de destino  | (default/cancel/  ) |
-|                      |                                |                   |
+| Clique no Jogo       | Tela de Detalhes               | Default           |
+
+
+![WhatsApp Image 2025-03-24 at 22 07 59](https://github.com/user-attachments/assets/56faf688-548b-4a75-b3ba-45bc3f777fa5)
+
+
+**Tela de Busca**
+
+![WhatsApp Image 2025-03-24 at 22 08 00](https://github.com/user-attachments/assets/a77bb316-02ed-40ca-b34b-83f0e810d48f)
+
+| **Campo**       | **Tipo**         | **Restrições**        | **Valor default** |
+| ---             | ---              | ---                   | ---               |
+| Barra de Busca  | Caixa de Texto   | Máximo 50 caracteres  |                   |
+
+| **Comandos**    |  **Destino**        | **Tipo** |
+| ---             | ---                 | ---      |
+| Pesquisar       | Tela de Resultados  | Default  |
+
+**Tela de Resultados da Pesquisa**
+
+![WhatsApp Image 2025-03-24 at 22 07 59-2](https://github.com/user-attachments/assets/420a2479-237a-49b8-9091-0dfcccabc7de)
+
+| **Campo**         | **Tipo**         | **Restrições**        | **Valor default** |
+| ---               | ---              | ---                   | ---               |
+| Nome do Jogo      | Caixa de Texto   | Máximo 100 caracteres | Jogo              |
+| Descrição do Jogo | Área de Texto    | Máximo 300 caracteres | Lorem ipsum dolor sit amet, consectetur adipiscing elit     |
+| Imagem do Jogo    | Imagem           | Formato JPG, PNG      |         -         |
+
+| **Comandos**         |  **Destino**                   | **Tipo**          |
+| ---                  | ---                            | ---               |
+| Clique no Jogo       | Tela de Detalhes               | Default           |
+
+**Seção de Comentários**
+
+![WhatsApp Image 2025-03-24 at 22 08 00-2](https://github.com/user-attachments/assets/6f71ab68-80fa-4a9c-817a-bbcf6a30b659)
+
+| **Campo**           | **Tipo**       | **Restrições**        | **Valor default**        |
+| ---                 | ---            | ---                   | ---                      |
+| Avatar do Usuário   | Imagem         | Formato JPG, PNG      |             -            |
+| Caixa de Comentário | Área de Texto  | Máximo 500 caracteres | "Escreva seu comentário" |
+
+| **Comandos**         |  **Destino**                   | **Tipo**          |
+| ---                  | ---                            | ---               |
+| Publicar             | Exibir Comentário              | Default           |
+
