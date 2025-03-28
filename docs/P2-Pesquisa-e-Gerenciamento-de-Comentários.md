@@ -54,7 +54,7 @@ _* **Tabela** - campo formado por uma matriz de valores_
 
 | **Comandos**         |  **Destino**                   | **Tipo**          |
 | ---                  | ---                            | ---               |
-| Clique no Jogo       | Tela de Detalhes               | Default           |
+| Clique no Jogo       | Tela de Detalhes               | Link              |
 
 
 **Tela de Busca**
