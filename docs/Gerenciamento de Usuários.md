@@ -18,6 +18,7 @@ Suporte a Múltiplos Idiomas: Disponibilizar o cadastro em diferentes idiomas pa
 
 _**1. Logar Usuário**_
 
+![login-usuario-ti2](https://github.com/user-attachments/assets/095a91c7-91ab-40a8-a0f6-5a138a9a11ba)
 
 _* **Descrição:** O usuário insere seu e-mail e senha na tela de login para acessar o site de jogos_
 
@@ -30,9 +31,6 @@ _* **Saída:** Login realizado, acesso do site concedido._
 _* **Regras de Negócio:**_ 
 _1. O e-mail deve estar cadastrado._
 _2. A senha deve coincidir com a senha cadastrada._
-
-![login-usuario-ti2](https://github.com/user-attachments/assets/095a91c7-91ab-40a8-a0f6-5a138a9a11ba)
-
 
 | **Campo**                               | **Tipo**         | **Restrições**                     | **Valor default**       |
 | ---                                     | ---              | ---                                | ---                     |
@@ -49,6 +47,7 @@ _2. A senha deve coincidir com a senha cadastrada._
 
 _**2. Cadastrar Usuário**_
 
+![cadastro-usuario-ti2](https://github.com/user-attachments/assets/1a5d80ea-7bef-4095-a975-3d299ef9720e)
 
 _* **Descrição:** O usuário informa seus dados para criar uma conta no site de jogos_
 
@@ -61,9 +60,6 @@ _* **Saída:** Cadastro do usuário realizado, conta criada._
 _* **Regras de Negócio:**_ 
 _1. O e-mail não pode estar cadastrado anteriormente._
 _2. A senha deve ter pelo menos 8 caracteres._
-
-![cadastro-usuario-ti2](https://github.com/user-attachments/assets/1a5d80ea-7bef-4095-a975-3d299ef9720e)
-
 
 
 | **Campo**                           | **Tipo**         | **Restrições**                 | **Valor default**        |
@@ -83,6 +79,7 @@ _2. A senha deve ter pelo menos 8 caracteres._
 
 _**3. Editar Perfil**_
 
+![editar-perfil-ti2](https://github.com/user-attachments/assets/968247f9-4931-4e31-a8b9-beb2ed30be58)
 
 _* **Descrição:** Permite ao usuário modificar suas informações cadastrais, como nickname e e-mail, além de alterar sua foto de perfil. O usuário também pode optar por excluir sua conta._
 
@@ -95,8 +92,6 @@ _* **Saída:** Perfil atualizado com os novos dados inseridos ou a confirmação
 _* **Regras de Negócio:**_ 
 _1. O e-mail deve ser válido e único no sistema_
 _2. A exclusão da conta deve solicitar uma confirmação antes de ser realizada._
-
-![editar-perfil-ti2](https://github.com/user-attachments/assets/968247f9-4931-4e31-a8b9-beb2ed30be58)
 
 
 | **Campo**             | **Tipo**         | **Restrições**                                 | **Valor default**        |
