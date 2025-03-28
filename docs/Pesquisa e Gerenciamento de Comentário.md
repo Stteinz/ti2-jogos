@@ -43,6 +43,8 @@ _* **Tabela** - campo formado por uma matriz de valores_
 
 **Tela Inicial (Home)**
 
+![WhatsApp Image 2025-03-24 at 22 08 00-2](https://github.com/user-attachments/assets/6f71ab68-80fa-4a9c-817a-bbcf6a30b659)
+
 | **Campo**         | **Tipo**         | **Restrições**        | **Valor default** |
 | ---               | ---              | ---                   | ---               |
 | Nome do Jogo      | Caixa de Texto   | Máximo 100 caracteres | Jogo              |
@@ -52,9 +54,6 @@ _* **Tabela** - campo formado por uma matriz de valores_
 | **Comandos**         |  **Destino**                   | **Tipo**          |
 | ---                  | ---                            | ---               |
 | Clique no Jogo       | Tela de Detalhes               | Default           |
-
-
-![WhatsApp Image 2025-03-24 at 22 07 59](https://github.com/user-attachments/assets/56faf688-548b-4a75-b3ba-45bc3f777fa5)
 
 
 **Tela de Busca**
@@ -85,7 +84,7 @@ _* **Tabela** - campo formado por uma matriz de valores_
 
 **Seção de Comentários**
 
-![WhatsApp Image 2025-03-24 at 22 08 00-2](https://github.com/user-attachments/assets/6f71ab68-80fa-4a9c-817a-bbcf6a30b659)
+![WhatsApp Image 2025-03-24 at 22 07 59](https://github.com/user-attachments/assets/56faf688-548b-4a75-b3ba-45bc3f777fa5)
 
 | **Campo**           | **Tipo**       | **Restrições**        | **Valor default**        |
 | ---                 | ---            | ---                   | ---                      |
