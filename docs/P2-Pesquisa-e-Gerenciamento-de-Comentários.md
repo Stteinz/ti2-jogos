@@ -57,17 +57,17 @@ _* **Tabela** - campo formado por uma matriz de valores_
 | Clique no Jogo       | Tela de Detalhes               | Link              |
 
 
-**Tela de Busca**
+**Atividade 2**
 
-![WhatsApp Image 2025-03-24 at 22 08 00](https://github.com/user-attachments/assets/a77bb316-02ed-40ca-b34b-83f0e810d48f)
+
 
 | **Campo**       | **Tipo**         | **Restrições**        | **Valor default** |
 | ---             | ---              | ---                   | ---               |
-| Barra de Busca  | Caixa de Texto   | Máximo 50 caracteres  |                   |
+| -  | -   | -  |                   |
 
 | **Comandos**    |  **Destino**        | **Tipo** |
 | ---             | ---                 | ---      |
-| Pesquisar       | Tela de Resultados  | Default  |
+| -       | -  | Default  |
 
 **Tela de Resultados da Pesquisa**
 
@@ -81,7 +81,7 @@ _* **Tabela** - campo formado por uma matriz de valores_
 
 | **Comandos**         |  **Destino**                   | **Tipo**          |
 | ---                  | ---                            | ---               |
-| Clique no Jogo       | Tela de Detalhes               | Default           |
+| Clique no Jogo       | Tela de Detalhes               | Link              |
 
 **Seção de Comentários**
 
@@ -94,5 +94,5 @@ _* **Tabela** - campo formado por uma matriz de valores_
 
 | **Comandos**         |  **Destino**                   | **Tipo**          |
 | ---                  | ---                            | ---               |
-| Publicar             | Exibir Comentário              | Default           |
+| Publicar             | Exibir Comentário              | Botão             |
 
