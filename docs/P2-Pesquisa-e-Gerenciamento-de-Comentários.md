@@ -58,10 +58,19 @@ _Moderação: Detectar linguagens ofensivas ou spam._
 ![Gerenciar Comentários - Wireframe](https://github.com/user-attachments/assets/dfe7df49-df19-4a28-ab8b-4e35988029fa)
 
 
-| **Campo**       | **Tipo**         | **Restrições**        | **Valor default** |
-| ---             | ---              | ---                   | ---               |
-| -  | -   | -  |                   |
+| **Campo**           | **Tipo**        | **Restrições**                     | **Valor default** |
+| ---                 | ---             | ---                                | ---               |
+| Avatar do Usuário   | Imagem          | Formato JPG, PNG                   |           -       |
+| Nome do Usuário     | Caixa de Texto  | Obrigatório                        | Usuário           |
+| Jogo Relacionado    | Caixa de Texto  | Obrigatório                        | Jogo              |
+| Data do Comentário  | Data            | Obrigatório, formato dd-mm-aaaa    | Data atual        |
+| Caixa de Comentário | Área de Texto   | Máximo 500 caracteres              | Lorem ipsum dolor sit amet, consectetur|
 
-| **Comandos**    |  **Destino**        | **Tipo** |
-| ---             | ---                 | ---      |
-| -       | -  | Default  |
+
+
+
+| **Comandos**    |  **Destino**              | **Tipo** |
+| ---             | ---                       | ---      |
+| Aprovar  | Atualizar Status para "Aprovado" | Botão    |
+| Rejeitar | Atualizar Status para "Reprovado"| Botão    |
+| Excluir  | Remover Comentário da Base       | Botão    |
