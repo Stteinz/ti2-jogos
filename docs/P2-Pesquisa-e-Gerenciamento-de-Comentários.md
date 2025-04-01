@@ -55,6 +55,8 @@ _Moderação: Detectar linguagens ofensivas ou spam._
 | Publicar             | Exibir Comentário              | Botão             |
 
 **Verificar Comentários**
+![Gerenciar Comentários - Wireframe](https://github.com/user-attachments/assets/dfe7df49-df19-4a28-ab8b-4e35988029fa)
+
 
 | **Campo**       | **Tipo**         | **Restrições**        | **Valor default** |
 | ---             | ---              | ---                   | ---               |
