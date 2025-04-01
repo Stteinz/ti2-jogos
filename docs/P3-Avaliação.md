@@ -1,9 +1,9 @@
-### 3.3.3 Processo 3 – NOME DO PROCESSO
+### 3.3.3 Processo 3 – Avaliação de Jogo
 
 _Apresente aqui o nome e as oportunidades de melhoria para o processo 3. 
 Em seguida, apresente o modelo do processo 3, descrito no padrão BPMN._
 
-![Exemplo de um Modelo BPMN do PROCESSO 3](images/process.png "Modelo BPMN do Processo 3.")
+![Processo de Avaliação](docs/images/Processo 3 - Avaliação Diagrama.png)
 
 
 #### Detalhamento das atividades
