@@ -1,5 +1,5 @@
 body {
-    background-color: #30106b;   
+    background-color: #17153B;   
 }
 
 a {
@@ -11,10 +11,36 @@ a {
 }
 
 #navegacao {
-    background-color: #775b9b
+    background-color: #433D8B
 }
 
 .subtitulo {
     font-size: 12px;
     color: #baaacd
+}
+
+.principal {
+    background-color: #2E236C;
+    color: white;
+}
+
+.tag {
+    font-size:x-small;
+    background-color: #433D8B;
+    display: inline;
+    padding: 5px;
+    margin: 3px;
+}
+
+.nota {
+    display: inline;
+}
+
+.abaComentario {
+    background-color: #433D8B ;
+}
+
+.textoComentario {
+    background-color: #17153B;
+    color: white;
 }
