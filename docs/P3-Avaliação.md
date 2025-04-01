@@ -3,7 +3,7 @@
 _Apresente aqui o nome e as oportunidades de melhoria para o processo 3. 
 Em seguida, apresente o modelo do processo 3, descrito no padrão BPMN._
 
-![Processo de Avaliação](docs/images/Processo 3 - Avaliação Diagrama.png)
+![Processo de Avaliação](https://github.com/ICEI-PUC-Minas-PMGES-TI/pmg-es-2025-1-ti2-3687100-jogos-ti-2/blob/main/docs/images/Processo%203%20-%20Avaliação%20Diagrama.png)
 
 
 #### Detalhamento das atividades
