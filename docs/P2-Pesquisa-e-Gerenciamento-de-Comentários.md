@@ -43,7 +43,8 @@ _Moderação: Detectar linguagens ofensivas ou spam._
 
 **Comentar sobre o jogo**
 
-![WhatsApp Image 2025-03-24 at 22 07 59](https://github.com/user-attachments/assets/56faf688-548b-4a75-b3ba-45bc3f777fa5)
+![Comentar-Wireframe](https://github.com/user-attachments/assets/64cbbf10-ff64-4c41-9b82-86e3ed0cba1b)
+
 
 | **Campo**           | **Tipo**       | **Restrições**        | **Valor default**        |
 | ---                 | ---            | ---                   | ---                      |
