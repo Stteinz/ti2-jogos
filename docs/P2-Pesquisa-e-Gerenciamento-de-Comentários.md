@@ -15,17 +15,15 @@ _Moderação: Detectar linguagens ofensivas ou spam._
 
 **Pesquisar Jogo**
 
-![WhatsApp Image 2025-03-24 at 22 08 00-2](https://github.com/user-attachments/assets/6f71ab68-80fa-4a9c-817a-bbcf6a30b659)
+![Pesquisar-Jogo-Wireframe](https://github.com/user-attachments/assets/f53496d3-070a-4596-a763-a14c9da11bf2)
 
 | **Campo**         | **Tipo**         | **Restrições**        | **Valor default** |
 | ---               | ---              | ---                   | ---               |
-| Nome do Jogo      | Caixa de Texto   | Máximo 100 caracteres | Jogo              |
-| Descrição do Jogo | Área de Texto    | Máximo 300 caracteres | Lorem ipsum dolor sit amet, consectetur adipiscing elit     |
-| Imagem do Jogo    | Imagem           | Formato JPG, PNG      |         -         |
+| Descrição da Busca| Caixa de Texto   | Máximo 100 caracteres | -                 |
 
 | **Comandos**         |  **Destino**                   | **Tipo**          |
 | ---                  | ---                            | ---               |
-| Clique no Jogo       | Tela de Detalhes               | Link              |
+| Clique na Lupa       | Tela de Detalhes (Comentários) | Botão              |
 
 **Obter Resultados de Pesquisa**
 
