@@ -23,7 +23,7 @@ _Moderação: Detectar linguagens ofensivas ou spam._
 
 | **Comandos**         |  **Destino**                   | **Tipo**          |
 | ---                  | ---                            | ---               |
-| Clique na Lupa       | Tela de Detalhes (Comentários) | Botão              |
+| Clique na Lupa       | Tela de Obter Pesquisa         | Botão              |
 
 **Obter Resultados de Pesquisa**
 
