@@ -38,6 +38,33 @@ _* **Link** - campo que armazena uma URL_
 
 _* **Tabela** - campo formado por uma matriz de valores_
 
+
+**Pesquisar Jogo**
+
+![Pesquisar-Jogo-Wireframe](https://github.com/user-attachments/assets/f53496d3-070a-4596-a763-a14c9da11bf2)
+
+| **Campo**         | **Tipo**         | **Restrições**        | **Valor default** |
+| ---               | ---              | ---                   | ---               |
+| Descrição da Busca| Caixa de Texto   | Máximo 100 caracteres | -                 |
+
+| **Comandos**         |  **Destino**                   | **Tipo**          |
+| ---                  | ---                            | ---               |
+| Clique na Lupa       | Tela de Obter Pesquisa         | Botão              |
+
+**Obter Resultados de Pesquisa**
+
+![WhatsApp Image 2025-03-24 at 22 07 59-2](https://github.com/user-attachments/assets/420a2479-237a-49b8-9091-0dfcccabc7de)
+
+| **Campo**         | **Tipo**         | **Restrições**        | **Valor default** |
+| ---               | ---              | ---                   | ---               |
+| Nome do Jogo      | Caixa de Texto   | Máximo 100 caracteres | Jogo              |
+| Descrição do Jogo | Área de Texto    | Máximo 300 caracteres | Lorem ipsum dolor sit amet, consectetur adipiscing elit     |
+| Imagem do Jogo    | Imagem           | Formato JPG, PNG      |         -         |
+
+| **Comandos**         |  **Destino**                   | **Tipo**          |
+| ---                  | ---                            | ---               |
+| Clique no Jogo       | Tela de Detalhes               | Link              |
+
 **Nome da atividade 1**
 
 | **Campo**       | **Tipo**         | **Restrições** | **Valor default** |
