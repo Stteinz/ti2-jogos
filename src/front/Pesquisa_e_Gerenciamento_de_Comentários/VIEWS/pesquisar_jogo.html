@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Recommandages</title>
+    <title>Recomendações</title>
     <style>
         body {
             background-color: #30106b;
@@ -25,10 +25,73 @@
             border-radius: 10px;
         }
 
-        #navegacao {
+        .navbar {
             background-color: #775b9b;
-            padding: 15px;
-            text-align: center;
+            padding: 15px 0;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .navbar-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+        }
+
+        .navbar-brand {
+            display: flex;
+            align-items: center;
+            font-weight: bold;
+            font-size: 1.2em;
+        }
+
+        .navbar-brand i {
+            margin-right: 10px;
+        }
+
+        .navbar-nav {
+            list-style: none;
+            display: flex;
+            gap: 15px;
+            margin: 0;
+            padding: 0;
+        }
+
+        .nav-link {
+            padding: 8px 12px;
+            border-radius: 5px;
+        }
+
+        .nav-link.active, .nav-link:hover {
+            background-color: #684c8b;
+        }
+
+        .search-form {
+            display: flex;
+            align-items: center;
+        }
+
+        .search-input {
+            padding: 6px 10px;
+            border: none;
+            border-radius: 5px 0 0 5px;
+        }
+
+        .search-button {
+            padding: 6px 10px;
+            border: none;
+            border-radius: 0 5px 5px 0;
+            background-color: #684c8b;
+            color: white;
+            cursor: pointer;
         }
 
         .subtitulo {
@@ -51,38 +114,61 @@
             line-height: 1.5;
         }
     </style>
+    <!-- Ícones Lucide (se necessário) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
 </head>
 <body>
-    <div id="navegacao">
-        <!-- Espaço para links de navegação -->
-        Menu de Navegação
+    <div class="app">
+        <nav class="navbar">
+            <div class="container">
+                <div class="navbar-content">
+                    <a href="#" class="navbar-brand">
+                        <i data-lucide="message-square"></i>
+                        <span>Gerenciamento de Comentários</span>
+                    </a>
+                    <ul class="navbar-nav">
+                        <li><a href="#" class="nav-link active">Home</a></li>
+                        <li><a href="#" class="nav-link">Perfil</a></li>
+                        <li><a href="#" class="nav-link">Contato</a></li>
+                    </ul>
+                    <form class="search-form">
+                        <input type="search" placeholder="Pesquisar..." class="search-input">
+                        <button type="submit" class="search-button">Buscar</button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+
+        <div id="FundoClaro">
+            <h1>Recomendações</h1>
+
+            <div class="subtitulo">Nossas recomendações de jogos</div>
+
+            <h2>Jogo 1</h2>
+            <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit.<br>
+                Pellentesque varius sapien ut lorem consequat, ac ornare orci ornare.<br>
+                Nunc lacus nisi, cursus a ultricies...
+            </p>
+
+            <h2>Jogo 2</h2>
+            <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit.<br>
+                Pellentesque varius sapien ut lorem consequat, ac ornare orci ornare.<br>
+                Nunc lacus nisi, cursus a ultricies...
+            </p>
+
+            <h2>Jogo 3</h2>
+            <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit.<br>
+                Pellentesque varius sapien ut lorem consequat, ac ornare orci ornare.<br>
+                Nunc lacus nisi, cursus a ultricies...
+            </p>
+        </div>
     </div>
 
-    <div id="FundoClaro">
-        <h1>Recommandages</h1>
-
-        <div class="subtitulo">Nossas recomendações de jogos</div>
-
-        <h2>Jogo 1</h2>
-        <p>
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit.<br>
-            Pellentesque varius sapien ut lorem consequat, ac ornare orci ornare.<br>
-            Nunc lacus nisi, cursus a ultricies...
-        </p>
-
-        <h2>Jogo 2</h2>
-        <p>
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit.<br>
-            Pellentesque varius sapien ut lorem consequat, ac ornare orci ornare.<br>
-            Nunc lacus nisi, cursus a ultricies...
-        </p>
-
-        <h2>Jogo 3</h2>
-        <p>
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit.<br>
-            Pellentesque varius sapien ut lorem consequat, ac ornare orci ornare.<br>
-            Nunc lacus nisi, cursus a ultricies...
-        </p>
-    </div>
+    <script>
+        lucide.createIcons(); // Ativa os ícones
+    </script>
 </body>
 </html>
