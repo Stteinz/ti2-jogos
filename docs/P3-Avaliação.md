@@ -22,10 +22,25 @@ Em seguida, apresente o modelo do processo 3, descrito no padrão BPMN._
 | Clique na Lupa       | Tela de Obter Pesquisa         | Botão             |
 
 
-**Obter Resultados da Pesquisa**
+**Obter Resultados de Pesquisa**
+
+![WhatsApp Image 2025-03-24 at 22 07 59-2](https://github.com/user-attachments/assets/420a2479-237a-49b8-9091-0dfcccabc7de)
+
+| **Campo**         | **Tipo**         | **Restrições**        | **Valor default** |
+| ---               | ---              | ---                   | ---               |
+| Nome do Jogo      | Caixa de Texto   | Máximo 100 caracteres | Jogo              |
+| Descrição do Jogo | Área de Texto    | Máximo 300 caracteres | Lorem ipsum dolor sit amet, consectetur adipiscing elit     |
+| Imagem do Jogo    | Imagem           | Formato JPG, PNG      |         -         |
+
+| **Comandos**         |  **Destino**                   | **Tipo**          |
+| ---                  | ---                            | ---               |
+| Clique no Jogo       | Tela de Detalhes               | Link              |
 
 
-![WhatsApp Image 2025-04-04 at 19 20 10-2](https://github.com/user-attachments/assets/de64ddbe-e360-46ac-8725-4a42a87497b1)
+**Avaliar Jogo**
+
+![tela-avaliacao](https://github.com/user-attachments/assets/27ce4f98-b3c3-4127-992d-fee24d4b95be)
+![avaliacao-wireframe](https://github.com/user-attachments/assets/61b35618-f73c-40d5-b362-c0aa081d3d79)
 
 | **Campo**       | **Tipo**         | **Restrições** | **Valor default** |
 | ---             | ---              | ---            | ---               |
@@ -40,22 +55,4 @@ Em seguida, apresente o modelo do processo 3, descrito no padrão BPMN._
 | ***Exemplo:***       |                                |                   |
 | entrar               | Fim do Processo 1              | default           |
 | cadastrar            | Início do proceso de cadastro  |                   |
-
-
-
-**Avaliar Jogo**
-
-![tela-avaliacao](https://github.com/user-attachments/assets/27ce4f98-b3c3-4127-992d-fee24d4b95be)
-![avaliacao-wireframe](https://github.com/user-attachments/assets/61b35618-f73c-40d5-b362-c0aa081d3d79)
-
-| **Campo**       | **Tipo**         | **Restrições** | **Valor default** |
-| ---             | ---              | ---            | ---               |
-| [Nome do campo] | [tipo de dados]  |                |                   |
-|                 |                  |                |                   |
-
-| **Comandos**         |  **Destino**                   | **Tipo**          |
-| ---                  | ---                            | ---               |
-| [Nome do botão/link] | Atividade/processo de destino  | (default/cancel/  ) |
-|                      |                                |                   |
-
 
