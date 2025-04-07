@@ -42,12 +42,11 @@ Em seguida, apresente o modelo do processo 3, descrito no padrão BPMN._
 ![tela-avaliacao](https://github.com/user-attachments/assets/27ce4f98-b3c3-4127-992d-fee24d4b95be)
 ![avaliacao-wireframe](https://github.com/user-attachments/assets/61b35618-f73c-40d5-b362-c0aa081d3d79)
 
-| **Campo**       | **Tipo**         | **Restrições** | **Valor default** |
-| ---             | ---              | ---            | ---               |
-| [Nome do campo] | [tipo de dados]  |                |                   |
-| ***Exemplo:***  |                  |                |                   |
-| login           | Caixa de Texto   | formato de e-mail |                |
-| senha           | Caixa de Texto   | mínimo de 8 caracteres |           |
+| **Campo**           | **Tipo**            | **Restrições**                        | **Valor default** |
+| ---                 | ---                 | ---                                   | ---               |
+| Avatar do Usuário   | Imagem              | Formato JPG, PNG                      |           -       |
+| Nome do Usuário     | Caixa de Texto      | Obrigatório                           | Usuário           |
+| Comentário          | Área de Texto       | Opcional, máximo de 1000 caracteres   | Usuário           |
 
 | **Comandos**  |  **Destino**                           | **Tipo**        |
 | ---           | ---                                    | ---             |
