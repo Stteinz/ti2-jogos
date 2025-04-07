@@ -41,7 +41,8 @@ _Moderação: Detectar linguagens ofensivas ou spam._
 
 **Comentar sobre o jogo**
 
-![Comentar-Wireframe](https://github.com/user-attachments/assets/64cbbf10-ff64-4c41-9b82-86e3ed0cba1b)
+![processo2](https://github.com/user-attachments/assets/90894ed6-4ab6-4a5b-9d8f-e77cb4333b1b)
+
 
 
 | **Campo**           | **Tipo**       | **Restrições**        | **Valor default**        |
