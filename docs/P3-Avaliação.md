@@ -47,7 +47,7 @@ Em seguida, apresente o modelo do processo 3, descrito no padrão BPMN._
 | Avatar do Usuário   | Imagem              | Formato JPG, PNG                      |           -       |
 | Nome do Usuário     | Caixa de Texto      | Obrigatório                           | Usuário           |
 | Comentário          | Área de Texto       | Opcional, máximo de 1000 caracteres   | Usuário           |
-| Notas               | Número              | 1 a 5                                 | -           |
+| Notas               | Seleção única       | 1 a 5                                 | -           |
 
 | **Comandos**  |  **Destino**                           | **Tipo**        |
 | ---           | ---                                    | ---             |
