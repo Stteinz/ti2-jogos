@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Recommandages</title>
+    <title>GameHub</title>
+    <link rel="icon" href="/src/img/GameHub.png" type="image/png"/> <!--icone da guia-->
     <style>
         body {
             background-color: #30106b;
@@ -43,12 +44,32 @@
 
         h2 {
             color: #e0d0f0;
+            text-align: center;
             border-bottom: 1px solid #baaacd;
             padding-bottom: 5px;
         }
 
         p {
             line-height: 1.5;
+        }
+        .gameCard {
+            padding-top: 2rem;
+            padding-left: 3rem;
+            padding-right: 3rem;
+            display: block;
+            gap: 20px;
+        }
+        .gameCard a h2:hover {
+            color: #baaacd;
+        }
+        .recomendacoesGames {
+            border-top: 1px solid #baaacd;
+            display: flex;
+            margin-bottom: 5rem;
+        }
+        .popularesGames {
+            border-top: 1px solid #baaacd;
+            display: flex;
         }
     </style>
 </head>
@@ -59,30 +80,86 @@
     </div>
 
     <div id="FundoClaro">
-        <h1>Recommandages</h1>
+        <h1>Recomendações</h1>
 
-        <div class="subtitulo">Nossas recomendações de jogos</div>
+        <div class="recomendacoesGames">
+            <div class="gameCard">
+                <a href="#" class="imgGame">
+                    <img src="https://placehold.jp/433D8B/ffffff/300x200.png" alt="placeholder game">
+                </a>
+                <a href="#"><h2>Jogo 1</h2></a>
+                <p>
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit.<br>
+                    Pellentesque varius sapien ut lorem consequat, ac ornare orci ornare.<br>
+                    Nunc lacus nisi, cursus a ultricies...
+                </p>
+            </div>
+            
+            <div class="gameCard">
+                <a href="#" class="imgGame">
+                    <img src="https://placehold.jp/433D8B/ffffff/300x200.png" alt="placeholder game">
+                </a>
+                <a href="#"><h2>Jogo 2</h2></a>
+                <p>
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit.<br>
+                    Pellentesque varius sapien ut lorem consequat, ac ornare orci ornare.<br>
+                    Nunc lacus nisi, cursus a ultricies...
+                </p>
+            </div>
+            
+            <div class="gameCard">
+                <a href="#" class="imgGame">
+                    <img src="https://placehold.jp/433D8B/ffffff/300x200.png" alt="placeholder game">
+                </a>
+                <a href="#"><h2>Jogo 3</h2></a>
+                <p>
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit.<br>
+                    Pellentesque varius sapien ut lorem consequat, ac ornare orci ornare.<br>
+                    Nunc lacus nisi, cursus a ultricies...
+                </p>
+            </div>
+        </div>
 
-        <h2>Jogo 1</h2>
-        <p>
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit.<br>
-            Pellentesque varius sapien ut lorem consequat, ac ornare orci ornare.<br>
-            Nunc lacus nisi, cursus a ultricies...
-        </p>
-
-        <h2>Jogo 2</h2>
-        <p>
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit.<br>
-            Pellentesque varius sapien ut lorem consequat, ac ornare orci ornare.<br>
-            Nunc lacus nisi, cursus a ultricies...
-        </p>
-
-        <h2>Jogo 3</h2>
-        <p>
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit.<br>
-            Pellentesque varius sapien ut lorem consequat, ac ornare orci ornare.<br>
-            Nunc lacus nisi, cursus a ultricies...
-        </p>
+        <h1>Populares</h1>
+        
+        <div class="popularesGames">
+            <div class="gameCard">
+                <a href="#" class="imgGame">
+                    <img src="https://placehold.jp/433D8B/ffffff/300x200.png" alt="placeholder game">
+                </a>
+                <a href="#"><h2>Jogo 1</h2></a>
+                <p>
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit.<br>
+                    Pellentesque varius sapien ut lorem consequat, ac ornare orci ornare.<br>
+                    Nunc lacus nisi, cursus a ultricies...
+                </p>
+            </div>
+            
+            <div class="gameCard">
+                <a href="#" class="imgGame">
+                    <img src="https://placehold.jp/433D8B/ffffff/300x200.png" alt="placeholder game">
+                </a>
+                <a href="#"><h2>Jogo 2</h2></a>
+                <p>
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit.<br>
+                    Pellentesque varius sapien ut lorem consequat, ac ornare orci ornare.<br>
+                    Nunc lacus nisi, cursus a ultricies...
+                </p>
+            </div>
+            
+            <div class="gameCard">
+                <a href="#" class="imgGame">
+                    <img src="https://placehold.jp/433D8B/ffffff/300x200.png" alt="placeholder game">
+                </a>
+                <a href="#"><h2>Jogo 3</h2></a>
+                <p>
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit.<br>
+                    Pellentesque varius sapien ut lorem consequat, ac ornare orci ornare.<br>
+                    Nunc lacus nisi, cursus a ultricies...
+                </p>
+            </div>
+        </div>
     </div>
 </body>
 </html>
+    
