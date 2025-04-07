@@ -37,7 +37,19 @@ _* **Link** - campo que armazena uma URL_
 
 _* **Tabela** - campo formado por uma matriz de valores_
 
-**Nome da atividade 1**
+**Pesquisar Jogo**
+
+![pesquisar-jogo-wireframe](https://github.com/user-attachments/assets/4ba80acd-ca9c-400f-a5ba-6c7f9e48d16f)
+
+| **Campo**         | **Tipo**         | **Restrições**        | **Valor default** |
+| ---               | ---              | ---                   | ---               |
+| Descrição da Busca| Caixa de Texto   | Máximo 100 caracteres | -                 |
+
+| **Comandos**         |  **Destino**                   | **Tipo**          |
+| ---                  | ---                            | ---               |
+| Clique na Lupa       | Tela de Obter Pesquisa         | Botão             |
+
+
 
 ![avaliacao-wireframe](https://github.com/user-attachments/assets/61b35618-f73c-40d5-b362-c0aa081d3d79)
 
