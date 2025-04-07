@@ -1,7 +1,9 @@
 ### 3.3.3 Processo 3 – Avaliação de Jogo
 
 Facilitar a navegação e usabilidade: Implementar feedback visual ao passar o mouse sobre as estrelas, uma vez que melhora a experiência do usuário ao mostrar claramente qual nota ele está prestes a selecionar.
+
 Confirmar envio com mensagem: notificar o usuário de "Avaliação enviada com sucesso".
+
 Validar envio: impedir o envio sem selecionar uma nota.
 
 ![Processo de Avaliação](https://github.com/ICEI-PUC-Minas-PMGES-TI/pmg-es-2025-1-ti2-3687100-jogos-ti-2/blob/main/docs/images/Processo%203%20-%20Avaliação%20Diagrama.png)
