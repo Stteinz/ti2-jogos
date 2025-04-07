@@ -1,43 +1,12 @@
-### 3.3.4 Processo 4 – NOME DO PROCESSO
+### 3.3.4 Processo 4 – Recomendação
 
-_Apresente aqui o nome e as oportunidades de melhoria para o processo 4. 
-Em seguida, apresente o modelo do processo 4, descrito no padrão BPMN._
+_Implementação de Recomendações: Baseado na experiência do usuário, a plataforma sugere outros jogos que possam ser do seu interesse._
 
 ![processo_4 Diagrama](https://github.com/user-attachments/assets/18307bec-9f10-4d32-9291-f8bb943e936f)
 
 
 
 #### Detalhamento das atividades
-
-_Descreva aqui cada uma das propriedades das atividades do processo 4. 
-Devem estar relacionadas com o modelo de processo apresentado anteriormente._
-
-_Os tipos de dados a serem utilizados são:_
-
-_* **Área de texto** - campo texto de múltiplas linhas_
-
-_* **Caixa de texto** - campo texto de uma linha_
-
-_* **Número** - campo numérico_
-
-_* **Data** - campo do tipo data (dd-mm-aaaa)_
-
-_* **Hora** - campo do tipo hora (hh:mm:ss)_
-
-_* **Data e Hora** - campo do tipo data e hora (dd-mm-aaaa, hh:mm:ss)_
-
-_* **Imagem** - campo contendo uma imagem_
-
-_* **Seleção única** - campo com várias opções de valores que são mutuamente exclusivas (tradicional radio button ou combobox)_
-
-_* **Seleção múltipla** - campo com várias opções que podem ser selecionadas mutuamente (tradicional checkbox ou listbox)_
-
-_* **Arquivo** - campo de upload de documento_
-
-_* **Link** - campo que armazena uma URL_
-
-_* **Tabela** - campo formado por uma matriz de valores_
-
 
 **Pesquisar Jogo**
 
@@ -65,31 +34,41 @@ _* **Tabela** - campo formado por uma matriz de valores_
 | ---                  | ---                            | ---               |
 | Clique no Jogo       | Tela de Detalhes               | Link              |
 
-**Nome da atividade 1**
+**Favoritar jogo**
+
+![WhatsApp Image 2025-03-31 at 20 57 34 (1)](https://github.com/user-attachments/assets/9f60ef5d-a9db-4d00-b255-3ad6a707d6c9)
 
 | **Campo**       | **Tipo**         | **Restrições** | **Valor default** |
 | ---             | ---              | ---            | ---               |
-| [Nome do campo] | [tipo de dados]  |                |                   |
-| ***Exemplo:***  |                  |                |                   |
-| login           | Caixa de Texto   | formato de e-mail |                |
-| senha           | Caixa de Texto   | mínimo de 8 caracteres |           |
+| Favoritos       | Imagem           | Formato JPG,PNG|        -          |
 
 | **Comandos**         |  **Destino**                   | **Tipo** |
-| ---                  | ---                            | ---               |
-| [Nome do botão/link] | Atividade/processo de destino  | (default/cancel  ) |
-| ***Exemplo:***       |                                |                   |
-| entrar               | Fim do Processo 1              | default           |
-| cadastrar            | Início do proceso de cadastro  |                   |
+| ---                  | ---                            | ---      |
+| Clique na estrela    | Tela de descrição do jogo      | Botão    |
 
 
-**Nome da atividade 2**
+**Visualizar jogos favoritados**
 
-| **Campo**       | **Tipo**         | **Restrições** | **Valor default** |
-| ---             | ---              | ---            | ---               |
-| [Nome do campo] | [tipo de dados]  |                |                   |
-|                 |                  |                |                   |
+![WhatsApp Image 2025-03-31 at 20 57 34](https://github.com/user-attachments/assets/330a90fc-79fd-4caa-92f9-fbccd9c61747)
+
+| **Campo**       | **Tipo**         | **Restrições**        | **Valor default** |
+| ---             | ---              | ---                   | ---               |
+| Favoritos       | Caixa de texto   | Máximo 300 caracteres | Lorem ipsum dolor sit amet, consectetur adipiscing elit               |
 
 | **Comandos**         |  **Destino**                   | **Tipo**          |
 | ---                  | ---                            | ---               |
-| [Nome do botão/link] | Atividade/processo de destino  | (default/cancel/  ) |
-|                      |                                |                   |
+| Clique em Favoritos  | Tela de favoritos              | Descrição jogo    |
+
+**Visualizar jogos recomendados**
+
+![WhatsApp Image 2025-04-07 at 15 17 53](https://github.com/user-attachments/assets/3565d3a3-6b27-43e8-9c66-9d6f39ef8b80)
+
+| **Campo**         | **Tipo**         | **Restrições**        | **Valor default** |
+| ---               | ---              | ---                   | ---               |
+| Nome do Jogo      | Caixa de Texto   | Máximo 100 caracteres | Jogo              |
+| Descrição do Jogo | Área de Texto    | Máximo 300 caracteres | Lorem ipsum dolor sit amet, consectetur adipiscing elit     |
+| Imagem do Jogo    | Imagem           | Formato JPG, PNG      |         -         |
+
+| **Comandos**         |  **Destino**                   | **Tipo**          |
+| ---                  | ---                            | ---               |
+| Clique em Home       | Tela de recomendações          | Botão             |
