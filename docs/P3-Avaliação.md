@@ -49,10 +49,8 @@ Em seguida, apresente o modelo do processo 3, descrito no padrão BPMN._
 | login           | Caixa de Texto   | formato de e-mail |                |
 | senha           | Caixa de Texto   | mínimo de 8 caracteres |           |
 
-| **Comandos**         |  **Destino**                   | **Tipo** |
-| ---                  | ---                            | ---               |
-| [Nome do botão/link] | Atividade/processo de destino  | (default/cancel  ) |
-| ***Exemplo:***       |                                |                   |
-| entrar               | Fim do Processo 1              | default           |
-| cadastrar            | Início do proceso de cadastro  |                   |
+| **Comandos**  |  **Destino**                           | **Tipo**        |
+| ---           | ---                                    | ---             |
+| Publicar      | Envia os dados para o servidor/sistema | Botão           |
+| Avalie        | Abre o formulário de avaliação         |  Botão          |
 
