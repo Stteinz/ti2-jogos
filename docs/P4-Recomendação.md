@@ -42,7 +42,7 @@ _Implementação de Recomendações: Baseado nos jogos favoritados do usuário, 
 | ---             | ---              | ---                       | ---                                        |
 | Nome do Jogo    | Caixa de Texto   | Máximo 100 caracteres     | Jogo                                       |
 | Imagem do Jogo  | Imagem           | Formato JPG, PNG          |         -                                  |
-| Notas           | Seleção única    | -                         | -                                          |
+| Notas           | Seleção única    | 1 a 5                     | -                                          |
 | Tipo de Jogo    | Seleção única    | Deve ser um genero de Jogo| Ação, Tiro, Sobrevivência, Multiplayer, etc|
 | Favorito          | Imagem           | -                     | Estrela preenchida                                     |
 
