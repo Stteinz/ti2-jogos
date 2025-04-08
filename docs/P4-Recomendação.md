@@ -18,7 +18,7 @@ _Implementação de Recomendações: Baseado na experiência do usuário, a plat
 
 | **Comandos**         |  **Destino**                   | **Tipo**          |
 | ---                  | ---                            | ---               |
-| Clique na Lupa       | Tela de Obter Pesquisa         | Botão              |
+| Clique na Lupa       | Tela de Obter Pesquisa         | Botão             |
 
 **Obter Resultados de Pesquisa**
 
@@ -40,24 +40,28 @@ _Implementação de Recomendações: Baseado na experiência do usuário, a plat
 
 | **Campo**       | **Tipo**         | **Restrições** | **Valor default** |
 | ---             | ---              | ---            | ---               |
-| Favoritos       | Imagem           | Formato JPG,PNG|        -          |
+| Nome do Jogo    | Caixa de Texto   | Máximo 100 caracteres | Jogo              |
+| Imagem do Jogo  | Imagem           | Formato JPG, PNG      |         -         |
 
 | **Comandos**         |  **Destino**                   | **Tipo** |
 | ---                  | ---                            | ---      |
-| Clique na estrela    | Tela de descrição do jogo      | Botão    |
+| Favoritar           | Adicionar aos favoritos         | Botão    |
 
 
 **Visualizar jogos favoritados**
 
 ![WhatsApp Image 2025-03-31 at 20 57 34](https://github.com/user-attachments/assets/330a90fc-79fd-4caa-92f9-fbccd9c61747)
 
-| **Campo**       | **Tipo**         | **Restrições**        | **Valor default** |
-| ---             | ---              | ---                   | ---               |
-| Favoritos       | Caixa de texto   | Máximo 300 caracteres | Lorem ipsum dolor sit amet, consectetur adipiscing elit               |
+| **Campo**         | **Tipo**         | **Restrições**        | **Valor default** |
+| ---               | ---              | ---                   | ---               |
+| Nome do Jogo      | Caixa de Texto   | Máximo 100 caracteres | Jogo              |
+| Imagem do Jogo    | Imagem           | Formato JPG, PNG      |         -         |
+| Descrição do Jogo | Área de Texto    | Máximo 300 caracteres | Lorem ipsum dolor sit amet, consectetur adipiscing elit|
+| Favorito          | Imagem           | -                     | Estrela preenchida                                     |
 
 | **Comandos**         |  **Destino**                   | **Tipo**          |
 | ---                  | ---                            | ---               |
-| Clique em Favoritos  | Tela de favoritos              | Descrição jogo    |
+| Clique em Favoritos  | Tela de Detalhes do Jogo       | Link              |
 
 **Visualizar jogos recomendados**
 
@@ -71,4 +75,5 @@ _Implementação de Recomendações: Baseado na experiência do usuário, a plat
 
 | **Comandos**         |  **Destino**                   | **Tipo**          |
 | ---                  | ---                            | ---               |
-| Clique em Home       | Tela de recomendações          | Botão             |
+| Ver Detalhes         | Tela de recomendações          | Link              |
+
