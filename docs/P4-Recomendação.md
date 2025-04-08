@@ -44,6 +44,7 @@ _Implementação de Recomendações: Baseado na experiência do usuário, a plat
 | Imagem do Jogo  | Imagem           | Formato JPG, PNG          |         -                                  |
 | Notas           | Seleção única    | -                         | -                                          |
 | Tipo de Jogo    | Seleção única    | Deve ser um genero de Jogo| Ação, Tiro, Sobrevivência, Multiplayer, etc|
+| Favorito          | Imagem           | -                     | Estrela preenchida                                     |
 
 | **Comandos**         |  **Destino**                   | **Tipo** |
 | ---                  | ---                            | ---      |
