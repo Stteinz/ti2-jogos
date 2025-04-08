@@ -6,7 +6,8 @@ Confirmar envio com mensagem: notificar o usuário de "Avaliação enviada com s
 
 Validar envio: impedir o envio sem selecionar uma nota.
 
-![Processo de Avaliação](https://github.com/ICEI-PUC-Minas-PMGES-TI/pmg-es-2025-1-ti2-3687100-jogos-ti-2/blob/main/docs/images/Processo%203%20-%20Avaliação%20Diagrama.png)
+![Processo 3 Diagrama](https://github.com/user-attachments/assets/a51bf109-be2f-4fc8-8776-b168687a5607)
+
 
 
 #### Detalhamento das atividades
