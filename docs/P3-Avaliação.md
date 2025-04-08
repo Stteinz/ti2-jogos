@@ -44,7 +44,6 @@ Validar envio: impedir o envio sem selecionar uma nota.
 
 **Avaliar Jogo**
 
-![tela-avaliacao](https://github.com/user-attachments/assets/27ce4f98-b3c3-4127-992d-fee24d4b95be)
 ![avaliacao-wireframe](https://github.com/user-attachments/assets/61b35618-f73c-40d5-b362-c0aa081d3d79)
 
 | **Campo**           | **Tipo**            | **Restrições**                        | **Valor default** |
@@ -57,5 +56,4 @@ Validar envio: impedir o envio sem selecionar uma nota.
 | **Comandos**  |  **Destino**                           | **Tipo**        |
 | ---           | ---                                    | ---             |
 | Publicar      | Envia os dados para o servidor/sistema | Botão           |
-| Avalie        | Abre o formulário de avaliação         |  Botão          |
 
