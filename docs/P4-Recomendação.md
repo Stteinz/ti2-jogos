@@ -38,10 +38,12 @@ _Implementação de Recomendações: Baseado na experiência do usuário, a plat
 
 ![WhatsApp Image 2025-03-31 at 20 57 34 (1)](https://github.com/user-attachments/assets/9f60ef5d-a9db-4d00-b255-3ad6a707d6c9)
 
-| **Campo**       | **Tipo**         | **Restrições** | **Valor default** |
-| ---             | ---              | ---            | ---               |
-| Nome do Jogo    | Caixa de Texto   | Máximo 100 caracteres | Jogo              |
-| Imagem do Jogo  | Imagem           | Formato JPG, PNG      |         -         |
+| **Campo**       | **Tipo**         | **Restrições**            | **Valor default**                          |
+| ---             | ---              | ---                       | ---                                        |
+| Nome do Jogo    | Caixa de Texto   | Máximo 100 caracteres     | Jogo                                       |
+| Imagem do Jogo  | Imagem           | Formato JPG, PNG          |         -                                  |
+| Notas           | Seleção única    | -                         | -                                          |
+| Tipo de Jogo    | Seleção única    | Deve ser um genero de Jogo| Ação, Tiro, Sobrevivência, Multiplayer, etc|
 
 | **Comandos**         |  **Destino**                   | **Tipo** |
 | ---                  | ---                            | ---      |
