@@ -78,5 +78,5 @@ _Implementação de Recomendações: Baseado nos jogos favoritados do usuário, 
 
 | **Comandos**         |  **Destino**                   | **Tipo**          |
 | ---                  | ---                            | ---               |
-| Ver Detalhes         | Tela de recomendações          | Link              |
+| Ver Detalhes         | Tela de detalhes do jogo       | Link              |
 
