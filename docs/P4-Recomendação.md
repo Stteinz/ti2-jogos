@@ -46,9 +46,9 @@ _Implementação de Recomendações: Baseado nos jogos favoritados do usuário, 
 | Tipo de Jogo    | Seleção única    | Deve ser um genero de Jogo| Ação, Tiro, Sobrevivência, Multiplayer, etc|
 | Favorito          | Imagem           | -                     | Estrela preenchida                                     |
 
-| **Comandos**         |  **Destino**                   | **Tipo** |
-| ---                  | ---                            | ---      |
-| Favoritar           | Adicionar aos favoritos         | Botão    |
+| **Comandos** |  **Destino**                      | **Tipo** |
+| ---          | ---                               | ---      |
+| Favoritar    | Adicionar / Remover aos favoritos | Botão    |
 
 
 **Visualizar jogos favoritados**
