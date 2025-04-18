@@ -1,0 +1,78 @@
+body {
+    background-color: #17153B;   
+}
+
+a {
+    color: inherit
+}
+
+#FundoClaro {
+    background-color: #553683
+}
+
+#navegacao {
+    background-color: #433D8B
+}
+
+.subtitulo {
+    font-size: 12px;
+    color: #baaacd
+}
+
+.principal {
+    background-color: #2E236C;
+    color: white;
+}
+
+.tag {
+    font-size:x-small;
+    background-color: #433D8B;
+    display: inline;
+    padding: 5px;
+    margin: 3px;
+}
+
+.nota {
+    display: inline;
+}
+
+.abaComentario {
+    background-color: #433D8B ;
+    color: white;
+}
+
+.textoComentario {
+    background-color: #17153B;
+    color: white;
+}
+
+.btnavalie{
+    display: block;
+    font-size: 40px;
+    padding-left: 25px;
+    padding-right: 25px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+.rating {
+    margin-left: 5%;
+    gap: 5px; /* Espaçamento entre as estrelas */
+    cursor: pointer;
+  }
+  
+  .rating i {
+    font-size: 2rem; /* Tamanho das estrelas */
+    color: gray; /* Cor inicial */
+    transition: color 0.3s ease; /* Suavidade na transição */
+  }
+  
+  .rating i:hover,
+  .rating i:hover ~ i {
+    color: gold; /* Cor ao passar o mouse */
+  }
+  
+  .rating i:hover ~ i {
+    color: gray; /* Estrelas posteriores voltam para a cor inicial */
+  }
+  

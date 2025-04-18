@@ -1,8 +1,9 @@
 ### 3.3.4 Processo 4 – Recomendação
 
-_Implementação de Recomendações: Baseado na experiência do usuário, a plataforma sugere outros jogos que possam ser do seu interesse._
+_Implementação de Recomendações: Baseado nos jogos favoritados do usuário, a plataforma sugere outros jogos que possam ser do seu interesse._
 
-![processo_4 Diagrama](https://github.com/user-attachments/assets/18307bec-9f10-4d32-9291-f8bb943e936f)
+![processo_4 Diagrama](https://github.com/user-attachments/assets/be05d982-6d24-4db1-8c4c-0191b504984b)
+
 
 
 
@@ -18,7 +19,7 @@ _Implementação de Recomendações: Baseado na experiência do usuário, a plat
 
 | **Comandos**         |  **Destino**                   | **Tipo**          |
 | ---                  | ---                            | ---               |
-| Clique na Lupa       | Tela de Obter Pesquisa         | Botão              |
+| Clique na Lupa       | Tela de Obter Pesquisa         | Botão             |
 
 **Obter Resultados de Pesquisa**
 
@@ -38,26 +39,33 @@ _Implementação de Recomendações: Baseado na experiência do usuário, a plat
 
 ![WhatsApp Image 2025-03-31 at 20 57 34 (1)](https://github.com/user-attachments/assets/9f60ef5d-a9db-4d00-b255-3ad6a707d6c9)
 
-| **Campo**       | **Tipo**         | **Restrições** | **Valor default** |
-| ---             | ---              | ---            | ---               |
-| Favoritos       | Imagem           | Formato JPG,PNG|        -          |
+| **Campo**       | **Tipo**         | **Restrições**            | **Valor default**                          |
+| ---             | ---              | ---                       | ---                                        |
+| Nome do Jogo    | Caixa de Texto   | Máximo 100 caracteres     | Jogo                                       |
+| Imagem do Jogo  | Imagem           | Formato JPG, PNG          |         -                                  |
+| Notas           | Seleção única    | 1 a 5                     | -                                          |
+| Tipo de Jogo    | Seleção única    | Deve ser um genero de Jogo| Ação, Tiro, Sobrevivência, Multiplayer, etc|
+| Favorito          | Imagem           | -                     | Estrela preenchida                                     |
 
-| **Comandos**         |  **Destino**                   | **Tipo** |
-| ---                  | ---                            | ---      |
-| Clique na estrela    | Tela de descrição do jogo      | Botão    |
+| **Comandos** |  **Destino**                      | **Tipo** |
+| ---          | ---                               | ---      |
+| Favoritar    | Adicionar / Remover aos favoritos | Botão    |
 
 
 **Visualizar jogos favoritados**
 
 ![WhatsApp Image 2025-03-31 at 20 57 34](https://github.com/user-attachments/assets/330a90fc-79fd-4caa-92f9-fbccd9c61747)
 
-| **Campo**       | **Tipo**         | **Restrições**        | **Valor default** |
-| ---             | ---              | ---                   | ---               |
-| Favoritos       | Caixa de texto   | Máximo 300 caracteres | Lorem ipsum dolor sit amet, consectetur adipiscing elit               |
+| **Campo**         | **Tipo**         | **Restrições**        | **Valor default** |
+| ---               | ---              | ---                   | ---               |
+| Nome do Jogo      | Caixa de Texto   | Máximo 100 caracteres | Jogo              |
+| Imagem do Jogo    | Imagem           | Formato JPG, PNG      |         -         |
+| Descrição do Jogo | Área de Texto    | Máximo 300 caracteres | Lorem ipsum dolor sit amet, consectetur adipiscing elit|
+| Favorito          | Imagem           | -                     | Estrela preenchida                                     |
 
 | **Comandos**         |  **Destino**                   | **Tipo**          |
 | ---                  | ---                            | ---               |
-| Clique em Favoritos  | Tela de favoritos              | Descrição jogo    |
+| Clique em Favoritos  | Tela de Detalhes do Jogo       | Link              |
 
 **Visualizar jogos recomendados**
 
@@ -71,4 +79,5 @@ _Implementação de Recomendações: Baseado na experiência do usuário, a plat
 
 | **Comandos**         |  **Destino**                   | **Tipo**          |
 | ---                  | ---                            | ---               |
-| Clique em Home       | Tela de recomendações          | Botão             |
+| Ver Detalhes         | Tela de detalhes do jogo       | Link              |
+

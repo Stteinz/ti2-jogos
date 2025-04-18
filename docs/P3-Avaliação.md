@@ -1,9 +1,14 @@
 ### 3.3.3 Processo 3 – Avaliação de Jogo
 
-_Apresente aqui o nome e as oportunidades de melhoria para o processo 3. 
-Em seguida, apresente o modelo do processo 3, descrito no padrão BPMN._
+Facilitar a navegação e usabilidade: Implementar feedback visual ao passar o mouse sobre as estrelas, uma vez que melhora a experiência do usuário ao mostrar claramente qual nota ele está prestes a selecionar.
 
-![Processo de Avaliação](https://github.com/ICEI-PUC-Minas-PMGES-TI/pmg-es-2025-1-ti2-3687100-jogos-ti-2/blob/main/docs/images/Processo%203%20-%20Avaliação%20Diagrama.png)
+Confirmar envio com mensagem: notificar o usuário de "Avaliação enviada com sucesso".
+
+Validar envio: impedir o envio sem selecionar uma nota.
+
+![Processo 3 Diagrama](https://github.com/user-attachments/assets/19c2a0e7-270c-4abe-8fd5-309450c4d279)
+
+
 
 
 #### Detalhamento das atividades
@@ -39,7 +44,6 @@ Em seguida, apresente o modelo do processo 3, descrito no padrão BPMN._
 
 **Avaliar Jogo**
 
-![tela-avaliacao](https://github.com/user-attachments/assets/27ce4f98-b3c3-4127-992d-fee24d4b95be)
 ![avaliacao-wireframe](https://github.com/user-attachments/assets/61b35618-f73c-40d5-b362-c0aa081d3d79)
 
 | **Campo**           | **Tipo**            | **Restrições**                        | **Valor default** |
@@ -52,5 +56,4 @@ Em seguida, apresente o modelo do processo 3, descrito no padrão BPMN._
 | **Comandos**  |  **Destino**                           | **Tipo**        |
 | ---           | ---                                    | ---             |
 | Publicar      | Envia os dados para o servidor/sistema | Botão           |
-| Avalie        | Abre o formulário de avaliação         |  Botão          |
 
