@@ -16,3 +16,8 @@ btn2.addEventListener("click", () => {
       btn1.style.backgroundColor = "#17153B";
       btn2.style.backgroundColor = "#433D8B";
     });
+
+document.getElementById("estrelafavorita").addEventListener("click", function() {
+      this.classList.toggle("bi-star");
+      this.classList.toggle("bi-star-fill");
+  });

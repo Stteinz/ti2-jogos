@@ -16,30 +16,58 @@
                         <i data-lucide="message-square"></i>
                         <span>Gerenciamento de Comentários</span>
                     </a>
-                    <ul class="navbar-nav">
-                        <li><a href="#" class="nav-link active">Home</a></li>
-                        <li><a href="#" class="nav-link">Perfil</a></li>
-                        <li><a href="#" class="nav-link">Contato</a></li>
-                    </ul>
-                    <form class="search-form">
-                        <input type="search" placeholder="Pesquisar..." class="search-input">
-                        <button type="submit" class="search-button">Buscar</button>
-                    </form>
+                    <button 
+                        class="mobile-menu-toggle" 
+                        aria-label="Toggle navigation menu"
+                    >
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                    <div class="navbar-collapse">
+                        <ul class="navbar-nav">
+                            <li><a href="#" class="nav-link active">Home</a></li>
+                            <li><a href="#" class="nav-link">Perfil</a></li>
+                            <li><a href="#" class="nav-link">Contato</a></li>
+                        </ul>
+                        <form class="search-form">
+                            <input type="search" placeholder="Pesquisar..." class="search-input">
+                            <button type="submit" class="search-button">Buscar</button>
+                        </form>
+                    </div>
                 </div>
             </div>
         </nav>
         <main class="main-content">
             <div class="container">
-                <div class="comments-panel">
+                <div class="comments-dashboard">
                     <div class="panel-header">
-                        <h2>Comentários Pendentes</h2>
+                        <h2>Gerenciamento de Comentários</h2>
+                        <p class="comments-count" id="commentsCount"></p>
                     </div>
-                    <div class="comments-list" id="commentsList">
+                    <div class="filter-bar">
+                        <div class="filter-group">
+                            <label for="game-filter">Jogo:</label>
+                            <select id="game-filter" class="filter-select">
+                                <option value="all">Todos os Jogos</option>
+                            </select>
+                        </div>
+                        <div class="filter-group">
+                            <label for="status-filter">Status:</label>
+                            <select id="status-filter" class="filter-select">
+                                <option value="all">Todos os Status</option>
+                                <option value="pending">Pendentes</option>
+                                <option value="approved">Aprovados</option>
+                                <option value="rejected">Rejeitados</option>
+                            </select>
+                        </div>
+                        <button class="filter-reset">Limpar Filtros</button>
                     </div>
+                    <div class="comments-list" id="commentsList"></div>
                 </div>
             </div>
         </main>
     </div>
-    <script src="../SCRIPTS/VerificarComentario.js"></script>
+    <script src="../JS/VerificarComentario.js"></script>
 </body>
 </html>
