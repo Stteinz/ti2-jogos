@@ -2,7 +2,8 @@
 
 _Implementação de Recomendações: Baseado nos jogos favoritados do usuário, a plataforma sugere outros jogos que possam ser do seu interesse._
 
-![processo_4 Diagrama](https://github.com/user-attachments/assets/be05d982-6d24-4db1-8c4c-0191b504984b)
+![processo_4 Diagrama (1)](https://github.com/user-attachments/assets/19cdf138-f371-4a92-b06b-ea5f9b716023)
+
 
 
 
