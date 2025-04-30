@@ -50,7 +50,9 @@ public class Usuario {
       this.id = value;
     }
 
-    //sem get para senha
+    public String getSenha(){
+      return this.senha;
+    }
     public void setSenha(String value) {
       this.senha = value;
     }
