@@ -397,23 +397,24 @@
             }
 
             // Função para exibir jogos
-            function displayGames(games, container) {
-                console.log(`Exibindo ${games.length} jogos`);
-                container.innerHTML = '';
+            
+    function displayGames(games, container) {
+        console.log('DisplayGames chamada com:', games, container);
+        container.innerHTML = '';
 
-                games.forEach(game => {
-                    const gameCard = document.createElement('div');
-                    gameCard.className = 'gameCard';
+        games.forEach(game => {
+            const gameCard = document.createElement('div');
+            gameCard.className = 'gameCard';
 
-                    const imageUrl = game.background_image || 'https://placehold.jp/433D8B/ffffff/300x200.png';
-                    const platforms = game.platforms ? game.platforms.map(p => p.platform.name).join(', ') : 'Plataforma não especificada';
-                    const rating = game.rating ? game.rating.toFixed(1) : 'N/A';
+            const imageUrl = game.background_image || 'https://placehold.jp/433D8B/ffffff/300x200.png';
+            const platforms = game.platforms ? game.platforms.map(p => p.platform.name).join(', ') : 'Plataforma não especificada';
+            const rating = game.rating ? game.rating.toFixed(1) : 'N/A';
 
-                    gameCard.innerHTML = `
-                <a href="#" class="imgGame">
+            gameCard.innerHTML = `
+                <a href="ComentarJogo.html?id=${game.id}" class="imgGame">
                     <img src="${imageUrl}" alt="${game.name}" class="game-image" onerror="this.src='https://placehold.jp/433D8B/ffffff/300x200.png'">
                 </a>
-                <a href="#"><h2>${game.name}</h2></a>
+                <a href="ComentarJogo.html?id=${game.id}"><h2>${game.name}</h2></a>
                 <div class="game-platforms">${platforms}</div>
                 <div class="game-rating">⭐ ${rating}</div>
                 <p>
@@ -422,9 +423,9 @@
                 </p>
             `;
 
-                    container.appendChild(gameCard);
-                });
-            }
+            container.appendChild(gameCard);
+        });
+    }
 
             // Evento de busca
             if (searchForm) {
