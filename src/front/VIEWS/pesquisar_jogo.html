@@ -4,6 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>GameHub</title>
+    
+    <script src="pesquisar_jogo.js"></script>
     <link rel="icon" href="/src/img/GameHub.png" type="image/png"/> <!--icone da guia-->
     <style>
         body {
@@ -134,6 +136,8 @@
             border-top: 1px solid #baaacd;
             display: flex;
         }
+
+        
     </style>
     <!-- Ícones Lucide (se necessário) -->
     <script src="https://unpkg.com/lucide@latest"></script>
@@ -160,6 +164,24 @@
             </div>
         </nav>
 
+        <div id="FundoClaro">
+            <h1>Recomendações</h1>
+            <div class="recomendacoesGames" id="recommendationsContainer">
+                <div class="loading">Carregando jogos recomendados...</div>
+            </div>
+    
+            <h1>Populares</h1>
+            <div class="popularesGames" id="popularContainer">
+                <div class="loading">Carregando jogos populares...</div>
+            </div>
+            
+            <h1>Resultados da Busca</h1>
+            <div class="popularesGames" id="searchResultsContainer" style="display: none;">
+                <!-- Os resultados da busca serão exibidos aqui -->
+            </div>
+        </div>
+    
+    <!-- 
     <div id="FundoClaro">
         <h1>Recomendações</h1>
 
@@ -241,10 +263,9 @@
             </div>
         </div>
     </div>
-
-    <script>
-        lucide.createIcons(); // Ativa os ícones
-    </script>
+    
+-->
+    
 </body>
 </html>
     
