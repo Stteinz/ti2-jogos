@@ -5,10 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>GameHub</title>
-
-
-
     <link rel="icon" href="/src/img/GameHub.png" type="image/png" /> <!--icone da guia-->
+
     <style>
         body {
             background-color: #30106b;
@@ -151,20 +149,24 @@
             object-fit: cover;
             border-radius: 5px;
         }
+
         .game-platforms {
             font-size: 12px;
             color: #baaacd;
             margin-top: 5px;
         }
+
         .game-rating {
             color: #ffd700;
             font-weight: bold;
         }
+
         .loading {
             text-align: center;
             padding: 20px;
             font-style: italic;
         }
+
         .error {
             color: #ff6b6b;
             text-align: center;
@@ -176,23 +178,28 @@
 </head>
 
 <body>
-    <script src="src/front/JS/pesquisar_jogo.js"></script>
+    <!--<script src="src/front/JS/pesquisar_jogo.js"></script> -->
 
     <div class="app">
         <nav class="navbar">
             <div class="container">
                 <div class="navbar-content">
+                    <!-- Logo e título -->
                     <a href="#" class="navbar-brand">
                         <i data-lucide="message-square"></i>
-                        <span>Gerenciamento de Comentários</span>
+                        <span>GameHub</span>
                     </a>
+                    
+                    <!-- Links de navegação -->
                     <ul class="navbar-nav">
                         <li><a href="#" class="nav-link active">Home</a></li>
                         <li><a href="#" class="nav-link">Perfil</a></li>
                         <li><a href="#" class="nav-link">Contato</a></li>
                     </ul>
-                    <form class="search-form">
-                        <input type="search" placeholder="Pesquisar..." class="search-input">
+                    
+                    <!-- FORMULÁRIO DE BUSCA (ADICIONADO AQUI) -->
+                    <form class="search-form" id="searchForm">
+                        <input type="search" id="searchInput" placeholder="Pesquisar jogos..." class="search-input">
                         <button type="submit" class="search-button">Buscar</button>
                     </form>
                 </div>
@@ -302,12 +309,10 @@
 -->
 
         <script>
-
             // Ativa os ícones
             lucide.createIcons();
 
-
-            // Chave API
+            // Chave API - substitua por sua chave válida
             const API_KEY = '72bac0e41e5d40c89befbbec1595c7a3';
             const BASE_URL = 'https://api.rawg.io/api/games';
 
@@ -318,11 +323,18 @@
             const searchForm = document.getElementById('searchForm');
             const searchInput = document.getElementById('searchInput');
 
-            // Função para buscar jogos recomendados (melhores avaliados)
+            // Função para buscar jogos recomendados
             async function fetchRecommendedGames() {
                 try {
+                    console.log('Buscando jogos recomendados...');
                     const response = await fetch(`${BASE_URL}?key=${API_KEY}&ordering=-rating&page_size=3`);
+
+                    if (!response.ok) {
+                        throw new Error(`Erro HTTP: ${response.status}`);
+                    }
+
                     const data = await response.json();
+                    console.log('Dados recebidos:', data);
 
                     if (data.results && data.results.length > 0) {
                         displayGames(data.results, recommendationsContainer);
@@ -331,14 +343,20 @@
                     }
                 } catch (error) {
                     console.error('Erro ao buscar jogos recomendados:', error);
-                    recommendationsContainer.innerHTML = '<div class="error">Erro ao carregar jogos recomendados.</div>';
+                    recommendationsContainer.innerHTML = `<div class="error">Erro ao carregar jogos: ${error.message}</div>`;
                 }
             }
 
-            // Função para buscar jogos populares (mais recentes)
+            // Função para buscar jogos populares
             async function fetchPopularGames() {
                 try {
+                    console.log('Buscando jogos populares...');
                     const response = await fetch(`${BASE_URL}?key=${API_KEY}&ordering=-released&page_size=3`);
+
+                    if (!response.ok) {
+                        throw new Error(`Erro HTTP: ${response.status}`);
+                    }
+
                     const data = await response.json();
 
                     if (data.results && data.results.length > 0) {
@@ -348,14 +366,20 @@
                     }
                 } catch (error) {
                     console.error('Erro ao buscar jogos populares:', error);
-                    popularContainer.innerHTML = '<div class="error">Erro ao carregar jogos populares.</div>';
+                    popularContainer.innerHTML = `<div class="error">Erro ao carregar jogos: ${error.message}</div>`;
                 }
             }
 
-            // Função para buscar jogos por termo de pesquisa
+            // Função para buscar jogos por termo
             async function searchGames(query) {
                 try {
+                    console.log(`Buscando por: ${query}`);
                     const response = await fetch(`${BASE_URL}?key=${API_KEY}&search=${encodeURIComponent(query)}&page_size=6`);
+
+                    if (!response.ok) {
+                        throw new Error(`Erro HTTP: ${response.status}`);
+                    }
+
                     const data = await response.json();
 
                     if (data.results && data.results.length > 0) {
@@ -366,14 +390,15 @@
                         searchResultsContainer.style.display = 'flex';
                     }
                 } catch (error) {
-                    console.error('Erro ao buscar jogos:', error);
-                    searchResultsContainer.innerHTML = '<div class="error">Erro ao buscar jogos.</div>';
+                    console.error('Erro na busca:', error);
+                    searchResultsContainer.innerHTML = `<div class="error">Erro na busca: ${error.message}</div>`;
                     searchResultsContainer.style.display = 'flex';
                 }
             }
 
-            // Função para exibir os jogos no container especificado
+            // Função para exibir jogos
             function displayGames(games, container) {
+                console.log(`Exibindo ${games.length} jogos`);
                 container.innerHTML = '';
 
                 games.forEach(game => {
@@ -385,40 +410,43 @@
                     const rating = game.rating ? game.rating.toFixed(1) : 'N/A';
 
                     gameCard.innerHTML = `
-                    <a href="#" class="imgGame">
-                        <img src="${imageUrl}" alt="${game.name}" class="game-image">
-                    </a>
-                    <a href="#"><h2>${game.name}</h2></a>
-                    <div class="game-platforms">${platforms}</div>
-                    <div class="game-rating">⭐ ${rating}</div>
-                    <p>
-                        ${game.released ? `Lançamento: ${new Date(game.released).toLocaleDateString()}<br>` : ''}
-                        ${game.genres ? `Gêneros: ${game.genres.map(g => g.name).join(', ')}` : ''}
-                    </p>
-                `;
+                <a href="#" class="imgGame">
+                    <img src="${imageUrl}" alt="${game.name}" class="game-image" onerror="this.src='https://placehold.jp/433D8B/ffffff/300x200.png'">
+                </a>
+                <a href="#"><h2>${game.name}</h2></a>
+                <div class="game-platforms">${platforms}</div>
+                <div class="game-rating">⭐ ${rating}</div>
+                <p>
+                    ${game.released ? `Lançamento: ${new Date(game.released).toLocaleDateString()}<br>` : ''}
+                    ${game.genres ? `Gêneros: ${game.genres.map(g => g.name).join(', ')}` : ''}
+                </p>
+            `;
 
                     container.appendChild(gameCard);
                 });
             }
 
-            // Evento de submit do formulário de busca
-            searchForm.addEventListener('submit', function (e) {
-                e.preventDefault();
-                const query = searchInput.value.trim();
+            // Evento de busca
+            if (searchForm) {
+                searchForm.addEventListener('submit', function (e) {
+                    e.preventDefault();
+                    const query = searchInput.value.trim();
 
-                if (query) {
-                    searchGames(query);
-                }
-            });
+                    if (query) {
+                        searchGames(query);
+                    }
+                });
+            }
 
-            // Carrega os jogos quando a página é carregada
-            window.addEventListener('load', function () {
+            // Carregar jogos ao iniciar
+            document.addEventListener('DOMContentLoaded', function () {
+                console.log('DOM carregado, iniciando busca de jogos...');
                 fetchRecommendedGames();
                 fetchPopularGames();
             });
-
         </script>
 
+    </div>
 </body>
 
 </html>
