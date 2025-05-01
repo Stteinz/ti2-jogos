@@ -133,9 +133,24 @@
 
         .recomendacoesGames {
             border-top: 1px solid #baaacd;
-            display: flex;
-            margin-bottom: 5rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-bottom: 5rem;
         }
+
+        .recommendations-row {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+.recommendations-row .gameCard {
+    width: 30%;
+    padding: 0 10px;
+    box-sizing: border-box;
+}
 
         .popularesGames {
             border-top: 1px solid #baaacd;
@@ -400,7 +415,7 @@
             // Função para buscar jogos populares
             async function fetchPopularGames() {
                 try {
-                    const response = await fetch(`${BASE_URL}?key=${API_KEY}&ordering=-released&page_size=4`);
+                    const response = await fetch(`${BASE_URL}?key=${API_KEY}&ordering=-released&page_size=3`);
                     const data = await response.json();
 
                     console.log('Jogos populares:', data.results.map(game => ({
@@ -451,6 +466,72 @@
             function displayGames(games, container) {
                 console.log('DisplayGames chamada com:', games, container);
                 container.innerHTML = '';
+
+                // Se for o container de recomendações, divida em 2 linhas
+    if (container.id === 'recommendationsContainer') {
+        // Cria a primeira linha (3 primeiros jogos)
+        const firstRow = document.createElement('div');
+        firstRow.className = 'recommendations-row';
+        
+        // Cria a segunda linha (3 jogos seguintes)
+        const secondRow = document.createElement('div');
+        secondRow.className = 'recommendations-row';
+        
+        // Processa os jogos
+        games.forEach((game, index) => {
+            const gameCard = createGameCard(game);
+            
+            // Adiciona à primeira ou segunda linha
+            if (index < 3) {
+                firstRow.appendChild(gameCard);
+            } else {
+                secondRow.appendChild(gameCard);
+            }
+        });
+        
+        // Adiciona as linhas ao container
+        container.appendChild(firstRow);
+        container.appendChild(secondRow);
+    } 
+    // Para os outros containers (populares, busca), mantém o layout original
+    else {
+        games.forEach(game => {
+            const gameCard = createGameCard(game);
+            container.appendChild(gameCard);
+        });
+    }
+}
+
+// Função auxiliar para criar um card de jogo
+function createGameCard(game) {
+    const gameCard = document.createElement('div');
+    gameCard.className = 'gameCard';
+
+    let imageUrl = 'https://placehold.jp/433D8B/ffffff/300x200.png';
+    if (game.background_image && isValidImageUrl(game.background_image)) {
+        imageUrl = game.background_image;
+    }
+
+    const platforms = game.platforms ? game.platforms.slice(0, 3).map(p => p.platform.name).join(', ') : '';
+    const rating = game.rating ? game.rating.toFixed(1) : 'N/A';
+    const genres = game.genres ? game.genres.slice(0, 2).map(g => g.name).join(', ') : '';
+
+    gameCard.innerHTML = `
+        <div class="game-image-container">
+            <a href="ComentarJogo.html?id=${game.id}" class="imgGame">
+                <img src="${imageUrl}" alt="${game.name}" class="game-image" 
+                     onerror="this.onerror=null;this.src='https://placehold.jp/433D8B/ffffff/300x200.png'">
+            </a>
+            ${rating ? `<div class="rating-badge">⭐ ${rating}</div>` : ''}
+        </div>
+        <div class="game-details">
+            <a href="ComentarJogo.html?id=${game.id}"><h3>${game.name}</h3></a>
+            ${platforms ? `<div class="game-platforms">${platforms}${game.platforms.length > 3 ? '...' : ''}</div>` : ''}
+            ${genres ? `<div class="game-genres">${genres}${game.genres.length > 2 ? '...' : ''}</div>` : ''}
+        </div>
+    `;
+
+    return gameCard;
 
                 games.forEach(game => {
                     const gameCard = document.createElement('div');
