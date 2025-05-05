@@ -1,4 +1,5 @@
 package com.gamehub.usuarios.model;
+
 import jakarta.persistence.*;
 
 @Entity
@@ -7,54 +8,43 @@ public class Usuario {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     @Column(name = "USUCODIGO")
     private Long id;
+
     @Column(name = "USUNOME")
     private String nome;
+
     @Column(name = "USUEMAIL")
     private String email;
+
     @Column(name = "USUSENHA")
     private String senha;
+
     @Column(name = "USUFOTO")
     private String foto;
 
-    //Construtor padrão
+    // Construtor padrão (obrigatório para JPA)
     public Usuario() {}
 
-    //Construtor
-    public Usuario(Long id, String nome, String email, String senha, String foto){
-        this.id = id;
+    // Construtor com campos
+    public Usuario(String nome, String email, String senha, String foto) {
         this.nome = nome;
         this.email = email;
         this.senha = senha;
         this.foto = foto;
     }
-    
-    //Getters/Setters
-    public String getNome() {
-      return this.nome;
-    }
-    public void setNome(String value) {
-      this.nome = value;
-    }
 
-    public String getEmail() {
-      return this.email;
-    }
-    public void setEmail(String value) {
-      this.email = value;
-    }
+    // Getters e Setters
+    public Long getId() { return id; }
+    public void setId(Long id) { this.id = id; }
 
-    public Long getId() {
-      return this.id;
-    }
-    public void setId(Long value) {
-      this.id = value;
-    }
+    public String getNome() { return nome; }
+    public void setNome(String nome) { this.nome = nome; }
 
-    public String getSenha(){
-      return this.senha;
-    }
-    public void setSenha(String value) {
-      this.senha = value;
-    }
+    public String getEmail() { return email; }
+    public void setEmail(String email) { this.email = email; }
 
+    public String getSenha() { return senha; }
+    public void setSenha(String senha) { this.senha = senha; }
+
+    public String getFoto() { return foto; }
+    public void setFoto(String foto) { this.foto = foto; }
 }

@@ -2,18 +2,13 @@ package com.gamehub.usuarios.controller;
 
 import com.gamehub.usuarios.model.Usuario;
 import com.gamehub.usuarios.repository.UsuarioRepository;
-
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
-import org.springframework.web.bind.annotation.PutMapping;
-import org.springframework.web.bind.annotation.RequestBody;
-import org.springframework.web.bind.annotation.PathVariable;
 
-
-
+@CrossOrigin(origins = "*") // Permite requisições de qualquer origem
 @RestController
 @RequestMapping("/usuarios")
 public class UsuarioController {
@@ -21,45 +16,44 @@ public class UsuarioController {
     @Autowired
     private UsuarioRepository usuarioRepository;
 
-    //Listar usuarios
-    //Get
+    // Listar todos (GET)
     @GetMapping
-    public List<Usuario> listaUsuarios(){
+    public List<Usuario> listarTodos() {
         return usuarioRepository.findAll();
     }
 
-    //Criar usuarios
-    //POST
+    // Criar (POST)
     @PostMapping
-    public Usuario criarUsuario(@RequestBody Usuario usuario){
+    public Usuario criarUsuario(@RequestBody Usuario usuario) {
         return usuarioRepository.save(usuario);
     }
 
-    //Deletar usuarios por ID
-    //DELETE
+    // Atualizar (PUT)
+    @PutMapping("/{id}")
+    public ResponseEntity<Usuario> atualizarUsuario(
+            @PathVariable Long id,
+            @RequestBody Usuario usuarioAtualizado
+    ) {
+        return usuarioRepository.findById(id)
+                .map(usuario -> {
+                    usuario.setNome(usuarioAtualizado.getNome());
+                    usuario.setEmail(usuarioAtualizado.getEmail());
+                    usuario.setSenha(usuarioAtualizado.getSenha());
+                    usuario.setFoto(usuarioAtualizado.getFoto());
+                    Usuario atualizado = usuarioRepository.save(usuario);
+                    return ResponseEntity.ok(atualizado);
+                })
+                .orElse(ResponseEntity.notFound().build());
+    }
+
+    // Deletar (DELETE)
     @DeleteMapping("/{id}")
-    public ResponseEntity<Void> deletarUsuario(@PathVariable Long id){
-        if(usuarioRepository.existsById(id)){
+    public ResponseEntity<Void> deletarUsuario(@PathVariable Long id) {
+        if (usuarioRepository.existsById(id)) {
             usuarioRepository.deleteById(id);
             return ResponseEntity.noContent().build();
-        } else{
+        } else {
             return ResponseEntity.notFound().build();
         }
     }
-    
-    //Editar usuarios por ID
-    //PUT
-    @PutMapping("/{id}")
-    public ResponseEntity<Usuario> putMethodName(@PathVariable Long id, @RequestBody Usuario usuario) {        
-        return usuarioRepository.findById(id)
-        .map(usuarioExistente -> {
-            usuarioExistente.setNome(usuario.getNome());
-            usuarioExistente.setEmail(usuario.getEmail());
-            usuarioExistente.setSenha(usuario.getSenha());
-            Usuario usuarioAtualizado = usuarioRepository.save(usuarioExistente);
-            return ResponseEntity.ok(usuarioAtualizado);
-        }) .orElse(ResponseEntity.notFound().build());
-
-    }
-
 }
