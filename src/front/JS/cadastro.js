@@ -1,3 +1,4 @@
+
 document.addEventListener('DOMContentLoaded', function() {
     const form = document.getElementById('formCadastro');
   
@@ -40,12 +41,11 @@ document.addEventListener('DOMContentLoaded', function() {
                 nome: nome,
                 email: email,
                 senha: senha,
-                foto: "" // Campo foto é obrigatório na entidade, mas pode ser vazio
+                foto: ""
             })
         })
         .then(response => {
             if (!response.ok) {
-                // Tenta extrair a mensagem de erro do JSON da resposta
                 return response.json().then(err => { 
                     throw new Error(err.message || 'Erro desconhecido no servidor');
                 }).catch(() => {
@@ -60,8 +60,6 @@ document.addEventListener('DOMContentLoaded', function() {
         })
         .catch(error => {
             console.error('Erro:', error);
-            
-            // Mensagens mais amigáveis para erros comuns
             if (error.message.includes("email")) {
                 alert('Este e-mail já está cadastrado.');
             } else if (error.message.includes("400")) {
@@ -76,4 +74,4 @@ document.addEventListener('DOMContentLoaded', function() {
         const re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
         return re.test(email);
     }
-  });
+});
