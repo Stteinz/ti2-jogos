@@ -10,7 +10,6 @@ document.addEventListener('DOMContentLoaded', function() {
         const senha = document.getElementById('inputSenha').value;
         const confirmarSenha = document.getElementById('inputConfirmarSenha').value;
   
-        // Validações
         if (!nome || !email || !senha || !confirmarSenha) {
             alert('Preencha todos os campos.');
             return;
@@ -31,7 +30,6 @@ document.addEventListener('DOMContentLoaded', function() {
             return;
         }
   
-        // Enviar para o backend
         fetch('http://localhost:8080/usuarios', {
             method: 'POST',
             headers: {
