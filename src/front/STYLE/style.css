@@ -1,78 +1,83 @@
+
 body {
-    background-color: #17153B;   
+  background-color: #0c0936;
+  font-family: 'Rubik', sans-serif;
 }
 
-a {
-    color: inherit
+.navbar-custom {
+  background-color: #3b2a7c;
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-left,
+.nav-center,
+.nav-right {
+  flex: 1;
+  display: flex;
+  align-items: center;
+}
+
+.nav-left {
+  justify-content: flex-start;
+}
+
+.nav-center {
+  justify-content: center;
+  gap: 2rem;
+}
+
+.nav-right {
+  justify-content: flex-end;
+}
+
+.navbar a {
+  color: white;
+  font-weight: bold;
+  font-size: 1.3rem;
+  letter-spacing: 2px;
+  text-decoration: none;
+}
+
+.navbar a:hover {
+  text-decoration: underline;
 }
 
 #FundoClaro {
-    background-color: #553683
+  background-color: #2f1a63;
+  border: 2px solid #4e3a87;
+  width: 400px;
+  border-radius: 12px;
 }
 
-#navegacao {
-    background-color: #433D8B
+#FundoClaro .form-control {
+  background-color: #4e3a87;
+  color: white;
+  border: none;
 }
 
-.subtitulo {
-    font-size: 12px;
-    color: #baaacd
+#FundoClaro .form-control::placeholder {
+  color: #d1c4e9;
 }
 
-.principal {
-    background-color: #2E236C;
-    color: white;
+#FundoClaro label {
+  font-weight: bold;
+  font-size: 1.2rem;
+  color: white;
 }
 
-.tag {
-    font-size:x-small;
-    background-color: #433D8B;
-    display: inline;
-    padding: 5px;
-    margin: 3px;
+#FundoClaro button {
+  background-color: #eac6f4;
+  color: #2f1a63;
+  font-weight: bold;
+  width: 100%;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 10px;
 }
 
-.nota {
-    display: inline;
+#FundoClaro button:hover {
+  background-color: #d6aee2;
 }
-
-.abaComentario {
-    background-color: #433D8B ;
-    color: white;
-}
-
-.textoComentario {
-    background-color: #17153B;
-    color: white;
-}
-
-.btnavalie{
-    display: block;
-    font-size: 40px;
-    padding-left: 25px;
-    padding-right: 25px;
-    padding-top: 5px;
-    padding-bottom: 5px;
-}
-
-.rating {
-    margin-left: 5%;
-    gap: 5px; /* Espaçamento entre as estrelas */
-    cursor: pointer;
-  }
-  
-  .rating i {
-    font-size: 2rem; /* Tamanho das estrelas */
-    color: gray; /* Cor inicial */
-    transition: color 0.3s ease; /* Suavidade na transição */
-  }
-  
-  .rating i:hover,
-  .rating i:hover ~ i {
-    color: gold; /* Cor ao passar o mouse */
-  }
-  
-  .rating i:hover ~ i {
-    color: gray; /* Estrelas posteriores voltam para a cor inicial */
-  }
-  
