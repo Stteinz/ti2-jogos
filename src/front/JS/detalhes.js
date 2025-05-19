@@ -3,21 +3,173 @@ const btn2 = document.getElementById("btnAvaliacao");
 const div1 = document.getElementById("comentario");
 const div2 = document.getElementById("avaliacao");
 
-btn1.addEventListener("click", () => {
-      div1.style.display = "block"; // Mostra a primeira div
-      div2.style.display = "none"; // Oculta a segunda div
-      btn2.style.backgroundColor = "#17153B";
-      btn1.style.backgroundColor = "#433D8B";
-    });
+btn1?.addEventListener("click", () => {
+  div1.style.display = "block";
+  div2.style.display = "none";
+  btn2.style.backgroundColor = "#17153B";
+  btn1.style.backgroundColor = "#433D8B";
+});
 
-btn2.addEventListener("click", () => {
-      div2.style.display = "block"; // Mostra a segunda div
-      div1.style.display = "none"; // Oculta a primeira div
-      btn1.style.backgroundColor = "#17153B";
-      btn2.style.backgroundColor = "#433D8B";
-    });
+btn2?.addEventListener("click", () => {
+  div2.style.display = "block";
+  div1.style.display = "none";
+  btn1.style.backgroundColor = "#17153B";
+  btn2.style.backgroundColor = "#433D8B";
+});
 
-document.getElementById("estrelafavorita").addEventListener("click", function() {
-      this.classList.toggle("bi-star");
-      this.classList.toggle("bi-star-fill");
+document.getElementById("estrelafavorita")?.addEventListener("click", function () {
+  this.classList.toggle("bi-star");
+  this.classList.toggle("bi-star-fill");
+});
+
+// Obter o ID do jogo da URL
+const urlParams = new URLSearchParams(window.location.search);
+const gameId = urlParams.get('id');
+const API_KEY = '72bac0e41e5d40c89befbbec1595c7a3';
+
+// Elementos principais da página
+const gameContainer = document.querySelector('.principal');
+
+// Função para carregar os detalhes do jogo
+async function loadGameDetails() {
+  if (!gameId) {
+    gameContainer.innerHTML = '<div class="error">Jogo não especificado</div>';
+    return;
+  }
+
+  try {
+    gameContainer.innerHTML = '<div class="loading">Carregando informações do jogo...</div>';
+
+    const response = await fetch(`https://api.rawg.io/api/games/${gameId}?key=${API_KEY}`);
+
+    if (!response.ok) {
+      throw new Error('Jogo não encontrado');
+    }
+
+    const game = await response.json();
+    displayGameDetails(game);
+
+  } catch (error) {
+    gameContainer.innerHTML = `<div class="error">${error.message}</div>`;
+    console.error('Erro ao carregar jogo:', error);
+  }
+}
+
+// Função para exibir os detalhes do jogo
+function displayGameDetails(game) {
+  const imageUrl = game.background_image || '../IMGS/2OoDpNiOXDg904TSNKTBZtzsgYWvezn55y0oNAXKOGQ.webp';
+  const platforms = game.platforms ? game.platforms.map(p => p.platform.name).join(', ') : 'Plataforma não especificada';
+  const rating = game.rating ? game.rating.toFixed(1) : 'N/A';
+  const genres = game.genres ? game.genres.map(g => g.name).join(', ') : '';
+  const description = game.description_raw || 'Descrição não disponível.';
+
+  gameContainer.innerHTML = `
+    <h1 class="d-block mx-auto mb-3" style="text-align: center;">${game.name}</h1>
+    <div id="carouselExampleIndicators" class="carousel slide mb-5" style="height: auto;">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="${imageUrl}" class="d-block w-75 mx-auto" style="height: auto;" alt="${game.name}" 
+               onerror="this.src='../IMGS/2OoDpNiOXDg904TSNKTBZtzsgYWvezn55y0oNAXKOGQ.webp'">
+        </div>
+      </div>
+    </div>
+    <div class="d-flex mx-4">
+      <p class="nota">${rating} <i class="bi bi-star-fill"></i></p>
+      ${genres.split(', ').map(genre => `<p class="tag">${genre}</p>`).join('')}
+      <p class="tag">${platforms}</p>
+      <i class="bi bi-star fs-4 ms-auto" id="estrelafavorita" style="color: goldenrod;"></i>
+    </div>
+    <h1 class="mt-3">Descrição</h1>
+    <p>${description}</p>
+
+    <h1>Comentários e avaliações</h1>
+    <button class="btn btn-outline-none abaComentario" id="btnComentario" type="button">Comentários</button>
+    <button class="btn btn-outline-none abaComentario" style="background-color: #17153B;" id="btnAvaliacao" type="button">Avaliações</button>
+
+    <div class="abaComentario rounded-3 mt-2" id="comentario">
+      <div class="comentario p-3">
+        <img style="width: 50px; height: auto;" src="../IMGS/account_14268099.png"> 
+        <form class="d-inline" role="search">
+          <input class="form-control me-2 d-inline textoComentario" style="width: 75%;" type="search" placeholder="Escreva seu comentário..." aria-label="Search">
+          <button class="btn btn-outline-none textoComentario" type="submit">Postar</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="abaComentario rounded-3 mt-2" style="display: none;" id="avaliacao">
+      <div class="comentario p-3">
+        <button class="btn btn-outline-none textoComentario btnavalie mx-auto" type="button" data-bs-toggle="modal" data-bs-target="#exampleModal">Avalie!</button>
+      </div>
+    </div>
+  `;
+
+  // Botões de comentário e avaliação
+  document.getElementById('btnComentario')?.addEventListener('click', function () {
+    document.getElementById('comentario').style.display = 'block';
+    document.getElementById('avaliacao').style.display = 'none';
+    this.style.backgroundColor = '#775b9b';
+    document.getElementById('btnAvaliacao').style.backgroundColor = '#17153B';
   });
+
+  document.getElementById('btnAvaliacao')?.addEventListener('click', function () {
+    document.getElementById('comentario').style.display = 'none';
+    document.getElementById('avaliacao').style.display = 'block';
+    this.style.backgroundColor = '#775b9b';
+    document.getElementById('btnComentario').style.backgroundColor = '#17153B';
+  });
+
+  // Evento de favorito
+  document.getElementById("estrelafavorita")?.addEventListener("click", function () {
+    this.classList.toggle("bi-star");
+    this.classList.toggle("bi-star-fill");
+  });
+
+  // Comentário
+  const comentarioForm = document.querySelector('#comentario form');
+  const inputComentario = comentarioForm.querySelector('input[type="search"]');
+
+  comentarioForm.addEventListener('submit', async (e) => {
+    e.preventDefault();
+
+    const conteudo = inputComentario.value.trim();
+    const jogoIdRawg = gameId;
+    const usuarioId = localStorage.getItem('usuarioId');
+
+    if (!conteudo || !usuarioId || !jogoIdRawg) {
+      alert('Você precisa estar logado e preencher o comentário.');
+      return;
+    }
+
+    const novoComentario = {
+      conteudo: conteudo,
+      jogoIdRawg: parseInt(jogoIdRawg),
+      usuario: {
+        id: parseInt(usuarioId)
+      }
+    };
+
+    try {
+      const response = await fetch('http://localhost:8080/comentarios', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify(novoComentario)
+      });
+
+      if (!response.ok) throw new Error('Erro ao publicar comentário.');
+
+      const comentarioSalvo = await response.json();
+      console.log('Comentário salvo:', comentarioSalvo);
+
+      inputComentario.value = '';
+      alert('Comentário publicado com sucesso!');
+    } catch (error) {
+      console.error('Erro:', error);
+      alert('Não foi possível publicar o comentário.');
+    }
+  });
+}
+
+// Iniciar ao carregar a página
+document.addEventListener('DOMContentLoaded', loadGameDetails);

@@ -81,3 +81,45 @@ body {
 #FundoClaro button:hover {
   background-color: #d6aee2;
 }
+
+.principal {
+        background-color: #553683;
+        border-radius: 15px;
+        color: white;
+    }
+
+    .tag {
+        background-color: #775b9b;
+        border-radius: 15px;
+        padding: 5px 10px;
+        margin-right: 10px;
+        display: inline-block;
+    }
+
+    .nota {
+        color: goldenrod;
+        margin-right: 10px;
+    }
+
+    .abaComentario {
+        background-color: #775b9b;
+        color: white;
+    }
+
+    .textoComentario {
+        background-color: #553683;
+        color: white;
+        border: none;
+    }
+
+    .btnavalie {
+        display: block;
+        width: 100px;
+        margin: 0 auto;
+        color: goldenrod;
+        border: 1px solid goldenrod;
+    }
+
+    #navegacao {
+        background-color: #30106b;
+    }
