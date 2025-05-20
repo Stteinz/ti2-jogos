@@ -171,5 +171,58 @@ function displayGameDetails(game) {
   });
 }
 
-// Iniciar ao carregar a página
-document.addEventListener('DOMContentLoaded', loadGameDetails);
+async function loadGameComments() {
+    const comentarioDiv = document.getElementById("comentario");
+
+    if (!comentarioDiv) {
+        console.error("Elemento 'comentario' não encontrado.");
+        return;
+    }
+
+    comentarioDiv.style.display = "block"; // Garante que a aba está visível
+
+    try {
+        console.log("Fazendo requisição para carregar comentários...");
+        const response = await fetch(`http://localhost:8080/comentarios/jogo/${gameId}`);
+
+        if (!response.ok) {
+            throw new Error("Erro ao carregar comentários.");
+        }
+
+        const comentarios = await response.json();
+        console.log("Comentários recebidos:", comentarios);
+
+        comentarios.forEach(comentario => {
+            console.log("Criando elemento para comentário:", comentario.conteudo);
+
+            const divComentario = document.createElement("div");
+            divComentario.classList.add("comentario", "p-3");
+
+            const imgUsuario = document.createElement("img");
+            imgUsuario.src = "../IMGS/account_14268099.png";
+            imgUsuario.style.width = "50px";
+            imgUsuario.style.height = "auto";
+            imgUsuario.alt = "Usuário";
+
+            const pTexto = document.createElement("p");
+            pTexto.classList.add("textocomentário");
+            pTexto.textContent = comentario.conteudo;
+
+            divComentario.appendChild(imgUsuario);
+            divComentario.appendChild(pTexto);
+            comentarioDiv.appendChild(divComentario);
+        });
+
+        console.log("Comentários adicionados ao DOM dentro da div 'comentario'!");
+
+    } catch (error) {
+        console.error("Erro ao buscar comentários:", error);
+    }
+}
+
+// Chamar a função ao carregar a página
+document.addEventListener("DOMContentLoaded", async () => {
+    await loadGameDetails(); // Carregar detalhes do jogo primeiro
+    await loadGameComments();
+});
+;
