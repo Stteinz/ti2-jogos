@@ -1,6 +1,11 @@
 package com.gamehub.usuarios.repository;
 
-import com.gamehub.usuarios.model.Comentario;
+import java.util.List;
+
 import org.springframework.data.jpa.repository.JpaRepository;
 
-public interface ComentarioRepository extends JpaRepository<Comentario, Long> {}
+import com.gamehub.usuarios.model.Comentario;
+
+public interface ComentarioRepository extends JpaRepository<Comentario, Long> {
+    List<Comentario> findByJogoIdRawg(Long jogoIdRawg);
+}
