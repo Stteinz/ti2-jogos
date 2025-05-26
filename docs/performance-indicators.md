@@ -10,6 +10,6 @@
 | Satisfação Média dos Jogadores | Calcular a nota média atribuída pelos usuários a cada jogo | Identifica os jogos mais bem avaliados e a satisfação geral | Tabela AVALIACAO (campos AVANOTA e JOGCODIGO) | (Soma das Notas / Número de Avaliações por Jogo) |
 
 **Metas**
-| Taxa de Crescimento de Usuários: Aumentar a base de usuários em 5% ao mês | Média de Avaliações por Jogo: 2 avaliações por jogo (para evitar jogos sem feedback) | Taxa de Retenção de Usuários Ativos: 50% dos usuários ativos mensais. | Número Médio de Recomendações por Usuário: 2 ou mais recomendações por usuário | Satisfação Média dos Jogadores: Nota Média ≥ 4.0 (escada de 1 a 5). |
+Taxa de Crescimento de Usuários: Aumentar a base de usuários em 5% ao mês; Média de Avaliações por Jogo: 2 avaliações por jogo (para evitar jogos sem feedback); Taxa de Retenção de Usuários Ativos: 50% dos usuários ativos mensais; Número Médio de Recomendações por Usuário: 2 ou mais recomendações por usuário; Satisfação Média dos Jogadores: Nota Média ≥ 4.0 (escada de 1 a 5). 
 
 
