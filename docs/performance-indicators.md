@@ -1,8 +1,5 @@
 ## 5. Indicadores de desempenho
 
-_Apresente aqui os principais indicadores de desempenho e algumas metas para o processo. Atenção: as informações necessárias para gerar os indicadores devem estar contempladas no modelo relacional. Defina no mínimo 3 indicadores de desempenho._
-
-
 
 | **Indicador** | **Objetivos** | **Descrição** | **Fonte de dados** | **Fórmula de cálculo** |
 | ---           | ---           | ---           | ---             | ---             |
@@ -13,10 +10,10 @@ _Apresente aqui os principais indicadores de desempenho e algumas metas para o p
 | Satisfação Média dos Jogadores | Calcular a nota média atribuída pelos usuários a cada jogo | Identifica os jogos mais bem avaliados e a satisfação geral | Tabela AVALIACAO (campos AVANOTA e JOGCODIGO) | (Soma das Notas / Número de Avaliações por Jogo) |
 
 **Metas**
-Taxa de Crescimento de Usuários: Aumentar a base de usuários em 5% ao mês.
-Média de Avaliações por Jogo: 2 avaliações por jogo (para evitar jogos sem feedback).
-Taxa de Retenção de Usuários Ativos: 50% dos usuários ativos mensais.
-Número Médio de Recomendações por Usuário: 2 ou mais recomendações por usuário.
-Satisfação Média dos Jogadores: Nota Média ≥ 4.0 (escada de 1 a 5).
+| Taxa de Crescimento de Usuários: Aumentar a base de usuários em 5% ao mês. |
+| Média de Avaliações por Jogo: 2 avaliações por jogo (para evitar jogos sem feedback). |
+| Taxa de Retenção de Usuários Ativos: 50% dos usuários ativos mensais. |
+| Número Médio de Recomendações por Usuário: 2 ou mais recomendações por usuário. |
+| Satisfação Média dos Jogadores: Nota Média ≥ 4.0 (escada de 1 a 5). |
 
 
