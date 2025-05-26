@@ -1,4 +1,3 @@
-
 document.addEventListener('DOMContentLoaded', () => {
   const form = document.getElementById('formPerfil');
   const nome = document.getElementById('inputNome');
@@ -9,12 +8,12 @@ document.addEventListener('DOMContentLoaded', () => {
     e.preventDefault();
 
     if (!nome.value.trim() || !email.value.trim()) {
-      alert('Por favor, preencha todos os campos.');
+      mostrarErro('Por favor, preencha todos os campos.', !nome.value.trim() ? nome : email);
       return;
     }
 
     if (!validarEmail(email.value.trim())) {
-      alert('E-mail inválido.');
+      mostrarErro('E-mail inválido.', email);
       return;
     }
 
@@ -30,5 +29,10 @@ document.addEventListener('DOMContentLoaded', () => {
   function validarEmail(email) {
     const re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
     return re.test(email);
+  }
+
+  function mostrarErro(mensagem, campo) {
+    alert(mensagem);
+    campo?.focus();
   }
 });
