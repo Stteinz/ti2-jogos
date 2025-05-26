@@ -1,10 +1,8 @@
-// Função para validar email
 function validarEmail(email) {
     const re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
     return re.test(email);
 }
 
-// Serviço de autenticação
 const AuthService = {
     isLoggedIn: () => {
         return localStorage.getItem('usuarioLogado') !== null || sessionStorage.getItem('usuarioLogado') !== null;
@@ -26,12 +24,10 @@ const AuthService = {
     }
 };
 
-// Verifica se já está logado
 if (AuthService.isLoggedIn()) {
     window.location.href = 'pesquisar_jogo.html';
 }
 
-// Configura o formulário de login
 document.addEventListener('DOMContentLoaded', function() {
     const loginForm = document.querySelector('#FundoClaro');
 
@@ -52,8 +48,7 @@ document.addEventListener('DOMContentLoaded', function() {
             return;
         }
 
-        // Busca o usuário no backend
-        fetch('http://localhost:8080/usuarios')
+         fetch('http://localhost:8080/usuarios')
             .then(response => response.json())
             .then(usuarios => {
                 const usuario = usuarios.find(u => u.email === email && u.senha === senha);
