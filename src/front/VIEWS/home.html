@@ -235,6 +235,51 @@
             color: #e0d0f0;
             margin-top: 5px;
         }
+
+        .user-menu {
+            position: relative;
+            display: flex;
+            align-items: center;
+            cursor: pointer;
+            margin-left: 20px;
+        }
+
+        .user-icon {
+            width: 24px;
+            height: 24px;
+            color: white;
+            transition: transform 0.2s ease;
+        }
+
+        .user-icon:hover {
+            transform: scale(1.1);
+        }
+
+        .user-dropdown {
+            position: absolute;
+            top: 35px;
+            right: 0;
+            background-color: #684c8b;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+            padding: 10px 0;
+            display: none;
+            flex-direction: column;
+            min-width: 120px;
+            z-index: 1000;
+        }
+
+        .user-dropdown a {
+            padding: 10px 15px;
+            color: white;
+            text-decoration: none;
+            display: block;
+            transition: background 0.3s;
+        }
+
+        .user-dropdown a:hover {
+            background-color: #553683;
+        }
     </style>
     <!-- Ícones Lucide (se necessário) -->
     <script src="https://unpkg.com/lucide@latest"></script>
@@ -264,6 +309,18 @@
                         <input type="search" id="searchInput" placeholder="Pesquisar jogos..." class="search-input">
                         <button type="submit" class="search-button">Buscar</button>
                     </form>
+
+                    <div class="user-menu">
+                        <div class="user-info" onclick="toggleDropdown()">
+            <i data-lucide="user"></i>
+            <span id="userName">Carregando...</span>
+        </div>
+        <div class="dropdown-menu" id="dropdownMenu">
+            <a href="#" class="dropdown-item">Perfil</a>
+            <a href="#" class="dropdown-item" onclick="logout()">Logout</a>
+        </div>
+                    </div>
+
                 </div>
             </div>
         </nav>
@@ -515,9 +572,40 @@
                 fetchRecommendedGames();
                 fetchPopularGames();
             });
-        </script>
 
-    </div>
+            //Mostra o Usuário que está logado
+            document.addEventListener('DOMContentLoaded', function () {
+        const userNameSpan = document.getElementById('userName');
+        const usuarioLogado = JSON.parse(localStorage.getItem('usuarioLogado') || sessionStorage.getItem('usuarioLogado'));
+        if (usuarioLogado && usuarioLogado.nome) {
+            userNameSpan.textContent = usuarioLogado.nome;
+        } else {
+            userNameSpan.textContent = 'Usuário';
+        }
+
+        lucide.createIcons();
+    });
+
+    function toggleDropdown() {
+        const menu = document.getElementById('dropdownMenu');
+        menu.style.display = menu.style.display === 'flex' ? 'none' : 'flex';
+    }
+
+    window.addEventListener('click', function (e) {
+        const menu = document.getElementById('dropdownMenu');
+        const userInfo = document.querySelector('.user-info');
+        if (!userInfo.contains(e.target)) {
+            menu.style.display = 'none';
+        }
+    });
+
+    function logout() {
+        localStorage.removeItem('usuarioLogado');
+        sessionStorage.removeItem('usuarioLogado');
+        window.location.href = 'login.html';
+    }
+  </script>
+
 </body>
 
 </html>

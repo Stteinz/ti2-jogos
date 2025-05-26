@@ -133,7 +133,9 @@ function displayGameDetails(game) {
 
     const conteudo = inputComentario.value.trim();
     const jogoIdRawg = gameId;
-    const usuarioId = localStorage.getItem('usuarioId');
+
+    const usuarioLogado = JSON.parse(localStorage.getItem('usuarioLogado') || sessionStorage.getItem('usuarioLogado'));
+    const usuarioId = usuarioLogado?.id;
 
     if (!conteudo || !usuarioId || !jogoIdRawg) {
       alert('Você precisa estar logado e preencher o comentário.');
@@ -172,57 +174,91 @@ function displayGameDetails(game) {
 }
 
 async function loadGameComments() {
-    const comentarioDiv = document.getElementById("comentario");
+  const comentarioDiv = document.getElementById("comentario");
 
-    if (!comentarioDiv) {
-        console.error("Elemento 'comentario' não encontrado.");
-        return;
+  if (!comentarioDiv) {
+    console.error("Elemento 'comentario' não encontrado.");
+    return;
+  }
+
+  // Remove comentários anteriores (para evitar duplicações)
+  const comentariosExistentes = comentarioDiv.querySelectorAll(".comentario-usuario");
+  comentariosExistentes.forEach(el => el.remove());
+
+  try {
+    const response = await fetch(`http://localhost:8080/comentarios/jogo/${gameId}`);
+
+    if (!response.ok) {
+      throw new Error("Erro ao carregar comentários.");
     }
 
-    comentarioDiv.style.display = "block"; // Garante que a aba está visível
+    const comentarios = await response.json();
 
-    try {
-        console.log("Fazendo requisição para carregar comentários...");
-        const response = await fetch(`http://localhost:8080/comentarios/jogo/${gameId}`);
-
-        if (!response.ok) {
-            throw new Error("Erro ao carregar comentários.");
-        }
-
-        const comentarios = await response.json();
-        console.log("Comentários recebidos:", comentarios);
-
-        comentarios.forEach(comentario => {
-            console.log("Criando elemento para comentário:", comentario.conteudo);
-
-            const divComentario = document.createElement("div");
-            divComentario.classList.add("comentario", "p-3");
-
-            const imgUsuario = document.createElement("img");
-            imgUsuario.src = "../IMGS/account_14268099.png";
-            imgUsuario.style.width = "50px";
-            imgUsuario.style.height = "auto";
-            imgUsuario.alt = "Usuário";
-
-            const pTexto = document.createElement("p");
-            pTexto.classList.add("textocomentário");
-            pTexto.textContent = comentario.conteudo;
-
-            divComentario.appendChild(imgUsuario);
-            divComentario.appendChild(pTexto);
-            comentarioDiv.appendChild(divComentario);
-        });
-
-        console.log("Comentários adicionados ao DOM dentro da div 'comentario'!");
-
-    } catch (error) {
-        console.error("Erro ao buscar comentários:", error);
+    if (comentarios.length === 0) {
+      const semComentarios = document.createElement("p");
+      semComentarios.textContent = "Ainda não há comentários para este jogo.";
+      semComentarios.classList.add("comentario-usuario", "text-muted", "ms-3", "mt-2");
+      comentarioDiv.appendChild(semComentarios);
+      return;
     }
+
+    comentarios.forEach(comentario => {
+      const divComentario = document.createElement("div");
+      divComentario.classList.add("comentario", "comentario-usuario", "p-3", "d-flex", "align-items-start");
+
+      const imgUsuario = document.createElement("img");
+      imgUsuario.src = "../IMGS/account_14268099.png";
+      imgUsuario.style.width = "50px";
+      imgUsuario.style.height = "auto";
+      imgUsuario.alt = "Usuário";
+
+      const infoDiv = document.createElement("div");
+      infoDiv.classList.add("ms-3");
+
+      const nomeUsuario = comentario.usuario?.nome || "Anônimo";
+      const pNome = document.createElement("strong");
+      pNome.textContent = nomeUsuario;
+
+      const pTexto = document.createElement("p");
+      pTexto.classList.add("mb-0");
+      pTexto.textContent = comentario.conteudo;
+
+      infoDiv.appendChild(pNome);
+      infoDiv.appendChild(pTexto);
+
+      divComentario.appendChild(imgUsuario);
+      divComentario.appendChild(infoDiv);
+
+      comentarioDiv.appendChild(divComentario);
+    });
+
+  } catch (error) {
+    console.error("Erro ao buscar comentários:", error);
+    const erroComentario = document.createElement("p");
+    erroComentario.textContent = "Erro ao carregar os comentários.";
+    erroComentario.classList.add("comentario-usuario", "text-danger", "ms-3", "mt-2");
+    comentarioDiv.appendChild(erroComentario);
+  }
 }
+
 
 // Chamar a função ao carregar a página
 document.addEventListener("DOMContentLoaded", async () => {
-    await loadGameDetails(); // Carregar detalhes do jogo primeiro
-    await loadGameComments();
+  await loadGameDetails(); // Carregar detalhes do jogo primeiro
+  await loadGameComments();
+
+
+  document.addEventListener('DOMContentLoaded', function () {
+    const userNameSpan = document.getElementById('userName');
+    const usuarioLogado = JSON.parse(localStorage.getItem('usuarioLogado') || sessionStorage.getItem('usuarioLogado'));
+
+    if (usuarioLogado && usuarioLogado.nome) {
+      userNameSpan.textContent = usuarioLogado.nome;
+    } else {
+      userNameSpan.textContent = 'Usuário';
+    }
+  });
+
+
 });
 ;
