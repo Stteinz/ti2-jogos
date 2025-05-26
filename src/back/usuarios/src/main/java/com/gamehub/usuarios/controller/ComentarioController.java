@@ -4,6 +4,8 @@ import java.util.List;
 import java.util.Optional;
 
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.http.HttpStatus;
+import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.CrossOrigin;
 import org.springframework.web.bind.annotation.DeleteMapping;
 import org.springframework.web.bind.annotation.GetMapping;
@@ -41,10 +43,25 @@ public class ComentarioController {
         return comentarioRepository.findById(id);
     }
 
-    @DeleteMapping("/{id}")
-    public void deletarComentario(@PathVariable Long id) {
-        comentarioRepository.deleteById(id);
+    @DeleteMapping("/{id}/usuario/{usuarioId}")
+public ResponseEntity<String> deletarComentario(@PathVariable Long id, @PathVariable Long usuarioId) {
+    // Verifica se é o admin (usuário 1)
+    if (!usuarioId.equals(1L)) {
+        return ResponseEntity.status(HttpStatus.FORBIDDEN)
+                .body("Apenas o administrador (usuário 1) pode excluir comentários.");
     }
+
+    // Verifica se o comentário existe
+    if (!comentarioRepository.existsById(id)) {
+        return ResponseEntity.status(HttpStatus.NOT_FOUND)
+                .body("Comentário não encontrado.");
+    }
+
+    // Exclui o comentário
+    comentarioRepository.deleteById(id);
+    return ResponseEntity.noContent().build(); 
+}
+
 
     @PutMapping("/{id}")
     public Comentario atualizarComentario(@PathVariable Long id, @RequestBody Comentario comentarioAtualizado) {
@@ -58,5 +75,7 @@ public class ComentarioController {
     public List<Comentario> buscarComentariosPorJogo(@PathVariable Long jogoIdRawg) {
         return comentarioRepository.findByJogoIdRawg(jogoIdRawg);
     }
+
+    
 }
 
