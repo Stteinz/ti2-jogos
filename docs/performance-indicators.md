@@ -9,7 +9,6 @@
 | Taxa de Conversão en Favoritos | Medir a porcentagem de usuários que salvam jogos como favoritos após interagir com eles | Indica o interesse real dos usuários em jogos específicos | Tabela FAVORITO (campo USUCODIGO, JOGCODIGO)| (Total de Recomendações / Número de Usuário que Recomendaram) |
 | Satisfação Média dos Jogadores | Calcular a nota média atribuída pelos usuários a cada jogo | Identifica os jogos mais bem avaliados e a satisfação geral | Tabela FAVORITO (campos ) | (Número de Usuários que favoritavam um jogo  / Número de Usuários que interagiram com o jogo) |
 
-**Metas**
-Taxa de Crescimento de Usuários: Aumentar a base de usuários em 5% ao mês; Média de Avaliações por Jogo: 2 avaliações por jogo (para evitar jogos sem feedback); Taxa de Retenção de Usuários Ativos: 50% dos usuários ativos mensais; Número Médio de Recomendações por Usuário: 2 ou mais recomendações por usuário; Satisfação Média dos Jogadores: Nota Média ≥ 4.0 (escada de 1 a 5). 
+ 
 
 
