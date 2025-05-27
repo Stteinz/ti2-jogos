@@ -9,35 +9,64 @@
 </head>
 <body>
     <div class="app">
-        <nav class="navbar">
-            <div class="container">
-                <div class="navbar-content">
-                    <a href="#" class="navbar-brand">
-                        <i data-lucide="message-square"></i>
-                        <span>Gerenciamento de Comentários</span>
-                    </a>
-                    <button 
-                        class="mobile-menu-toggle" 
-                        aria-label="Toggle navigation menu"
-                    >
-                        <span></span>
-                        <span></span>
-                        <span></span>
-                    </button>
-                    <div class="navbar-collapse">
-                        <ul class="navbar-nav">
-                            <li><a href="#" class="nav-link active">Home</a></li>
-                            <li><a href="#" class="nav-link">Perfil</a></li>
-                            <li><a href="#" class="nav-link">Contato</a></li>
-                        </ul>
-                        <form class="search-form">
-                            <input type="search" placeholder="Pesquisar..." class="search-input">
-                            <button type="submit" class="search-button">Buscar</button>
-                        </form>
-                    </div>
-                </div>
-            </div>
-        </nav>
+            <nav class="navbar navbar-expand" id="navegacao">
+  <div class="container-fluid d-flex justify-content-between align-items-center">
+
+    <!-- Esquerda: Logo -->
+    <div>
+      <a class="navbar-brand text-light" href="home.html">
+        <img style="width: 50px;" src="/src/img/GameHub.png" alt="">
+      </a>
+    </div>
+
+    <!-- Centro: Menu e busca -->
+    <div class="d-flex flex-column align-items-center">
+    <div class="collapse navbar-collapse d-flex align-items-center gap-4" id="navbarSupportedContent">
+
+        <ul class="navbar-nav mb-2 mb-lg-0 d-flex flex-row gap-3">
+            
+        <li class="nav-item">
+            <a class="nav-link active text-light" aria-current="page" href="perfil.html">Perfil</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link active text-light" aria-current="page" href="home.html">Home</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link active text-light" aria-current="page" href="telaFavoritos.html">Favoritos</a>
+        </li>
+        </ul>
+
+        <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Buscar..." aria-label="Search">
+        <button class="btn btn-outline-custom"  type="submit">Buscar</button>
+        <style>/*cor do botao*/
+            .btn-outline-custom {
+                color: #c8acd6;
+                border-color: #c8acd6;}
+
+            .btn-outline-custom:hover {
+                background-color: #c8acd6;
+                color: white;}
+        </style>
+        </form>
+
+    </div>
+    </div>
+
+
+
+
+    <!-- Direita: Busca e ícone do usuário-->
+    <div class="d-flex align-items-center">
+        <a href="perfil.html">
+            <img style="width: 40px" src="../IMGS/account_14268099.png" alt="">
+        </a>
+    </div>
+
+
+  </div>
+</nav>
+
         <main class="main-content">
             <div class="container">
                 <div class="comments-dashboard">
