@@ -15,38 +15,64 @@
 </head>
 <body>
 
-  <nav class="navbar navbar-expand-lg navbar-custom">
-    <div class="container-fluid">
-      <a class="navbar-brand text-light" href="#">GameHub</a>
+      <nav class="navbar navbar-expand" id="navegacao">
+  <div class="container-fluid d-flex justify-content-between align-items-center">
 
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Alternar navegação">
-        <span class="navbar-toggler-icon"></span>
-      </button>
+    <!-- Esquerda: Logo -->
+    <div>
+      <a class="navbar-brand text-light" href="home.html">
+        <img style="width: 50px;" src="/src/img/GameHub.png" alt="">
+      </a>
+    </div>
 
-      <div class="collapse navbar-collapse" id="navbarNavDropdown">
-        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-          <li class="nav-item">
-            <a class="nav-link text-light" href="#">Home</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link text-light" href="#">Favoritos</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link text-light" href="#">Contato</a>
-          </li>
+    <!-- Centro: Menu e busca -->
+    <div class="d-flex flex-column align-items-center">
+    <div class="collapse navbar-collapse d-flex align-items-center gap-4" id="navbarSupportedContent">
+
+        <ul class="navbar-nav mb-2 mb-lg-0 d-flex flex-row gap-3">
+            
+        <li class="nav-item">
+            <a class="nav-link active text-light" aria-current="page" href="perfil.html">Perfil</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link active text-light" aria-current="page" href="home.html">Home</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link active text-light" aria-current="page" href="telaFavoritos.html">Favoritos</a>
+        </li>
         </ul>
 
         <form class="d-flex" role="search">
-          <input class="form-control me-2" type="search" placeholder="Buscar..." aria-label="Search">
-          <button class="btn btn-outline-success" type="submit">Buscar</button>
+        <input class="form-control me-2" type="search" placeholder="Buscar..." aria-label="Search">
+        <button class="btn btn-outline-custom"  type="submit">Buscar</button>
+        <style>/*cor do botao*/
+            .btn-outline-custom {
+                color: #c8acd6;
+                border-color: #c8acd6;}
+
+            .btn-outline-custom:hover {
+                background-color: #c8acd6;
+                color: white;}
+        </style>
         </form>
 
-        <div class="ms-3">
-          <a href="#"><i class="bi bi-person-circle text-light" style="font-size: 1.8rem;"></i></a>
-        </div>
-      </div>
     </div>
-  </nav>
+    </div>
+
+
+
+
+    <!-- Direita: Busca e ícone do usuário-->
+    <div class="d-flex align-items-center">
+        <a href="perfil.html">
+            <img style="width: 40px" src="../IMGS/account_14268099.png" alt="">
+        </a>
+    </div>
+
+
+  </div>
+</nav>
+
 
   <form id="formCadastro" class="mx-auto mt-5 p-4 text-light" style="width: 75%;">
     <h2 class="text-center mb-4">Cadastro</h2>
