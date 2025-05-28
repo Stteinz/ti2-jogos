@@ -209,7 +209,9 @@ function isValidImageUrl(url) {
     }
 }
 
+/*
 // Evento de busca
+
 if (searchForm) {
     searchForm.addEventListener('submit', function (e) {
         e.preventDefault();
@@ -217,6 +219,20 @@ if (searchForm) {
 
         if (query) {
             searchGames(query);
+        }
+    });
+}
+*/
+
+//Evento de Busca que redireciona para a página de resultados-busca
+if (searchForm) {
+    searchForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        const query = searchInput.value.trim();
+
+        if (query) {
+            // Redireciona para a página de resultados com o termo de busca
+            window.location.href = `resultados-busca.html?q=${encodeURIComponent(query)}`;
         }
     });
 }

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resultados da Busca - GameHub</title>
+    <link rel="icon" href="/src/img/GameHub.png" type="image/png" />
+    <link rel="stylesheet" href="../STYLE/home.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div class="app">
+        <nav class="navbar">
+            <div class="container">
+                <div class="navbar-content">
+                    <!-- Logo e título -->
+                    <a href="home.html" class="navbar-brand">
+                        <i data-lucide="message-square"></i>
+                        <span>GameHub</span>
+                    </a>
+
+                    <!-- Links de navegação -->
+                    <ul class="navbar-nav">
+                        <li><a href="home.html" class="nav-link">Home</a></li>
+                        <li><a href="#" class="nav-link">Perfil</a></li>
+                        <li><a href="../VIEWS/VerificarComentário.html" class="nav-link">Contato</a></li>
+                    </ul>
+
+                    <!-- FORMULÁRIO DE BUSCA -->
+                    <form class="search-form" id="searchForm">
+                        <input type="search" id="searchInput" placeholder="Pesquisar jogos..." class="search-input">
+                        <button type="submit" class="search-button">Buscar</button>
+                    </form>
+
+                    <div class="user-menu">
+                        <div class="user-info" onclick="toggleDropdown()">
+                            <i data-lucide="user"></i>
+                            <span id="userName">Carregando...</span>
+                        </div>
+                        <div class="dropdown-menu" id="dropdownMenu">
+                            <a href="#" class="dropdown-item">Perfil</a>
+                            <a href="#" class="dropdown-item" onclick="logout()">Logout</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+        
+        <div id="FundoClaro">
+            <h1>Resultados da Busca para "<span id="searchQuery"></span>"</h1>
+            <div class="popularesGames" id="searchResultsContainer">
+                <div class="loading">Carregando resultados...</div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="../JS/resultados-busca.js"></script>
+</body>
+</html>
