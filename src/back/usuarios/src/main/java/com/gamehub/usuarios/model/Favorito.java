@@ -10,7 +10,7 @@ public class Favorito {
     @Column(name = "FAVCODIGO")
     private Long id;
 
-    @Column(name = "JOGCODIGO", nullable = false)
+    @Column(name = "JOGO_ID_RAWG", nullable = false)
     private Integer jogoId;
 
     @Column(name = "USUCODIGO", nullable = false)
