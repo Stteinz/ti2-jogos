@@ -4,6 +4,9 @@ lucide.createIcons();
 // Chave API - substitua por sua chave válida
 const API_KEY = '72bac0e41e5d40c89befbbec1595c7a3';
 const BASE_URL = 'https://api.rawg.io/api/games';
+let USERID;
+let favoritosURL;
+let GENID;
 
 // Elementos do DOM
 const recommendationsContainer = document.getElementById('recommendationsContainer');
@@ -17,8 +20,9 @@ async function fetchRecommendedGames() {
     try {
         console.log('Buscando jogos recomendados...');
 
-
-        const response = await fetch(`${BASE_URL}?key=${API_KEY}&ordering=-rating&page_size=6`);
+        //Busca pelo genero e organiza pelo rating..
+        //IDS Genero https://api.rawg.io/api/genres?key=72bac0e41e5d40c89befbbec1595c7a3
+        const response = await fetch(`${BASE_URL}?key=${API_KEY}&genres=${GENID}&ordering=+rating&page_size=6`);
 
         if (!response.ok) {
             throw new Error(`Erro HTTP: ${response.status}`);
@@ -41,7 +45,7 @@ async function fetchRecommendedGames() {
 // Função para buscar jogos populares
 async function fetchPopularGames() {
     try {
-        const response = await fetch(`${BASE_URL}?key=${API_KEY}&ordering=-released&page_size=3`);
+        const response = await fetch(`${BASE_URL}?key=${API_KEY}&ordering=+rating&page_size=4`);
         const data = await response.json();
 
         console.log('Jogos populares:', data.results.map(game => ({
@@ -237,24 +241,85 @@ if (searchForm) {
     });
 }
 
-// Carregar jogos ao iniciar
-document.addEventListener('DOMContentLoaded', function () {
-    console.log('DOM carregado, iniciando busca de jogos...');
-    fetchRecommendedGames();
-    fetchPopularGames();
-});
+//Função carregar dados do jogo
+async function carregarDadosJogos(gameId) {
+    try {
+        const response = await fetch(`${BASE_URL}/${gameId}?key=${API_KEY}`); 
+        
+        if (!response.ok) {
+            throw new Error('Erro ao buscar dados do jogo');
+        }
+
+        const data = await response.json(); // Convertendo resposta para JSON
+        console.log('Jogo:', data.name); // Verifica os dados no console
+
+        // Pegando genero do jogo
+        console.log(`generos: ${data.genres[0].id} ${data.genres[0].name}`);
+        GENID = data.genres[0].id;
+
+    } catch (error) {
+        console.error('Erro ao carregar jogo:', error);
+    }
+}
+
+let favoritos = [];
+
+// Função para carregar os jogos favoritados
+function carregarFavoritos() {
+    fetch(favoritosURL)
+        .then(response => {
+            if (!response.ok) {
+                throw new Error('Erro ao buscar favoritos');
+            }
+            return response.json();
+        })
+        .then(data => {
+            favoritos = data;  // Armazenando os favoritos na variável global
+            const container = document.getElementById('favoriteContainer');
+
+            // Se não houver favoritos
+            if (favoritos.length === 0) {
+                container.innerHTML = '<p>Você ainda não favoritou nenhum jogo.</p>';
+                return;
+            }
+
+            // Percorrendo a lista de favoritos e criando os elementos HTML
+            favoritos.forEach(favorito => {
+                carregarDadosJogos(favorito.jogoId);
+            });
+        })
+        .catch(error => {
+            console.error('Erro ao carregar os favoritos:', error);
+            const container = document.getElementById('favoriteContainer');
+            container.innerHTML = '<p>Ocorreu um erro ao carregar seus favoritos. Tente novamente mais tarde.</p>';
+        });
+        setTimeout(() => {
+            console.log(`EXECUTANDO FUNCAO:`);
+            fetchRecommendedGames();
+        }, 700);
+}
+
 
 //Mostra o Usuário que está logado
 document.addEventListener('DOMContentLoaded', function () {
-const userNameSpan = document.getElementById('userName');
-const usuarioLogado = JSON.parse(localStorage.getItem('usuarioLogado') || sessionStorage.getItem('usuarioLogado'));
-if (usuarioLogado && usuarioLogado.nome) {
-userNameSpan.textContent = usuarioLogado.nome;
-} else {
-userNameSpan.textContent = 'Usuário';
-}
+    const userNameSpan = document.getElementById('userName');
+    const usuarioLogado = JSON.parse(localStorage.getItem('usuarioLogado') || sessionStorage.getItem('usuarioLogado'));
+    console.log(`usuario: ${usuarioLogado.id}`);
+    if (usuarioLogado && usuarioLogado.nome) {
+    userNameSpan.textContent = usuarioLogado.nome;
+    } else {
+    userNameSpan.textContent = 'Usuário';
+    }
 
-lucide.createIcons();
+    lucide.createIcons();
+
+    // Verifica o ID do usuário logado
+    USERID = usuarioLogado.id;
+    favoritosURL = `http://localhost:8080/favoritos/usuario/${USERID}`;
+
+    carregarFavoritos();
+    fetchPopularGames();
+
 });
 
 function toggleDropdown() {

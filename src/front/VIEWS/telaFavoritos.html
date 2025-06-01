@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Favoritos</title>
     <script src="https://kit.fontawesome.com/yourcode.js" crossorigin="anonymous"></script>
+    <!-- Ícones Lucide (se necessário) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
     <link rel="stylesheet" href="/src/front/STYLE/telaFavoritos.css">
     <link rel="icon" href="/src/img/GameHub.png" type="image/png" /><!--icone da guia-->
 </head>
@@ -12,64 +14,50 @@
     
     <!--Header -->
     <nav class="navbar">
-        <div class="container">
-            <div class="navbar-content">
-                <a href="#" class="navbar-brand">
-                    <img src="/src/img/GameHub.png" alt="GameHub logo">
-                </a>
-                <ul class="navbar-nav">
-                    <li><a href="#" class="nav-link">Home</a></li>
-                    <li><a href="#" class="nav-link">Perfil</a></li>
-                    <li><a href="#" class="nav-link">Contato</a></li>
-                </ul>
-                <form class="search-form">
-                    <input type="search" placeholder="Pesquisar..." class="search-input">
-                    <button type="submit" class="search-button">Buscar</button>
-                </form>
+            <div class="container">
+                <div class="navbar-content">
+                    <!-- Logo e título -->
+                    <a href="#" class="navbar-brand">
+                        <i data-lucide="message-square"></i>
+                        <span>GameHub</span>
+                    </a>
+
+                    <!-- Links de navegação -->
+                    <ul class="navbar-nav">
+                        <li><a href="../VIEWS/home.html" class="nav-link">Home</a></li>
+                        <li><a href="../VIEWS/telaFavoritos.html" class="nav-link  active">Favoritos</a></li>
+                        <li><a href="../VIEWS/VerificarComentário.html" class="nav-link">Contato</a></li>
+                    </ul>
+
+                    <!-- FORMULÁRIO DE BUSCA -->
+                    <form class="search-form" id="searchForm">
+                        <input type="search" id="searchInput" placeholder="Pesquisar jogos..." class="search-input">
+                        <button type="submit" class="search-button">Buscar</button>
+                    </form>
+
+                    <div class="user-menu">
+                        <div class="user-info" onclick="toggleDropdown()">
+                        <i data-lucide="user"></i>
+                        <span id="userName">Carregando...</span>
+                        </div>
+                        <div class="dropdown-menu" id="dropdownMenu">
+                        <a href="#" class="dropdown-item">Perfil</a>
+                        <a href="#" class="dropdown-item" onclick="logout()">Logout</a>
+                        </div>
+                    </div>
+
+                </div>
             </div>
-        </div>
-    </nav>
+        </nav>
 
     <main>
         <div class="containermain">
             <h1>Favoritos</h1>
 
-            <div class="mainContent">
-                <div class="Game">
-                    <a href="#" class="imgGame">
-                        <img src="https://placehold.jp/433D8B/ffffff/300x250.png" alt="placeholder game">
-                    </a>
-                    <button class="favorite" onclick="toggleFavorite(this)"></button>
-                    <a href="#" class="titleGame"><h2>Jogo 1</h2></a>
-                </div>
-                <div class="Game">
-                    <a href="#" class="imgGame">
-                        <img src="https://placehold.jp/433D8B/ffffff/300x250.png" alt="placeholder game">
-                    </a>
-                    <button class="favorite" onclick="toggleFavorite(this)"></button>
-                    <a href="#" class="titleGame"><h2>Jogo 2</h2></a>
-                </div>
-                <div class="Game">
-                    <a href="#" class="imgGame">
-                        <img src="https://placehold.jp/433D8B/ffffff/300x250.png" alt="placeholder game">
-                    </a>
-                    <button class="favorite" onclick="toggleFavorite(this)"></button>
-                    <a href="#" class="titleGame"><h2>Jogo 3</h2></a>
-                </div>
-                <div class="Game">
-                    <a href="#" class="imgGame">
-                        <img src="https://placehold.jp/433D8B/ffffff/300x250.png" alt="placeholder game">
-                    </a>
-                    <button class="favorite" onclick="toggleFavorite(this)"></button>
-                    <a href="#" class="titleGame"><h2>Jogo 4</h2></a>
-                </div>
-                <div class="Game">
-                    <a href="#" class="imgGame">
-                        <img src="https://placehold.jp/433D8B/ffffff/300x250.png" alt="placeholder game">
-                    </a>
-                    <button class="favorite" onclick="toggleFavorite(this)"></button>
-                    <a href="#" class="titleGame"><h2>Jogo 5</h2></a>
-                </div>
+            <div class="mainContent" id="favoriteContainer">
+                
+                <!--CONTAINER DE JOGOS FAVORITADOS-->
+                
             </div>
 
         </div>
@@ -84,6 +72,7 @@
 
 
 </html>
+<script src="../JS/telaFavoritos.js"></script>
 <script>
     function toggleFavorite(button) {
       button.classList.toggle("favorited");
