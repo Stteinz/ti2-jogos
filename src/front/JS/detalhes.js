@@ -17,11 +17,6 @@ btn2?.addEventListener("click", () => {
   btn2.style.backgroundColor = "#433D8B";
 });
 
-document.getElementById("estrelafavorita")?.addEventListener("click", function () {
-  this.classList.toggle("bi-star");
-  this.classList.toggle("bi-star-fill");
-});
-
 // Obter o ID do jogo da URL
 const urlParams = new URLSearchParams(window.location.search);
 const gameId = urlParams.get('id');
@@ -122,6 +117,87 @@ function displayGameDetails(game) {
   document.getElementById("estrelafavorita")?.addEventListener("click", function () {
     this.classList.toggle("bi-star");
     this.classList.toggle("bi-star-fill");
+  });
+
+  // Função favoritar e desfavoritar
+  document.getElementById("estrelafavorita").addEventListener("click", async function () {
+    const usuarioLogado = JSON.parse(localStorage.getItem('usuarioLogado') || sessionStorage.getItem('usuarioLogado'));
+    const usuarioId = usuarioLogado?.id;
+
+    if (!usuarioId) {
+        console.error("Usuário não encontrado.");
+        return;
+    }
+
+    try {
+        // Busca os favoritos do usuário
+        const responseVerificacao = await fetch(`http://localhost:8080/favoritos/usuario/${usuarioId}`);
+
+        if (!responseVerificacao.ok) {
+            console.error("Erro ao verificar favoritos.");
+            return;
+        }
+
+        // **Garante que favoritos seja inicializado corretamente**
+        let favoritos = [];
+        try {
+            favoritos = await responseVerificacao.json();
+        } catch (error) {
+            console.error("Erro ao processar resposta JSON:", error);
+            return;
+        }
+
+        // Adicionando logs para depuração
+        console.log("Usuário ID:", usuarioId);
+        console.log("Jogo ID:", gameId);
+        console.log("Favoritos recebidos:", favoritos);
+
+        // **Verificação mais segura do favorito existente**
+        const favoritoExistente = favoritos.find(fav => Number(fav.jogoId) === Number(gameId));
+
+        console.log("Favorito existente encontrado:", favoritoExistente);
+
+        if (favoritoExistente) {
+            // Se o jogo já está favoritado, exclui dos favoritos pelo ID correto
+            const responseDelete = await fetch(`http://localhost:8080/favoritos/${favoritoExistente.id}`, {
+                method: "DELETE"
+            });
+
+            if (responseDelete.ok) {
+                console.log("Jogo removido dos favoritos!");
+                // Alterna o ícone para estrela vazia
+                this.classList.add("bi-star");
+                this.classList.remove("bi-star-fill");
+            } else {
+                console.error("Erro ao desfavoritar o jogo.");
+            }
+        } else {
+            // Se não está favoritado, adiciona aos favoritos
+            const favorito = {
+                jogoId: gameId,
+                usuarioId: usuarioId
+            };
+
+            const responsePost = await fetch("http://localhost:8080/favoritos", {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json"
+                },
+                body: JSON.stringify(favorito)
+            });
+
+            if (responsePost.ok) {
+                console.log("Jogo favoritado com sucesso!");
+                // Alterna o ícone para estrela preenchida
+                this.classList.remove("bi-star");
+                this.classList.add("bi-star-fill");
+            } else {
+                console.error("Erro ao favoritar o jogo.");
+            }
+        }
+    } catch (error) {
+        console.error("Erro na requisição:", error);
+    }
   });
 
   // Comentário
@@ -247,7 +323,6 @@ document.addEventListener("DOMContentLoaded", async () => {
   await loadGameDetails(); // Carregar detalhes do jogo primeiro
   await loadGameComments();
 
-
   document.addEventListener('DOMContentLoaded', function () {
     const userNameSpan = document.getElementById('userName');
     const usuarioLogado = JSON.parse(localStorage.getItem('usuarioLogado') || sessionStorage.getItem('usuarioLogado'));
@@ -259,6 +334,59 @@ document.addEventListener("DOMContentLoaded", async () => {
     }
   });
 
+
+});
+;
+
+document.addEventListener("DOMContentLoaded", async () => {
+  const usuarioLogado = JSON.parse(localStorage.getItem('usuarioLogado') || sessionStorage.getItem('usuarioLogado'));
+  const usuarioId = usuarioLogado?.id;
+
+  if (!usuarioId) {
+      console.error("Usuário não encontrado.");
+      return;
+  }
+
+  try {
+      // Faz uma requisição para verificar se o jogo está favoritado pelo usuário
+      const responseVerificacao = await fetch(`http://localhost:8080/favoritos/usuario/${usuarioId}`);
+
+      if (!responseVerificacao.ok) {
+          console.error("Erro ao verificar favoritos.");
+          return;
+      }
+
+      // Garante que favoritos seja inicializado corretamente
+      let favoritos = [];
+      try {
+          favoritos = await responseVerificacao.json();
+      } catch (error) {
+          console.error("Erro ao processar resposta JSON:", error);
+          return;
+      }
+
+      // Adicionando logs para depuração
+      console.log("Usuário ID:", usuarioId);
+      console.log("Jogo ID:", gameId);
+      console.log("Favoritos recebidos:", favoritos);
+
+      // Verificação mais segura do favorito existente
+      const favoritoExistente = favoritos.find(fav => Number(fav.jogoId) === Number(gameId));
+
+      console.log("Favorito existente encontrado:", favoritoExistente);
+
+      if (favoritoExistente) {
+          // Se o jogo já está favoritado, altera o ícone para estrela preenchida
+          const estrela = document.getElementById("estrelafavorita");
+          if (estrela) {
+              estrela.classList.remove("bi-star");
+              estrela.classList.add("bi-star-fill");
+          }
+      }
+  } catch (error) {
+      console.error("Erro na requisição:", error);
+  }
+});
 
 });
 ;
