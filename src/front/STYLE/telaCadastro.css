@@ -1,92 +1,96 @@
-
-body {
-  background-color: #0c0936;
-  font-family: 'Rubik', sans-serif;
+/* Estilos para a notificação */
+.notification {
+    position: fixed;
+    bottom: -100px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: var(--space-2);
+    border-radius: var(--radius-md);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 90%;
+    max-width: 500px;
+    opacity: 0;
+    transition: all 0.3s ease;
+    z-index: 1000;
 }
 
-.navbar-custom {
-  background-color: #3b2a7c;
-  padding: 1rem 2rem;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
+.notification.show {
+    bottom: var(--space-3);
+    opacity: 1;
 }
 
-.nav-left,
-.nav-center,
-.nav-right {
-  flex: 1;
-  display: flex;
-  align-items: center;
+.notification.success {
+    background-color: var(--color-success);
+    color: white;
 }
 
-.nav-left {
-  justify-content: flex-start;
+.notification.error {
+    background-color: var(--color-error);
+    color: white;
 }
 
-.nav-center {
-  justify-content: center;
-  gap: 2rem;
+.notification-content {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
 }
 
-.nav-right {
-  justify-content: flex-end;
+.notification-icon {
+    display: flex;
+    align-items: center;
 }
 
-.navbar a {
-  color: white;
-  font-weight: bold;
-  font-size: 1.3rem;
-  letter-spacing: 2px;
-  text-decoration: none;
+.notification-icon svg {
+    width: 20px;
+    height: 20px;
 }
 
-.navbar a:hover {
-  text-decoration: underline;
+.notification-close {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    position: relative;
 }
 
-#formCadastro {
-  background-color: #2f1a63;
-  border: 2px solid #4e3a87;
-  width: 400px;
-  border-radius: 12px;
+.notification-close::before,
+.notification-close::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 14px;
+    height: 2px;
+    background-color: white;
 }
 
-#formCadastro .form-control {
-  background-color: #4e3a87;
-  color: white;
-  border: none;
+.notification-close::before {
+    transform: translate(-50%, -50%) rotate(45deg);
 }
 
-#formCadastro .form-control::placeholder {
-  color: #d1c4e9;
+.notification-close::after {
+    transform: translate(-50%, -50%) rotate(-45deg);
 }
 
-#formCadastro label {
-  font-weight: bold;
-  font-size: 1.2rem;
-  color: white;
+.input-icon svg {
+    width: 20px;
+    height: 20px;
 }
 
-#formCadastro button {
-  background-color: #eac6f4;
-  color: #2f1a63;
-  font-weight: bold;
-  width: 100%;
-  font-size: 1.2rem;
-  border: none;
-  border-radius: 10px;
+/* Termos e condições */
+.terms-conditions label {
+    font-size: 0.8rem;
+    line-height: 1.4;
 }
 
-#formCadastro button:hover {
-  background-color: #d6aee2;
+.terms-conditions a {
+    color: var(--color-primary);
+    text-decoration: none;
+    transition: color 0.3s ease;
 }
 
-#formCadastro a {
-  text-decoration: none;
-  color: #7ea5f5;
-}
-
-#formCadastro a:hover {
-  text-decoration: underline;
+.terms-conditions a:hover {
+    color: var(--color-primary-light);
+    text-decoration: underline;
 }

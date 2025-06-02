@@ -1,104 +1,97 @@
-<!DOCTYPE html>
-<html lang="pt-br">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Game Hub - Cadastro</title>
-
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
-
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" />
-
-  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;600&display=swap" rel="stylesheet">
-
-  <link rel="stylesheet" href="../STYLE/telaCadastro.css">
-</head>
-<body>
-
-      <nav class="navbar navbar-expand" id="navegacao">
-  <div class="container-fluid d-flex justify-content-between align-items-center">
-
-    <!-- Esquerda: Logo -->
-    <div>
-      <a class="navbar-brand text-light" href="home.html">
-        <img style="width: 50px;" src="/src/img/GameHub.png" alt="">
-      </a>
-    </div>
-
-    <!-- Centro: Menu e busca -->
-    <div class="d-flex flex-column align-items-center">
-    <div class="collapse navbar-collapse d-flex align-items-center gap-4" id="navbarSupportedContent">
-
-        <ul class="navbar-nav mb-2 mb-lg-0 d-flex flex-row gap-3">
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GameHub - Cadastro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../STYLE/login.css">
+  </head>
+  <body>
+    <div id="app" class="app">
+      <div id="particles"></div>
+      <div class="auth-container">
+        <div class="logo-container">
+          <h1 class="logo-text">Game<span>Hub</span></h1>
+        </div>
+        
+        <div class="forms-container">
+          <div id="register-form" class="auth-form active">
+            <h2 class="form-title">Crie sua conta</h2>
+            <form id="formCadastro">
+              <div class="form-group">
+                <label for="inputNome">Nickname</label>
+                <div class="input-container">
+                  <input type="text" id="inputNome" required>
+                  <div class="input-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                  </div>
+                </div>
+                <span class="error-message" id="nome-error"></span>
+              </div>
+              
+              <div class="form-group">
+                <label for="inputEmail">Email</label>
+                <div class="input-container">
+                  <input type="email" id="inputEmail" required>
+                  <div class="input-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                  </div>
+                </div>
+                <span class="error-message" id="email-error"></span>
+              </div>
+              
+              <div class="form-group">
+                <label for="inputSenha">Senha</label>
+                <div class="input-container">
+                  <input type="password" id="inputSenha" required>
+                  <div class="input-icon toggle-password">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+                  </div>
+                </div>
+                <span class="error-message" id="senha-error"></span>
+              </div>
+              
+              <div class="form-group">
+                <label for="inputConfirmarSenha">Confirmar Senha</label>
+                <div class="input-container">
+                  <input type="password" id="inputConfirmarSenha" required>
+                  <div class="input-icon toggle-password">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+                  </div>
+                </div>
+                <span class="error-message" id="confirmar-senha-error"></span>
+              </div>
+              
+              <div class="form-options">
+                <div class="terms-conditions">
+                  <input type="checkbox" id="terms" required>
+                  <label for="terms">Eu concordo com os <a href="#">Termos de Serviço</a> e <a href="#">Política de Privacidade</a></label>
+                </div>
+              </div>
+              
+              <button type="submit" class="btn btn-primary btn-glow">Registrar</button>
+            </form>
             
-        <li class="nav-item">
-            <a class="nav-link active text-light" aria-current="page" href="perfil.html">Perfil</a>
-        </li>
-        <li class="nav-item">
-            <a class="nav-link active text-light" aria-current="page" href="home.html">Home</a>
-        </li>
-        <li class="nav-item">
-            <a class="nav-link active text-light" aria-current="page" href="telaFavoritos.html">Favoritos</a>
-        </li>
-        </ul>
-
-        <form class="d-flex" role="search">
-        <input class="form-control me-2" type="search" placeholder="Buscar..." aria-label="Search">
-        <button class="btn btn-outline-custom"  type="submit">Buscar</button>
-        <style>/*cor do botao*/
-            .btn-outline-custom {
-                color: #c8acd6;
-                border-color: #c8acd6;}
-
-            .btn-outline-custom:hover {
-                background-color: #c8acd6;
-                color: white;}
-        </style>
-        </form>
-
+            <div class="form-footer">
+              <p>Já possui conta? <a href="../VIEWS/login.html" id="switch-to-login">Faça login</a></p>
+            </div>
+          </div>
+        </div>
+        
+        <div id="notification" class="notification">
+          <div class="notification-content">
+            <div class="notification-icon"></div>
+            <div class="notification-message"></div>
+          </div>
+          <div class="notification-close"></div>
+        </div>
+      </div>
     </div>
-    </div>
-
-
-
-
-    <!-- Direita: Busca e ícone do usuário-->
-    <div class="d-flex align-items-center">
-        <a href="perfil.html">
-            <img style="width: 40px" src="../IMGS/account_14268099.png" alt="">
-        </a>
-    </div>
-
-
-  </div>
-</nav>
-
-
-  <form id="formCadastro" class="mx-auto mt-5 p-4 text-light" style="width: 75%;">
-    <h2 class="text-center mb-4">Cadastro</h2>
-    <div class="mb-3">
-      <label for="inputNome" class="form-label">Nickname</label>
-      <input type="text" class="form-control" id="inputNome" placeholder="Insira o nickname..." required>
-    </div>
-    <div class="mb-3">
-      <label for="inputEmail" class="form-label">Email</label>
-      <input type="email" class="form-control" id="inputEmail" placeholder="Insira o email..." required>
-    </div>
-    <div class="mb-3">
-      <label for="inputSenha" class="form-label">Senha</label>
-      <input type="password" class="form-control" id="inputSenha" placeholder="Insira a senha..." required>
-    </div>
-    <div class="mb-3">
-      <label for="inputConfirmarSenha" class="form-label">Confirmar Senha</label>
-      <input type="password" class="form-control" id="inputConfirmarSenha" placeholder="Confirme a senha..." required>
-    </div>
-    <button type="submit" class="btn btn-light">Salvar</button>
-    <div class="mt-3 text-center">
-      <a href="login.html">Já possui cadastro? Faça login aqui!</a>
-    </div>
-  </form>
-
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-  <script src="../js/cadastro.js"></script>
-</body>
+    
+    <script type="module" src="../JS/cadastro.js"></script>
+  </body>
 </html>
