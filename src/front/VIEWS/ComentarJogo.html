@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -9,148 +10,134 @@
     <link href="../STYLE/comentarJogo.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 </head>
+
 <body>
     <nav class="navbar navbar-expand" id="navegacao">
-  <div class="container-fluid d-flex justify-content-between align-items-center">
+        <div class="container-fluid d-flex justify-content-between align-items-center">
 
-    <!-- Esquerda: Logo -->
-    <div>
-      <a class="navbar-brand text-light" href="home.html">
-        <img style="width: 50px;" src="/src/img/GameHub.png" alt="">
-      </a>
-    </div>
+            <!-- Esquerda: Logo -->
+            <div>
+                <a class="navbar-brand text-light" href="home.html">
+                    <img style="width: 50px;" src="/src/img/GameHub.png" alt="">
+                </a>
+            </div>
 
-    <!-- Centro: Menu e busca -->
-    <div class="d-flex flex-column align-items-center">
-    <div class="collapse navbar-collapse d-flex align-items-center gap-4" id="navbarSupportedContent">
+            <!-- Centro: Menu e busca -->
+            <div class="d-flex flex-column align-items-center">
+                <div class="collapse navbar-collapse d-flex align-items-center gap-4" id="navbarSupportedContent">
 
-        <ul class="navbar-nav mb-2 mb-lg-0 d-flex flex-row gap-3">
-            
-        <li class="nav-item">
-            <a class="nav-link active text-light" aria-current="page" href="perfil.html">Perfil</a>
-        </li>
-        <li class="nav-item">
-            <a class="nav-link active text-light" aria-current="page" href="home.html">Home</a>
-        </li>
-        <li class="nav-item">
-            <a class="nav-link active text-light" aria-current="page" href="telaFavoritos.html">Favoritos</a>
-        </li>
-        </ul>
+                    <ul class="navbar-nav mb-2 mb-lg-0 d-flex flex-row gap-3">
 
-        <form class="d-flex" role="search">
-        <input class="form-control me-2" type="search" placeholder="Buscar..." aria-label="Search">
-        <button class="btn btn-outline-custom"  type="submit">Buscar</button>
-        <style>/*cor do botao*/
-            .btn-outline-custom {
-                color: #c8acd6;
-                border-color: #c8acd6;}
+                        <li class="nav-item">
+                            <a class="nav-link active text-light" aria-current="page" href="perfil.html">Perfil</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active text-light" aria-current="page" href="home.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active text-light" aria-current="page"
+                                href="telaFavoritos.html">Favoritos</a>
+                        </li>
+                    </ul>
 
-            .btn-outline-custom:hover {
-                background-color: #c8acd6;
-                color: white;}
-        </style>
-        </form>
+                    <form class="d-flex" role="search">
+                        <input class="form-control me-2" type="search" placeholder="Buscar..." aria-label="Search">
+                        <button class="btn btn-outline-custom" type="submit">Buscar</button>
+                        <style>
+                            /*cor do botao*/
+                            .btn-outline-custom {
+                                color: #c8acd6;
+                                border-color: #c8acd6;
+                            }
 
-    </div>
-    </div>
+                            .btn-outline-custom:hover {
+                                background-color: #c8acd6;
+                                color: white;
+                            }
+                        </style>
+                    </form>
 
-
-
-
-    <!-- Direita: Busca e ícone do usuário-->
-    <div class="d-flex align-items-center">
-        <a href="perfil.html">
-            <img style="width: 40px" src="../IMGS/account_14268099.png" alt="">
-        </a>
-    </div>
+                </div>
+            </div>
 
 
-  </div>
-</nav>
 
+
+            <!-- Direita: Busca e ícone do usuário-->
+            <div class="d-flex align-items-center">
+                <a href="perfil.html">
+                    <img style="width: 40px" src="../IMGS/account_14268099.png" alt="">
+                </a>
+            </div>
+
+
+        </div>
+    </nav>
     <div class="mx-auto p-5 py-5 w-75 principal">
-        <h1 class="d-block mx-auto mb-3" style="text-align: center;" id="game-title">Carregando...</h1>
-        <div id="game-carousel" class="carousel slide mb-5" style="height: auto;">
-            <div class="carousel-indicators" id="carousel-indicators">
+        <div id="gameContainer">
+            <h1 class="d-block mx-auto mb-3" style="text-align: center;" id="game-title">Carregando...</h1>
+            <div id="game-carousel" class="carousel slide mb-5" style="height: auto;">
+                <div class="carousel-indicators" id="carousel-indicators">
                 </div>
-            <div class="carousel-inner" id="carousel-inner">
-                <div class="carousel-item active">
-                    <img src="../IMGS/placeholder.webp" class="d-block w-75 mx-auto" style="height: auto;"
-                        alt="Placeholder">
-                </div>
-                </div>
-            <button class="carousel-control-prev" type="button" data-bs-target="#game-carousel" data-bs-slide="prev">
-                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                <span class="visually-hidden">Anterior</span>
-            </button>
-            <button class="carousel-control-next" type="button" data-bs-target="#game-carousel" data-bs-slide="next">
-                <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                <span class="visually-hidden">Próximo</span>
-            </button>
-        </div>
-        <div class="d-flex mx-4" id="game-details">
-            <p class="nota" id="game-rating">Carregando... <i class="bi bi-star-fill"></i></p>
-            <p class="tag" id="game-platforms">Carregando...</p>
-            <p class="tag" id="game-genres">Carregando...</p>
-            <i class="bi bi-star fs-4 ms-auto" id="estrelafavorita" style="color: goldenrod;"></i>
-        </div>
-        <h1 class="mt-3">Descrição</h1>
-        <p id="game-description">Carregando descrição...</p>
-        <h1>Requisitos Mínimos</h1>
-        <p id="game-requirements">Requisitos não disponíveis.</p>
-        <h1>Comentários e Avaliações</h1>
-        <button class="btn btn-outline-none abaComentario" id="btnComentario" type="button">Comentários</button>
-        <button class="btn btn-outline-none abaComentario" style="background-color: #17153B;" id="btnAvaliacao"
-            type="button">Avaliações</button>
-        <div class="abaComentario rounded-3 mt-2" id="comentario">
-            <div class="comentario p-3">
-                <img class="" style="width: 50px; height: auto;" src="../IMGS/account_14268099.png" alt="Usuário">
-                <form class="d-inline" id="form-comentario">
-                    <input class="form-control me-2 d-inline textoComentario" style="width: 75%;" type="text"
-                        placeholder="Escreva seu comentário..." aria-label="Comentar" id="input-comentario">
-                    <button class="btn btn-outline-none textoComentario" type="submit">Postar</button>
-                </form>
-            </div>
-            <div id="lista-comentarios">
-                <div class="comentario p-3">
-                    <img class="" style="width: 50px; height: auto;" src="../IMGS/account_14268099.png" alt="Usuário">
-                    <p class="textocomentário"></p>
-                </div>    
-            </div>
-        </div>
-        <div class="abaComentario rounded-3 mt-2" style="display: none;" id="avaliacao">
-            <div class="comentario p-3">
-                <button class="btn btn-outline-none textoComentario btnavalie mx-auto" type="button"
-                    data-bs-toggle="modal" data-bs-target="#modal-avaliacao">Avalie!</button>
-            </div>
-            <div id="lista-avaliacoes">
-                </div>
-        </div>
-    </div>
-    <div class="modal fade" id="modal-avaliacao" tabindex="-1" aria-labelledby="modalAvaliacaoLabel" aria-hidden="true">
-        <div class="modal-dialog">
-            <div class="modal-content abaComentario">
-                <div class="modal-body">
-                    <div class="comentario p-3">
-                        <img class="" style="width: 50px; height: auto;" src="../IMGS/account_14268099.png"
-                            alt="Usuário">
-                        <h3 class="d-inline">Você</h3>
-                        <div class="rating d-inline me-5">
-                            <i class="bi bi-star" data-value="1"></i>
-                            <i class="bi bi-star" data-value="2"></i>
-                            <i class="bi bi-star" data-value="3"></i>
-                            <i class="bi bi-star" data-value="4"></i>
-                            <i class="bi bi-star" data-value="5"></i>
-                        </div>
-                        <form class="mt-3" id="form-avaliacao">
-                            <input class="form-control me-2 d-inline textoComentario" style="width: 75%;" type="text"
-                                placeholder="Escreva sua avaliação..." aria-label="Avaliar" id="input-avaliacao">
-                        </form>
-                        <p id="avaliacao-nota" class="mt-2">Sua avaliação: 0/5 estrelas</p>
+                <div class="carousel-inner" id="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="../IMGS/placeholder.webp" class="d-block w-75 mx-auto" style="height: auto;"
+                            alt="Placeholder">
                     </div>
                 </div>
-                <div class="modal-footer abaComentario">
-                    <button type="button" class="btn btn-success" id="btn-publicar-avaliacao">Publicar</button>
+                <button class="carousel-control-prev" type="button" data-bs-target="#game-carousel"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Anterior</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#game-carousel"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Próximo</span>
+                </button>
+            </div>
+            <div class="d-flex mx-4" id="game-details">
+                <p class="nota" id="game-rating">Carregando... <i class="bi bi-star-fill"></i></p>
+                <p class="tag" id="game-platforms">Carregando...</p>
+                <p class="tag" id="game-genres">Carregando...</p>
+                <i class="bi bi-star fs-4 ms-auto" id="estrelafavorita" style="color: goldenrod;"></i>
+            </div>
+            <h1 class="mt-3">Descrição</h1>
+            <p id="game-description">Carregando descrição...</p>
+            <h1>Requisitos Mínimos</h1>
+            <p id="game-requirements">Requisitos não disponíveis.</p>
+        </div>
+        <div id="comentarioEavaliacao">
+            <h1>Comentários e Avaliações</h1>
+            <button class="btn btn-outline-none abaComentario" id="btnComentario" type="button">Comentários</button>
+            <button class="btn btn-outline-none abaComentario" style="background-color: #17153B;" id="btnAvaliacao"
+                type="button">Avaliações</button>
+            <div class="abaComentario rounded-3 mt-2" id="comentario">
+                <div class="comentario p-3">
+                    <img style="width: 50px; height: auto;" src="../IMGS/account_14268099.png">
+                    <form class="d-inline" role="search">
+                        <input class="form-control me-2 d-inline textoComentario" style="width: 75%;" type="search"
+                            placeholder="Escreva seu comentário..." aria-label="Search">
+                        <button class="btn btn-outline-none textoComentario" type="submit">Postar</button>
+                    </form>
+                </div>
+            </div>
+            <div class="abaComentario rounded-3 mt-2" style="display: none;" id="avaliacao">
+                <div class="comentario p-3">
+                    <img style="width: 5%; height: auto;" src="../IMGS/account_14268099.png">
+                    <form class="d-inline-flex justify-content-between" style="width: 94%;" id="form-comentario">
+                        <input class="form-control me-2 d-inline textoComentario" type="text"
+                            placeholder="Escreva sua avaliação..." aria-label="Avaliar" id="input-avaliacao">
+                        <select class="textoComentario rounded-3 me-2" id="opcoes" name="opcao" required>
+                            <option value="" disabled selected>Selecione sua nota</option>
+                            <option value="1">⭐</option>
+                            <option value="2">⭐⭐</option>
+                            <option value="3">⭐⭐⭐</option>
+                            <option value="4">⭐⭐⭐⭐</option>
+                            <option value="5">⭐⭐⭐⭐⭐</option>
+                        </select>
+                        <button class="btn btn-outline-none textoComentario" type="submit">Postar</button>
+                    </form>
                 </div>
             </div>
         </div>
@@ -160,4 +147,5 @@
         crossorigin="anonymous"></script>
     <script src="../JS/detalhes.js"></script>
 </body>
+
 </html>
