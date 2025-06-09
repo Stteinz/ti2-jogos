@@ -247,7 +247,7 @@ function displayGameDetails(game) {
   );
   const usuarioId = usuarioLogado?.id;
 
-  if (!conteudo || isNaN(nota) || !usuarioId || !jogoIdRawg) {
+  if (isNaN(nota) || !usuarioId || !jogoIdRawg) {
     alert('Você precisa estar logado, preencher a avaliação e selecionar uma nota.');
     return;
   }
