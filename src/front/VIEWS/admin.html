@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Administrativo - GameHub</title>
+    <link rel="stylesheet" href="../STYLE/admin.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="admin-container">
+        <header class="admin-header">
+            <div class="header-content">
+                <h1>Dashboard Administrativo</h1>
+                <p class="header-subtitle">Estatísticas e métricas da comunidade GameHub</p>
+                <button id="refreshBtn" class="refresh-btn">
+                    <span class="refresh-icon">↻</span>
+                    Atualizar Dados
+                </button>
+            </div>
+        </header>
+
+        <div class="loading-overlay" id="loadingOverlay">
+            <div class="loading-spinner"></div>
+            <p>Carregando estatísticas...</p>
+        </div>
+
+        <main class="dashboard-content">
+            <!-- Cards de Estatísticas Principais -->
+            <section class="stats-cards">
+                <div class="stat-card primary">
+                    <div class="stat-icon">💬</div>
+                    <div class="stat-info">
+                        <h3 id="totalComentarios">0</h3>
+                        <p>Total de Comentários</p>
+                    </div>
+                </div>
+                
+                <div class="stat-card secondary">
+                    <div class="stat-icon">⭐</div>
+                    <div class="stat-info">
+                        <h3 id="totalAvaliacoes">0</h3>
+                        <p>Total de Avaliações</p>
+                    </div>
+                </div>
+                
+                <div class="stat-card success">
+                    <div class="stat-icon">📊</div>
+                    <div class="stat-info">
+                        <h3 id="taxaAvaliacoesComentadas">0%</h3>
+                        <p>Taxa de Avaliações com Comentário</p>
+                    </div>
+                </div>
+                
+                <div class="stat-card warning">
+                    <div class="stat-icon">🎮</div>
+                    <div class="stat-info">
+                        <h3 id="jogosAtivos">0</h3>
+                        <p>Jogos com Atividade</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Gráficos -->
+            <section class="charts-section">
+                <div class="chart-container">
+                    <div class="chart-header">
+                        <h2>Comentários vs Avaliações</h2>
+                        <p>Distribuição da atividade da comunidade</p>
+                    </div>
+                    <canvas id="comentariosAvaliacoesChart"></canvas>
+                </div>
+                
+                <div class="chart-container">
+                    <div class="chart-header">
+                        <h2>Top 10 Jogos Mais Comentados</h2>
+                        <p>Jogos com maior engajamento</p>
+                    </div>
+                    <canvas id="topJogosChart"></canvas>
+                </div>
+            </section>
+
+            <!-- Tabela Detalhada -->
+            <section class="table-section">
+                <div class="table-header">
+                    <h2>Estatísticas Detalhadas por Jogo</h2>
+                    <div class="table-controls">
+                        <select id="sortSelect" class="sort-select">
+                            <option value="comentarios">Ordenar por Comentários</option>
+                            <option value="avaliacoes">Ordenar por Avaliações</option>
+                            <option value="taxa">Ordenar por Taxa</option>
+                        </select>
+                        <input type="text" id="searchInput" placeholder="Buscar jogo..." class="search-input">
+                    </div>
+                </div>
+                
+                <div class="table-container">
+                    <table id="jogosTable" class="stats-table">
+                        <thead>
+                            <tr>
+                                <th>ID do Jogo</th>
+                                <th>Comentários</th>
+                                <th>Avaliações</th>
+                                <th>Avaliações com Comentário</th>
+                                <th>Taxa (%)</th>
+                                <th>Última Atividade</th>
+                            </tr>
+                        </thead>
+                        <tbody id="jogosTableBody">
+                            <!-- Dados serão inseridos dinamicamente -->
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Seção de Insights -->
+            <section class="insights-section">
+                <div class="insight-card">
+                    <h3>💡 Insights da Comunidade</h3>
+                    <div id="insightsContent">
+                        <p>Carregando insights...</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="../JS/admin.js"></script>
+</body>
+</html>
