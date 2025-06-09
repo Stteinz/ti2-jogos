@@ -7,6 +7,7 @@ const BASE_URL = 'https://api.rawg.io/api/games';
 let USERID;
 let favoritosURL;
 let GENID;
+let populares = [];
 
 // Elementos do DOM
 const recommendationsContainer = document.getElementById('recommendationsContainer');
@@ -45,25 +46,45 @@ async function fetchRecommendedGames() {
 // Função para buscar jogos populares
 async function fetchPopularGames() {
     try {
-        const response = await fetch(`${BASE_URL}?key=${API_KEY}&ordering=+rating&page_size=4`);
+        const response = await fetch(`http://localhost:8080/favoritos`);
+        if (!response.ok) throw new Error('Erro ao buscar favoritos');
+
         const data = await response.json();
 
-        console.log('Jogos populares:', data.results.map(game => ({
-            name: game.name,
-            image: game.background_image,
-            platforms: game.platforms?.length
-        })));
+        // Contar favoritos por jogoId
+        const contagem = {};
+        data.forEach(fav => {
+            contagem[fav.jogoId] = (contagem[fav.jogoId] || 0) + 1;
+        });
 
-        if (data.results && data.results.length > 0) {
-            displayGames(data.results, popularContainer);
-        } else {
-            popularContainer.innerHTML = '<div class="error">Não foi possível carregar os jogos populares.</div>';
-        }
+        // Ordenar e pegar top 4
+        const topJogoIds = Object.entries(contagem)
+            .sort((a, b) => b[1] - a[1])
+            .slice(0, 4)
+            .map(([jogoId]) => jogoId);
+
+        // Buscar dados completos dos jogos na API RAWG
+        const jogosCompletos = await Promise.all(
+            topJogoIds.map(async jogoId => {
+                const res = await fetch(`${BASE_URL}/${jogoId}?key=${API_KEY}`);
+                return await res.json(); // retorna o objeto do jogo
+            })
+        );
+
+        // Simular estrutura da API RAWG
+        const dadosSimulados = {
+            results: jogosCompletos
+        };
+
+        // Agora você pode chamar sua função normalmente
+        displayGames(dadosSimulados.results, popularContainer);
+
     } catch (error) {
-        console.error('Erro ao buscar jogos populares:', error);
-        popularContainer.innerHTML = '<div class="error">Erro ao carregar jogos populares.</div>';
+        console.error('Erro ao carregar jogos populares:', error);
     }
 }
+
+
 
 // Função para buscar jogos por termo
 async function searchGames(query) {
@@ -299,12 +320,23 @@ function carregarFavoritos() {
         }, 700);
 }
 
+//Carregar foto de usuario
+async function carregarFotoUsuario(foto){
+    const container = document.getElementById('fotoUser');
+    if(foto!=""){
+        container.innerHTML = `<img src="${foto}" alt="Foto de usuario">`;
+    }else{
+        container.innerHTML = `<i data-lucide="user"></i>`;
+    }
+
+}
 
 //Mostra o Usuário que está logado
 document.addEventListener('DOMContentLoaded', function () {
     const userNameSpan = document.getElementById('userName');
     const usuarioLogado = JSON.parse(localStorage.getItem('usuarioLogado') || sessionStorage.getItem('usuarioLogado'));
-    console.log(`usuario: ${usuarioLogado.id}`);
+    console.log(`usuario: ${usuarioLogado.foto}`);
+    carregarFotoUsuario(usuarioLogado.foto);
     if (usuarioLogado && usuarioLogado.nome) {
     userNameSpan.textContent = usuarioLogado.nome;
     } else {
