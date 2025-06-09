@@ -15,6 +15,7 @@ btn2?.addEventListener("click", () => {
   div1.style.display = "none";
   btn1.style.backgroundColor = "#17153B";
   btn2.style.backgroundColor = "#433D8B";
+  loadGameReviews();
 });
 
 // Obter o ID do jogo da URL
@@ -23,7 +24,7 @@ const gameId = urlParams.get('id');
 const API_KEY = '72bac0e41e5d40c89befbbec1595c7a3';
 
 // Elementos principais da página
-const gameContainer = document.querySelector('.principal');
+const gameContainer = document.getElementById('gameContainer');
 
 // Função para carregar os detalhes do jogo
 async function loadGameDetails() {
@@ -76,26 +77,6 @@ function displayGameDetails(game) {
     </div>
     <h1 class="mt-3">Descrição</h1>
     <p>${description}</p>
-
-    <h1>Comentários e avaliações</h1>
-    <button class="btn btn-outline-none abaComentario" id="btnComentario" type="button">Comentários</button>
-    <button class="btn btn-outline-none abaComentario" style="background-color: #17153B;" id="btnAvaliacao" type="button">Avaliações</button>
-
-    <div class="abaComentario rounded-3 mt-2" id="comentario">
-      <div class="comentario p-3">
-        <img style="width: 50px; height: auto;" src="../IMGS/account_14268099.png"> 
-        <form class="d-inline" role="search">
-          <input class="form-control me-2 d-inline textoComentario" style="width: 75%;" type="search" placeholder="Escreva seu comentário..." aria-label="Search">
-          <button class="btn btn-outline-none textoComentario" type="submit">Postar</button>
-        </form>
-      </div>
-    </div>
-
-    <div class="abaComentario rounded-3 mt-2" style="display: none;" id="avaliacao">
-      <div class="comentario p-3">
-        <button class="btn btn-outline-none textoComentario btnavalie mx-auto" type="button" data-bs-toggle="modal" data-bs-target="#exampleModal">Avalie!</button>
-      </div>
-    </div>
   `;
 
   // Botões de comentário e avaliação
@@ -242,11 +223,68 @@ function displayGameDetails(game) {
 
       inputComentario.value = '';
       alert('Comentário publicado com sucesso!');
+      window.location.reload();
     } catch (error) {
       console.error('Erro:', error);
       alert('Não foi possível publicar o comentário.');
     }
   });
+
+  // Avaliaçâo
+  const avaliacaoForm = document.querySelector('#form-comentario');
+  const inputAvaliacao = avaliacaoForm.querySelector('#input-avaliacao');
+  const selectNota = avaliacaoForm.querySelector('#opcoes');
+
+  avaliacaoForm.addEventListener('submit', async (e) => {
+  e.preventDefault();
+
+  const conteudo = inputAvaliacao.value.trim();
+  const nota = parseInt(selectNota.value, 10);
+  const jogoIdRawg = gameId; // Certifique-se de que 'gameId' está definido globalmente
+  const usuarioLogado = JSON.parse(
+    localStorage.getItem('usuarioLogado') ||
+    sessionStorage.getItem('usuarioLogado')
+  );
+  const usuarioId = usuarioLogado?.id;
+
+  if (!conteudo || isNaN(nota) || !usuarioId || !jogoIdRawg) {
+    alert('Você precisa estar logado, preencher a avaliação e selecionar uma nota.');
+    return;
+  }
+
+  const novaAvaliacao = {
+    conteudo,
+    nota,
+    jogoIdRawg: parseInt(jogoIdRawg),
+    usuario: {
+      id: parseInt(usuarioId)
+    }
+  };
+
+  try {
+    const response = await fetch('http://localhost:8080/avaliacoes', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json'
+      },
+      body: JSON.stringify(novaAvaliacao)
+    });
+
+    if (!response.ok) throw new Error('Erro ao publicar avaliação.');
+
+    const avaliacaoSalva = await response.json();
+    console.log('Avaliação salva:', avaliacaoSalva);
+
+    inputAvaliacao.value = '';
+    selectNota.selectedIndex = 0;
+    alert('Avaliação publicada com sucesso!');
+    window.location.reload();
+  } catch (error) {
+    console.error('Erro:', error);
+    alert('Não foi possível publicar a avaliação.');
+  }
+});
+
 }
 
 async function loadGameComments() {
@@ -317,12 +355,83 @@ async function loadGameComments() {
   }
 }
 
+async function loadGameReviews() {
+  const avaliacaoDiv = document.getElementById("avaliacao");
+
+  if (!avaliacaoDiv) {
+    console.error("Elemento 'avaliacao' não encontrado.");
+    return;
+  }
+
+  // Remove avaliações anteriores (para evitar duplicações)
+  const avaliacoesExistentes = avaliacaoDiv.querySelectorAll(".comentario-usuario");
+  avaliacoesExistentes.forEach(el => el.remove());
+
+  try {
+    const response = await fetch(`http://localhost:8080/avaliacoes/jogo/${gameId}`);
+
+    if (!response.ok) {
+      throw new Error("Erro ao carregar avaliações.");
+    }
+
+    const avaliacoes = await response.json();
+
+    if (avaliacoes.length === 0) {
+      const semAvaliacoes = document.createElement("p");
+      semAvaliacoes.textContent = "Ainda não há avaliações para este jogo.";
+      semAvaliacoes.classList.add("comentario-usuario", "text-muted", "ms-3", "mt-2");
+      avaliacaoDiv.appendChild(semAvaliacoes);
+      return;
+    }
+
+    avaliacoes.forEach(avaliacao => {
+      const divAvaliacao = document.createElement("div");
+      divAvaliacao.classList.add("comentario", "comentario-usuario", "p-3", "d-flex", "align-items-start");
+
+      const imgUsuario = document.createElement("img");
+      imgUsuario.src = "../IMGS/account_14268099.png";
+      imgUsuario.style.width = "50px";
+      imgUsuario.style.height = "auto";
+      imgUsuario.alt = "Usuário";
+
+      const infoDiv = document.createElement("div");
+      infoDiv.classList.add("ms-3");
+
+      const nomeUsuario = avaliacao.usuario?.nome || "Anônimo";
+      const pNome = document.createElement("strong");
+      pNome.textContent = nomeUsuario;
+
+      const pNota = document.createElement("strong");
+      pNota.textContent = "   " + "⭐".repeat(avaliacao.nota); // Adicionando três espaços antes das estrelas
+
+      const pTexto = document.createElement("p");
+      pTexto.classList.add("mb-0");
+      pTexto.textContent = avaliacao.conteudo;
+
+      infoDiv.appendChild(pNome);
+      infoDiv.appendChild(pNota);
+      infoDiv.appendChild(pTexto);
+
+      divAvaliacao.appendChild(imgUsuario);
+      divAvaliacao.appendChild(infoDiv);
+
+      avaliacaoDiv.appendChild(divAvaliacao);
+    });
+
+  } catch (error) {
+    console.error("Erro ao buscar avaliações:", error);
+    const erroAvaliacao = document.createElement("p");
+    erroAvaliacao.textContent = "Erro ao carregar as avaliações.";
+    erroAvaliacao.classList.add("comentario-usuario", "text-danger", "ms-3", "mt-2");
+    avaliacaoDiv.appendChild(erroAvaliacao);
+  }
+}
 
 // Chamar a função ao carregar a página
 document.addEventListener("DOMContentLoaded", async () => {
   await loadGameDetails(); // Carregar detalhes do jogo primeiro
   await loadGameComments();
-
+  
   document.addEventListener('DOMContentLoaded', function () {
     const userNameSpan = document.getElementById('userName');
     const usuarioLogado = JSON.parse(localStorage.getItem('usuarioLogado') || sessionStorage.getItem('usuarioLogado'));
@@ -338,54 +447,5 @@ document.addEventListener("DOMContentLoaded", async () => {
 });
 ;
 
-document.addEventListener("DOMContentLoaded", async () => {
-  const usuarioLogado = JSON.parse(localStorage.getItem('usuarioLogado') || sessionStorage.getItem('usuarioLogado'));
-  const usuarioId = usuarioLogado?.id;
-
-  if (!usuarioId) {
-      console.error("Usuário não encontrado.");
-      return;
-  }
-
-  try {
-      // Faz uma requisição para verificar se o jogo está favoritado pelo usuário
-      const responseVerificacao = await fetch(`http://localhost:8080/favoritos/usuario/${usuarioId}`);
-
-      if (!responseVerificacao.ok) {
-          console.error("Erro ao verificar favoritos.");
-          return;
-      }
-
-      // Garante que favoritos seja inicializado corretamente
-      let favoritos = [];
-      try {
-          favoritos = await responseVerificacao.json();
-      } catch (error) {
-          console.error("Erro ao processar resposta JSON:", error);
-          return;
-      }
-
-      // Adicionando logs para depuração
-      console.log("Usuário ID:", usuarioId);
-      console.log("Jogo ID:", gameId);
-      console.log("Favoritos recebidos:", favoritos);
-
-      // Verificação mais segura do favorito existente
-      const favoritoExistente = favoritos.find(fav => Number(fav.jogoId) === Number(gameId));
-
-      console.log("Favorito existente encontrado:", favoritoExistente);
-
-      if (favoritoExistente) {
-          // Se o jogo já está favoritado, altera o ícone para estrela preenchida
-          const estrela = document.getElementById("estrelafavorita");
-          if (estrela) {
-              estrela.classList.remove("bi-star");
-              estrela.classList.add("bi-star-fill");
-          }
-      }
-  } catch (error) {
-      console.error("Erro na requisição:", error);
-  }
-});
 
 
