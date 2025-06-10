@@ -1,72 +1,53 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Gerenciamento de Comentários</title>
     <link rel="stylesheet" href="../STYLE/VerificarComentario.css">
+    <link rel="stylesheet" href="../STYLE/navbar.css">
     <script src="https://unpkg.com/lucide@latest"></script>
 </head>
+
 <body>
     <div class="app">
-            <nav class="navbar navbar-expand" id="navegacao">
-  <div class="container-fluid d-flex justify-content-between align-items-center">
+        <nav class="navbar">
+            <div class="container">
+                <div class="navbar-content">
+                    <!-- Logo e título -->
+                    <a href="#" class="navbar-brand">
+                        <i data-lucide="message-square"></i>
+                        <span>GameHub</span>
+                    </a>
 
-    <!-- Esquerda: Logo -->
-    <div>
-      <a class="navbar-brand text-light" href="home.html">
-        <img style="width: 50px;" src="/src/img/GameHub.png" alt="">
-      </a>
-    </div>
+                    <!-- Links de navegação -->
+                    <ul class="navbar-nav" id="listanavbar">
+                        <li><a href="#" class="nav-link active">Home</a></li>
+                        <li><a href="../VIEWS/telaFavoritos.html" class="nav-link">Favoritos</a></li>
+                        <li><a href="../VIEWS/VerificarComentário.html" class="nav-link">Contato</a></li>
+                    </ul>
 
-    <!-- Centro: Menu e busca -->
-    <div class="d-flex flex-column align-items-center">
-    <div class="collapse navbar-collapse d-flex align-items-center gap-4" id="navbarSupportedContent">
+                    <!-- FORMULÁRIO DE BUSCA -->
+                    <form class="search-form" id="searchForm">
+                        <input type="search" id="searchInput" placeholder="Pesquisar jogos..." class="search-input">
+                        <button type="submit" class="search-button">Buscar</button>
+                    </form>
 
-        <ul class="navbar-nav mb-2 mb-lg-0 d-flex flex-row gap-3">
-            
-        <li class="nav-item">
-            <a class="nav-link active text-light" aria-current="page" href="perfil.html">Perfil</a>
-        </li>
-        <li class="nav-item">
-            <a class="nav-link active text-light" aria-current="page" href="home.html">Home</a>
-        </li>
-        <li class="nav-item">
-            <a class="nav-link active text-light" aria-current="page" href="telaFavoritos.html">Favoritos</a>
-        </li>
-        </ul>
+                    <div class="user-menu">
+                        <div class="user-info" onclick="toggleDropdown()">
+                            <i data-lucide="user"></i>
+                            <span id="userName">Carregando...</span>
+                        </div>
+                        <div class="dropdown-menu" id="dropdownMenu">
+                            <a href="../VIEWS/perfil.html" class="dropdown-item">Perfil</a>
+                            <a href="#" class="dropdown-item" onclick="logout()">Logout</a>
+                        </div>
+                    </div>
 
-        <form class="d-flex" role="search">
-        <input class="form-control me-2" type="search" placeholder="Buscar..." aria-label="Search">
-        <button class="btn btn-outline-custom"  type="submit">Buscar</button>
-        <style>/*cor do botao*/
-            .btn-outline-custom {
-                color: #c8acd6;
-                border-color: #c8acd6;}
-
-            .btn-outline-custom:hover {
-                background-color: #c8acd6;
-                color: white;}
-        </style>
-        </form>
-
-    </div>
-    </div>
-
-
-
-
-    <!-- Direita: Busca e ícone do usuário-->
-    <div class="d-flex align-items-center">
-        <a href="perfil.html">
-            <img style="width: 40px" src="../IMGS/account_14268099.png" alt="">
-        </a>
-    </div>
-
-
-  </div>
-</nav>
-
+                </div>
+            </div>
+        </nav>
         <main class="main-content">
             <div class="container">
                 <div class="comments-dashboard">
@@ -98,7 +79,8 @@
         </main>
     </div>
 
-    
+    <script src="../JS/navbar.js"></script>
     <script src="../JS/VerificarComentario.js"></script>
 </body>
+
 </html>
