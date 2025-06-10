@@ -195,7 +195,7 @@ function handleHide(id) {
     updateCommentsCount();
     updateGameFilter();
 }
-
+/*
 // Event Listeners
 document.querySelector('.mobile-menu-toggle').addEventListener('click', function() {
     this.classList.toggle('open');
@@ -212,7 +212,7 @@ document.querySelector('.search-form').addEventListener('submit', function(e) {
     );
     renderFilteredComments(filtered);
 });
-
+*/
 document.getElementById('game-filter').addEventListener('change', () => {
     renderComments();
     updateCommentsCount();
