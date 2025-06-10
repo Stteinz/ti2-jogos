@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,59 +10,47 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../STYLE/navbar.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
 </head>
+
 <body>
     <nav class="navbar">
         <div class="container">
             <div class="navbar-content">
+                <!-- Logo e título -->
                 <a href="#" class="navbar-brand">
-                    <span class="logo-icon">🎮</span>
+                    <i data-lucide="message-square"></i>
                     <span>GameHub</span>
                 </a>
 
-                <ul class="navbar-nav">
-                    <li><a href="home.html" class="nav-link">Home</a></li>
-                    <li><a href="telaFavoritos.html" class="nav-link active">Favoritos</a></li>
-                    <li><a href="contato.html" class="nav-link">Contato</a></li>
+                <!-- Links de navegação -->
+                <ul class="navbar-nav" id="listanavbar">
+                    <li><a href="#" class="nav-link active">Home</a></li>
+                    <li><a href="../VIEWS/telaFavoritos.html" class="nav-link">Favoritos</a></li>
+                    <li><a href="../VIEWS/VerificarComentário.html" class="nav-link">Contato</a></li>
                 </ul>
 
-                <div class="controls">
-                    <div class="search-container">
-                        <input type="search" id="searchGames" placeholder="Pesquisar jogos..." class="search-input">
-                    </div>
-                    
-                    <div class="view-toggle">
-                        <button class="view-btn grid-view active" title="Visualização em grade">
-                            <span class="icon">⊞</span>
-                        </button>
-                        <button class="view-btn list-view" title="Visualização em lista">
-                            <span class="icon">☰</span>
-                        </button>
-                    </div>
-
-                    <div class="filter-container">
-                        <select id="sortFilter" class="filter-select">
-                            <option value="name">Nome</option>
-                            <option value="recent">Mais Recentes</option>
-                            <option value="size">Tamanho</option>
-                        </select>
-                    </div>
-                </div>
+                <!-- FORMULÁRIO DE BUSCA -->
+                <form class="search-form" id="searchForm">
+                    <input type="search" id="searchInput" placeholder="Pesquisar jogos..." class="search-input">
+                    <button type="submit" class="search-button">Buscar</button>
+                </form>
 
                 <div class="user-menu">
                     <div class="user-info" onclick="toggleDropdown()">
-                        <span class="user-icon">👤</span>
+                        <i data-lucide="user"></i>
                         <span id="userName">Carregando...</span>
                     </div>
                     <div class="dropdown-menu" id="dropdownMenu">
-                        <a href="#" class="dropdown-item">Perfil</a>
-                        <a href="#" class="dropdown-item" onclick="logout()">Sair</a>
+                        <a href="../VIEWS/perfil.html" class="dropdown-item">Perfil</a>
+                        <a href="#" class="dropdown-item" onclick="logout()">Logout</a>
                     </div>
                 </div>
+
             </div>
         </div>
     </nav>
-
     <main>
         <div class="content">
             <div class="page-header">
@@ -69,7 +58,7 @@
             </div>
 
             <div id="favoritesGrid" class="games-grid"></div>
-            
+
             <div id="emptyState" class="empty-state hidden">
                 <div class="empty-content">
                     <span class="empty-icon">⭐</span>
@@ -81,6 +70,8 @@
         </div>
     </main>
 
+    <script src="../JS/navbar.js"></script>
     <script type="module" src="../JS/telaFavoritos.js"></script>
 </body>
+
 </html>
