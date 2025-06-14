@@ -29,8 +29,7 @@ _Instituto de Informática e Ciências Exatas – Pontifícia Universidade Cató
 
 ---
 
-_**Resumo**. Escrever aqui o resumo. O resumo deve contextualizar rapidamente o trabalho, descrever seu objetivo e, ao final, 
-mostrar algum resultado relevante do trabalho (até 10 linhas)._
+_**Resumo**. O GameHub é uma plataforma desenvolvida para aprimorar a experiência dos usuários no universo dos jogos digitais. O projeto foi estruturado em quatro processos fundamentais: gerenciamento de usuários, sistema de pesquisa, controle de comentários e avaliações, além de um mecanismo de recomendação de jogos. O principal objetivo é proporcionar uma navegação mais personalizada e interativa, facilitando a busca por jogos de interesse e incentivando a participação ativa da comunidade. Como resultado, a plataforma permite ao usuário pesquisar jogos, avaliar, comentar e receber recomendações baseadas em suas preferências._
 
 ---
 
