@@ -147,7 +147,7 @@ _A sessão a seguir apresenta a descrição do produto de software desenvolvido.
 
 ## 7. Conclusão
 
-_Apresente aqui a conclusão do seu trabalho. Deve ser apresentada aqui uma discussão dos resultados obtidos no trabalho, local em que se verifica as observações pessoais de cada aluno. Essa seção poderá também apresentar sugestões de novas linhas de estudo._
+_Ao longo do desenvolvimento do projeto GameHub, conseguimos implementar funcionalidades essenciais, como o cadastro de usuários, a pesquisa de jogos, o gerenciamento de comentários e o sistema de avaliação e recomendação. Durante o processo, enfrentamos desafios importantes, principalmente relacionados à integração com o banco de dados e ao aprendizado das tecnologias de backend. No entanto, superamos essas dificuldades com trabalho em equipe, organização do projeto e uma melhor gestão do tempo. Percebemos, na prática, a importância das reuniões para o alinhamento das tarefas e a divisão equilibrada das atividades entre os integrantes. Sem dúvida, concluímos o projeto com mais experiência técnica, amadurecimento profissional e uma visão mais clara sobre a importância da colaboração em equipe._
 
 # REFERÊNCIAS
 
