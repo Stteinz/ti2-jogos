@@ -21,6 +21,9 @@ _O usuário informa seus dados para criar uma conta no site de jogos, onde é ca
 
 <img width="1792" alt="P1 - Cadastro" src="https://github.com/user-attachments/assets/4c0f2732-4351-434f-a5cc-1387490bd1e5" />
 
+_O usuario pode digitar seu usuario de acesso ou email a fim de editá-lo_
+
+<img width="1792" alt="P1 - Editar Perfil" src="https://github.com/user-attachments/assets/f4432d97-e8b7-4468-9414-da573787f221" />
 
 
 ## 6.3. Pesquisa e Gerenciamento de Comentários 
