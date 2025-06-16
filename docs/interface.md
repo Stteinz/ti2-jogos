@@ -41,9 +41,10 @@ _Comentar sobre o jogo_
 
 ## 6.4. Avaliação
 
-_Favoritar Jogo._
+_ O usuario classifica / avalia de 1 a 5 o jogo._
 
-<img width="1792" alt="P4 - Favoritar Jogo" src="https://github.com/user-attachments/assets/049d6fe4-dea5-44d7-8cf8-5fdda11a8a47" />
+<img width="1792" alt="P3 - Avaliação" src="https://github.com/user-attachments/assets/a715ff71-de00-4090-bbca-940e811dade6" />
+
 
 _Visualizar jogos favoritados_
 
