@@ -29,6 +29,12 @@ _O usuario pode digitar seu usuario de acesso ou email a fim de editá-lo_
 <img width="1792" alt="P1 - Editar Perfil" src="https://github.com/user-attachments/assets/f4432d97-e8b7-4468-9414-da573787f221" />
 
 
+_O administrador gerencia os comentarios, podendo aprová-los ou não._
+
+<img width="1792" alt="P2 - Gerenciar Comentarios" src="https://github.com/user-attachments/assets/2a5d9ccd-4cb9-463e-a8c6-f516407a2980" />
+
+
+
 ## 6.3. Pesquisa e Gerenciamento de Comentários 
 
 _O usuário pode pesquisar por jogos na barra de pesquisa._
