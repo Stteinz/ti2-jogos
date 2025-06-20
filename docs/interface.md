@@ -1,6 +1,12 @@
 
 ## 6. Interface do sistema
 
+_Indicadores de Desempenho que mostram o percentual de avaliações comentadas, a taxa de comentários e a de favoritos._
+
+<img width="1792" alt="Indicadores TI(1)" src="https://github.com/user-attachments/assets/196c7c95-bd07-40ce-9af3-19da63985477" />
+
+<img width="1792" alt="Indicadores TI(2)" src="https://github.com/user-attachments/assets/ceae8b00-f798-43d0-ad59-fec7b983286c" />
+
 
 ## 6.1. Tela principal do sistema
 
