@@ -5,7 +5,8 @@ _Implementação de Filtros Avançados: Adicionar filtros por gênero, relevânc
 _Moderação: Detectar linguagens ofensivas ou spam._
 
 
-![Pesquisa e Comentário Diagrama](https://github.com/user-attachments/assets/594ca692-22ab-484b-aa00-3118b87aba1f)
+![P2 Atualizado](https://github.com/user-attachments/assets/19cd1b91-8d44-4f2d-9bc3-daf86c126c46)
+
 
 
 
