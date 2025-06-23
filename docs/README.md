@@ -121,7 +121,7 @@ Para enfrentar esses desafios, nossa proposta foi planejada para garantir que ca
 
 [Pesquisa e Gerenciamento de Comentário](P2-Pesquisa-e-Gerenciamento-de-Comentários.md "Detalhamento do Processo 2.")
 
-[Avaliação](processo-3-nome-do-processo.md "Detalhamento do Processo 3.")
+[Avaliação](P3-Avaliação.md "Detalhamento do Processo 3.")
 
 [Recomendação](P4-Recomendação.md "Detalhamento do Processo 4.")
 
