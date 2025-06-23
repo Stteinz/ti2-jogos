@@ -123,7 +123,8 @@ Para enfrentar esses desafios, nossa proposta foi planejada para garantir que ca
 
 [Avaliação](processo-3-nome-do-processo.md "Detalhamento do Processo 3.")
 
-[Recomendação](processo-4-nome-do-processo.md "Detalhamento do Processo 4.")
+[Recomendação](docs/P4-Recomendação.md "Detalhamento do Processo 4.")
+
 
 ## 4. Projeto da solução
 
