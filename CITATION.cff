@@ -1,19 +1,17 @@
-cff-version: 1.0.1
+bcff-version: 1.0.1
 message: Please cite this software using these metadata.
-title: 
+title: GameHub é uma plataforma de jogos que busca o entretenimento 
 authors:
-  - family-names: sobrenome do aluno 1
-    given-names: Nome do aluno 1 
-  - family-names: sobrenome do aluno 2
-    given-names: Nome do aluno 2 
-  - family-names: sobrenome do aluno 3
-    given-names: Nome do aluno 3 
-  - family-names: sobrenome do aluno 4
-    given-names: Nome do aluno 4 
-  - family-names: sobrenome do aluno 5
-    given-names: Nome do aluno 5 
-  - family-names: sobrenome do aluno 6
-    given-names: Nome do aluno 6 
+  - family-names: de Lima Santos 
+    given-names: Arthur Henrique 
+  - family-names: Lemos da Silva
+    given-names: Gabriel Lacerda 
+  - family-names: Araujo Gregorio de Almeida
+    given-names: Karen Joilly  
+  - family-names: Costa e Costa
+    given-names: Luiz Arthur 
+  - family-names: de Carvalho
+    given-names: Paloma Dias 
   - name-suffix: Professora
     affiliation: PUC Minas
     family-names: Alonso Veloso
@@ -23,9 +21,9 @@ authors:
     family-names: Baroni De Carvalho
     given-names: Juliana Amaral 
 keywords:
-  - 
-  - 
+  - Jogos
+  - Central de entreternimento
 repository-code: 
 license: CC-BY-4.0
 version: 1.0.0
-date-released:
+date-released: 2025-06-24
