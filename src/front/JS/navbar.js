@@ -65,6 +65,13 @@ document.addEventListener('DOMContentLoaded', function () {
 
     // Verifica o ID do usuário logado
     USERID = usuarioLogado.id;
+    if (USERID==1){
+        const elemento = document.getElementById('admin');
+        if (elemento && elemento.classList.contains('apagado')) {
+            elemento.classList.remove('apagado');
+        }
+
+    }
     favoritosURL = `http://localhost:8080/favoritos/usuario/${USERID}`;
 });
 

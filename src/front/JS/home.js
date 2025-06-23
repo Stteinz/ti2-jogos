@@ -349,6 +349,13 @@ document.addEventListener('DOMContentLoaded', function () {
     USERID = usuarioLogado.id;
     favoritosURL = `http://localhost:8080/favoritos/usuario/${USERID}`;
 
+    if (USERID==1){
+        const elemento = document.getElementById('admin');
+        if (elemento && elemento.classList.contains('apagado')) {
+            elemento.classList.remove('apagado');
+        }
+
+    }
     carregarFavoritos();
     fetchPopularGames();
 

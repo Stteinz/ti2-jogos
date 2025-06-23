@@ -11,6 +11,10 @@
             text-decoration: none;
         }
 
+        .apagado {
+            display: none;
+        }
+
         #FundoClaro {
             background-color: #553683;
             padding: 20px;
