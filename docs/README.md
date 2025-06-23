@@ -74,7 +74,7 @@ Visando essas problemáticas idealizamos um site capaz de suprir essa ausência 
 - **Nível de educação:** Ensino básico ou superior.
 - **Papel no Sistema:** Busca informações detalhadas, como análises técnicas, notas da comunidade e vídeos de gameplays, além de compartilhar opiniões e avaliações.
 
-#### 2. **Administrador**
+#### 2. **Moderador**
 - **Idade:** Acima de 18 anos.
 - **Gênero:** Todos os gêneros.
 - **Aspectos Culturais:** Responsabilidade e julgamento moral.
