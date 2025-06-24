@@ -19,8 +19,23 @@ Além disso, a interface será projetada para oferecer uma experiência intuitiv
 
 ## Instruções de utilização
 
-Assim que a primeira versão do sistema estiver disponível, deverá complementar com as instruções de utilização. Descreva como instalar eventuais dependências e como executar a aplicação.
+Como Executar o Projeto GameHub
+🚀 Backend
+Para utilizar o GameHub, abra o projeto backend em uma IDE Java, como Eclipse ou IntelliJ.
+Navegue até a pasta usuarios/src/main/java/UsuariosApplication.
+Execute o arquivo UsuariosApplication para iniciar a aplicação.
+🌐 Frontend
+Abra a pasta do projeto frontend no VS Code.
+Para visualizar a interface, localize o arquivo login.html.
+Recomendamos usar a extensão Live Server. Após instalá-la, clique com o botão direito no arquivo login.html e selecione a opção Open with Live Server.
+🗄️ Conexão com o Banco de Dados
+Antes de executar o backend, certifique-se de que o banco de dados está disponível e acessível. As credenciais para a conexão são as seguintes:
 
+Serviço Sugerido: Azure SQL Database ou Microsoft SQL Server Management Studio
+Nome do Servidor: jogos-tis.database.windows.net
+Tipo de Autenticação: Autenticação do SQL Server
+Logon: Gabriel
+Senha: Lacerda123.
 ## Histórico de versões
 
 * 0.1.1
