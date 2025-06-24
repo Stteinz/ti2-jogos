@@ -44,7 +44,6 @@ Antes de executar o backend, certifique-se de que o banco de dados está dispon�
 * **Logon:** `Gabriel`
 * **Senha:** `Lacerda123.`
 
-**AVISO:** As credenciais acima estão expostas publicamente. É altamente recomendável removê-las e utilizar um método seguro de configuração de ambiente.
 ## Histórico de versões
 
 * 0.1.1
