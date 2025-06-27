@@ -1,4 +1,4 @@
-bcff-version: 1.0.1
+cff-version: 1.0.1
 message: Please cite this software using these metadata.
 title: GameHub é uma plataforma de jogos que busca o entretenimento 
 authors:
@@ -23,7 +23,7 @@ authors:
 keywords:
   - Jogos
   - Central de entretenimento
-repository-code: 
+repository-code: https://github.com/ICEI-PUC-Minas-PMGES-TI/pmg-es-2025-1-ti2-3687100-jogos-ti-2
 license: CC-BY-4.0
 version: 1.0.0
 date-released: 2025-06-24
